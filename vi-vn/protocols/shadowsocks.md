@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-29 12:50:17 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-29 19:03:58 UTC
 
-**Nút đạt yêu cầu** · 3688
+**Nút đạt yêu cầu** · 3556
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,27 +15,27 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1306 |
-| 🇯🇵 Nhật Bản | 743 |
-| 🇳🇱 Hà Lan | 326 |
-| 🇫🇷 Pháp | 212 |
+| 🇺🇸 Hoa Kỳ | 1307 |
+| 🇯🇵 Nhật Bản | 656 |
+| 🇳🇱 Hà Lan | 315 |
+| 🇫🇷 Pháp | 210 |
 | 🇮🇹 Italy | 190 |
-| 🇨🇦 Canada | 176 |
+| 🇨🇦 Canada | 170 |
 | 🇬🇧 Vương quốc Anh | 168 |
-| 🇩🇪 Đức | 154 |
-| 🇨🇭 Thụy Sĩ | 115 |
-| 🇸🇬 Singapore | 100 |
-| 🇦🇱 Albania | 32 |
-| 🇪🇸 Tây Ban Nha | 31 |
+| 🇩🇪 Đức | 139 |
+| 🇨🇭 Thụy Sĩ | 114 |
+| 🇸🇬 Singapore | 93 |
+| 🇪🇸 Tây Ban Nha | 32 |
+| 🇦🇱 Albania | 30 |
 | 🇦🇹 Áo | 26 |
 | 🇸🇪 Thụy Điển | 25 |
 | 🇰🇷 Hàn Quốc | 17 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 12 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Litva | 11 |
-| 🇵🇱 Ba Lan | 9 |
-| 🇱🇻 Latvia | 8 |
+| 🇱🇹 Litva | 10 |
+| 🇵🇱 Ba Lan | 10 |
+| 🇱🇻 Latvia | 9 |
 | 🇷🇺 Nga | 8 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 8 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 2 |
 | 🇳🇴 Na Uy | 2 |
 | 🇿🇦 Nam Phi | 2 |
@@ -46,9 +46,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · 6E7V | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0QTA | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · Y8HZ | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 22/22 |
-| 🇫🇷 Pháp · 2RDB | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VD9B | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 22/22 |
+| 🇬🇧 Vương quốc Anh · PGBM | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · S2TH | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 21/21 |
+| 🇬🇧 Vương quốc Anh · H14R | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 27/27 |
+| 🇫🇷 Pháp · D0A1 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · Y8HZ | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 23/23 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-29 12:50:17 UTC
+**Latest completed test** · 2026-11-29 19:03:58 UTC
 
-**Passed nodes** · 3688
+**Passed nodes** · 3556
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,27 +15,27 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1306 |
-| 🇯🇵 Japan | 743 |
-| 🇳🇱 Netherlands | 326 |
-| 🇫🇷 France | 212 |
+| 🇺🇸 United States | 1307 |
+| 🇯🇵 Japan | 656 |
+| 🇳🇱 Netherlands | 315 |
+| 🇫🇷 France | 210 |
 | 🇮🇹 Italy | 190 |
-| 🇨🇦 Canada | 176 |
+| 🇨🇦 Canada | 170 |
 | 🇬🇧 United Kingdom | 168 |
-| 🇩🇪 Germany | 154 |
-| 🇨🇭 Switzerland | 115 |
-| 🇸🇬 Singapore | 100 |
-| 🇦🇱 Albania | 32 |
-| 🇪🇸 Spain | 31 |
+| 🇩🇪 Germany | 139 |
+| 🇨🇭 Switzerland | 114 |
+| 🇸🇬 Singapore | 93 |
+| 🇪🇸 Spain | 32 |
+| 🇦🇱 Albania | 30 |
 | 🇦🇹 Austria | 26 |
 | 🇸🇪 Sweden | 25 |
 | 🇰🇷 South Korea | 17 |
-| 🇹🇷 Turkey | 12 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Lithuania | 11 |
-| 🇵🇱 Poland | 9 |
-| 🇱🇻 Latvia | 8 |
+| 🇱🇹 Lithuania | 10 |
+| 🇵🇱 Poland | 10 |
+| 🇱🇻 Latvia | 9 |
 | 🇷🇺 Russia | 8 |
+| 🇹🇷 Turkey | 8 |
 | 🇭🇰 Hong Kong SAR China | 2 |
 | 🇳🇴 Norway | 2 |
 | 🇿🇦 South Africa | 2 |
@@ -46,9 +46,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 6E7V | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0QTA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · Y8HZ | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 22/22 |
-| 🇫🇷 France · 2RDB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VD9B | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 22/22 |
+| 🇬🇧 United Kingdom · PGBM | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · S2TH | 🇫🇷 France | 11 ms (🇫🇷 France) | 21/21 |
+| 🇬🇧 United Kingdom · H14R | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 27/27 |
+| 🇫🇷 France · D0A1 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · Y8HZ | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 23/23 |
 

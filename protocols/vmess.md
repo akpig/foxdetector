@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-29 12:50:17 UTC
+**Latest completed test** · 2026-11-29 19:03:58 UTC
 
-**Passed nodes** · 7750
+**Passed nodes** · 7770
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,35 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 4398 |
-| 🇨🇦 Canada | 463 |
-| 🇸🇬 Singapore | 396 |
-| 🇫🇷 France | 308 |
-| 🇭🇰 Hong Kong SAR China | 308 |
-| 🇯🇵 Japan | 227 |
-| 🇧🇷 Brazil | 222 |
-| 🇩🇪 Germany | 186 |
-| 🇰🇷 South Korea | 177 |
-| 🇦🇹 Austria | 175 |
-| 🇬🇧 United Kingdom | 173 |
-| 🇸🇪 Sweden | 171 |
-| 🇮🇳 India | 164 |
-| 🇰🇿 Kazakhstan | 147 |
-| 🇨🇭 Switzerland | 63 |
-| 🇳🇱 Netherlands | 63 |
-| 🇲🇾 Malaysia | 48 |
-| 🇮🇪 Ireland | 24 |
-| 🇹🇭 Thailand | 18 |
-| 🇨🇳 China | 10 |
-| 🇿🇦 South Africa | 5 |
-| 🇹🇼 Taiwan | 4 |
+| 🇺🇸 United States | 4452 |
+| 🇨🇦 Canada | 478 |
+| 🇸🇬 Singapore | 411 |
+| 🇫🇷 France | 322 |
+| 🇭🇰 Hong Kong SAR China | 264 |
+| 🇧🇷 Brazil | 225 |
+| 🇯🇵 Japan | 208 |
+| 🇰🇷 South Korea | 198 |
+| 🇬🇧 United Kingdom | 191 |
+| 🇩🇪 Germany | 190 |
+| 🇸🇪 Sweden | 176 |
+| 🇮🇳 India | 171 |
+| 🇦🇹 Austria | 125 |
+| 🇰🇿 Kazakhstan | 120 |
+| 🇨🇭 Switzerland | 65 |
+| 🇳🇱 Netherlands | 65 |
+| 🇲🇾 Malaysia | 43 |
+| 🇮🇪 Ireland | 35 |
+| 🇹🇭 Thailand | 20 |
+| 🇨🇳 China | 7 |
+| 🇵🇱 Poland | 4 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · H492 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · RV1T | 🇫🇷 France | 11 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · RNQ2 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0MHV | 🇫🇷 France | 11 ms (🇫🇷 France) | 23/23 |
-| 🇫🇷 France · 2ABM | 🇫🇷 France | 11 ms (🇫🇷 France) | 23/23 |
+| 🇫🇷 France · QA8T | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · MEZY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 00Z1 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · QP4F | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · EZ82 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 
