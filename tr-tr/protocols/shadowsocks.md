@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-11-29 00:26:16 UTC
+**Son testin tamamlanma zamanı** · 2026-11-29 06:39:26 UTC
 
-**Testi geçen düğümler** · 3284
+**Testi geçen düğümler** · 3463
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,28 +15,28 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1197 |
-| 🇯🇵 Japonya | 563 |
-| 🇳🇱 Hollanda | 301 |
-| 🇫🇷 Fransa | 190 |
-| 🇮🇹 İtalya | 177 |
-| 🇨🇦 Kanada | 169 |
-| 🇬🇧 Birleşik Krallık | 154 |
-| 🇩🇪 Almanya | 146 |
-| 🇨🇭 İsviçre | 103 |
-| 🇸🇬 Singapur | 93 |
-| 🇦🇱 Arnavutluk | 37 |
-| 🇪🇸 İspanya | 28 |
-| 🇦🇹 Avusturya | 24 |
-| 🇸🇪 İsveç | 23 |
-| 🇰🇷 Güney Kore | 14 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1253 |
+| 🇯🇵 Japonya | 630 |
+| 🇳🇱 Hollanda | 315 |
+| 🇫🇷 Fransa | 200 |
+| 🇮🇹 İtalya | 184 |
+| 🇨🇦 Kanada | 173 |
+| 🇬🇧 Birleşik Krallık | 161 |
+| 🇩🇪 Almanya | 150 |
+| 🇨🇭 İsviçre | 109 |
+| 🇸🇬 Singapur | 96 |
+| 🇦🇱 Arnavutluk | 33 |
+| 🇪🇸 İspanya | 29 |
+| 🇦🇹 Avusturya | 25 |
+| 🇸🇪 İsveç | 24 |
+| 🇰🇷 Güney Kore | 16 |
 | 🇱🇹 Litvanya | 11 |
 | 🇧🇬 Bulgaristan | 10 |
 | 🇵🇱 Polonya | 10 |
-| 🇱🇻 Letonya | 8 |
-| 🇹🇷 Türkiye | 8 |
-| 🇷🇺 Rusya | 7 |
-| 🇭🇰 Çin Hong Kong ÖİB | 4 |
+| 🇷🇺 Rusya | 9 |
+| 🇹🇷 Türkiye | 9 |
+| 🇱🇻 Letonya | 7 |
+| 🇭🇰 Çin Hong Kong ÖİB | 2 |
 | 🇳🇴 Norveç | 2 |
 | 🇿🇦 Güney Afrika | 2 |
 | 🇨🇱 Şili | 1 |
@@ -47,9 +47,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · 3J81 | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · C9CQ | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 24/24 |
-| 🇫🇷 Fransa · FFH7 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 2RDB | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · S7YW | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 6PVN | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · DDEB | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YEP5 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · EH2W | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 20/20 |
+| 🇫🇷 Fransa · J136 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 

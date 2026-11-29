@@ -5,9 +5,9 @@
 
 [Места выхода](README.md) · [FoxDetector](../README.md) · [Топ-500](../top500.md)
 
-**Завершение последней проверки** · 2026-11-29 00:26:16 UTC
+**Завершение последней проверки** · 2026-11-29 06:39:26 UTC
 
-**Узлы, прошедшие проверку** · 963
+**Узлы, прошедшие проверку** · 1104
 
 [Посмотреть все прошедшие проверку узлы и способы импорта](https://www.foxdetector.com/ru-ru/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Протокол | Узлы, прошедшие проверку |
 | --- | --- |
-| Shadowsocks | 563 |
-| VMess | 206 |
-| VLESS | 187 |
+| Shadowsocks | 630 |
+| VLESS | 283 |
+| VMess | 184 |
 | Hysteria2 | 5 |
 | Trojan | 2 |
 
@@ -25,9 +25,9 @@
 
 | Узел | Протокол | Задержка и место проверки | Недавние проверки |
 | --- | --- | --- | --- |
-| 🇯🇵 Япония · 3Y00 | VLESS | 216 ms (🇫🇷 Франция) | 28/28 |
-| 🇯🇵 Япония · YB1X | Shadowsocks | 217 ms (🇫🇷 Франция) | 25/25 |
-| 🇯🇵 Япония · 0SNT | Shadowsocks | 217 ms (🇫🇷 Франция) | 28/28 |
-| 🇯🇵 Япония · JG2B | Shadowsocks | 217 ms (🇫🇷 Франция) | 28/28 |
-| 🇯🇵 Япония · HHJA | Shadowsocks | 217 ms (🇫🇷 Франция) | 28/28 |
+| 🇯🇵 Япония · YB1X | Shadowsocks | 217 ms (🇫🇷 Франция) | 26/26 |
+| 🇯🇵 Япония · MTWT | Shadowsocks | 217 ms (🇫🇷 Франция) | 28/28 |
+| 🇯🇵 Япония · 6S73 | Shadowsocks | 217 ms (🇫🇷 Франция) | 26/26 |
+| 🇯🇵 Япония · K5TD | Shadowsocks | 217 ms (🇫🇷 Франция) | 28/28 |
+| 🇯🇵 Япония · GKZQ | Shadowsocks | 217 ms (🇫🇷 Франция) | 23/23 |
 

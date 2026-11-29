@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-11-29 00:26:16 UTC
+**最近检测完成** · 2026-11-29 06:39:26 UTC
 
-**通过节点** · 963
+**通过节点** · 1104
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| Shadowsocks | 563 |
-| VMess | 206 |
-| VLESS | 187 |
+| Shadowsocks | 630 |
+| VLESS | 283 |
+| VMess | 184 |
 | Hysteria2 | 5 |
 | Trojan | 2 |
 
@@ -25,9 +25,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇯🇵 日本 · 3Y00 | VLESS | 216 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · YB1X | Shadowsocks | 217 ms (🇫🇷 法国) | 25/25 |
-| 🇯🇵 日本 · 0SNT | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · JG2B | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · HHJA | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · YB1X | Shadowsocks | 217 ms (🇫🇷 法国) | 26/26 |
+| 🇯🇵 日本 · MTWT | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · 6S73 | Shadowsocks | 217 ms (🇫🇷 法国) | 26/26 |
+| 🇯🇵 日本 · K5TD | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · GKZQ | Shadowsocks | 217 ms (🇫🇷 法国) | 23/23 |
 

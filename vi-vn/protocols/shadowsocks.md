@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-29 00:26:16 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-29 06:39:26 UTC
 
-**Nút đạt yêu cầu** · 3284
+**Nút đạt yêu cầu** · 3463
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,28 +15,28 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1197 |
-| 🇯🇵 Nhật Bản | 563 |
-| 🇳🇱 Hà Lan | 301 |
-| 🇫🇷 Pháp | 190 |
-| 🇮🇹 Italy | 177 |
-| 🇨🇦 Canada | 169 |
-| 🇬🇧 Vương quốc Anh | 154 |
-| 🇩🇪 Đức | 146 |
-| 🇨🇭 Thụy Sĩ | 103 |
-| 🇸🇬 Singapore | 93 |
-| 🇦🇱 Albania | 37 |
-| 🇪🇸 Tây Ban Nha | 28 |
-| 🇦🇹 Áo | 24 |
-| 🇸🇪 Thụy Điển | 23 |
-| 🇰🇷 Hàn Quốc | 14 |
+| 🇺🇸 Hoa Kỳ | 1253 |
+| 🇯🇵 Nhật Bản | 630 |
+| 🇳🇱 Hà Lan | 315 |
+| 🇫🇷 Pháp | 200 |
+| 🇮🇹 Italy | 184 |
+| 🇨🇦 Canada | 173 |
+| 🇬🇧 Vương quốc Anh | 161 |
+| 🇩🇪 Đức | 150 |
+| 🇨🇭 Thụy Sĩ | 109 |
+| 🇸🇬 Singapore | 96 |
+| 🇦🇱 Albania | 33 |
+| 🇪🇸 Tây Ban Nha | 29 |
+| 🇦🇹 Áo | 25 |
+| 🇸🇪 Thụy Điển | 24 |
+| 🇰🇷 Hàn Quốc | 16 |
 | 🇱🇹 Litva | 11 |
 | 🇧🇬 Bulgaria | 10 |
 | 🇵🇱 Ba Lan | 10 |
-| 🇱🇻 Latvia | 8 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 8 |
-| 🇷🇺 Nga | 7 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 4 |
+| 🇷🇺 Nga | 9 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 9 |
+| 🇱🇻 Latvia | 7 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
 | 🇳🇴 Na Uy | 2 |
 | 🇿🇦 Nam Phi | 2 |
 | 🇨🇱 Chile | 1 |
@@ -47,9 +47,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · 3J81 | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · C9CQ | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 24/24 |
-| 🇫🇷 Pháp · FFH7 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2RDB | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · S7YW | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 6PVN | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · DDEB | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · YEP5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · EH2W | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 20/20 |
+| 🇫🇷 Pháp · J136 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 
