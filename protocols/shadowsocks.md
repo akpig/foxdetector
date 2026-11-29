@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-28 18:49:42 UTC
+**Latest completed test** · 2026-11-29 00:26:16 UTC
 
-**Passed nodes** · 3101
+**Passed nodes** · 3284
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,31 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1190 |
-| 🇯🇵 Japan | 397 |
-| 🇳🇱 Netherlands | 305 |
-| 🇫🇷 France | 189 |
-| 🇮🇹 Italy | 175 |
-| 🇨🇦 Canada | 167 |
+| 🇺🇸 United States | 1197 |
+| 🇯🇵 Japan | 563 |
+| 🇳🇱 Netherlands | 301 |
+| 🇫🇷 France | 190 |
+| 🇮🇹 Italy | 177 |
+| 🇨🇦 Canada | 169 |
 | 🇬🇧 United Kingdom | 154 |
-| 🇩🇪 Germany | 153 |
-| 🇨🇭 Switzerland | 101 |
-| 🇸🇬 Singapore | 92 |
+| 🇩🇪 Germany | 146 |
+| 🇨🇭 Switzerland | 103 |
+| 🇸🇬 Singapore | 93 |
+| 🇦🇱 Albania | 37 |
 | 🇪🇸 Spain | 28 |
 | 🇦🇹 Austria | 24 |
 | 🇸🇪 Sweden | 23 |
-| 🇦🇱 Albania | 19 |
-| 🇰🇷 South Korea | 15 |
-| 🇭🇰 Hong Kong SAR China | 14 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Lithuania | 10 |
-| 🇵🇱 Poland | 9 |
+| 🇰🇷 South Korea | 14 |
+| 🇱🇹 Lithuania | 11 |
+| 🇧🇬 Bulgaria | 10 |
+| 🇵🇱 Poland | 10 |
 | 🇱🇻 Latvia | 8 |
-| 🇷🇺 Russia | 6 |
-| 🇹🇷 Turkey | 4 |
-| 🇿🇦 South Africa | 3 |
+| 🇹🇷 Turkey | 8 |
+| 🇷🇺 Russia | 7 |
+| 🇭🇰 Hong Kong SAR China | 4 |
 | 🇳🇴 Norway | 2 |
+| 🇿🇦 South Africa | 2 |
+| 🇨🇱 Chile | 1 |
 | 🇫🇮 Finland | 1 |
 | 🇮🇳 India | 1 |
 
@@ -46,9 +47,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · J136 | 🇫🇷 France | 11 ms (🇫🇷 France) | 27/27 |
-| 🇬🇧 United Kingdom · S5J0 | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 27/27 |
-| 🇬🇧 United Kingdom · 151Q | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · FS1Z | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · PCGG | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
+| 🇬🇧 United Kingdom · 3J81 | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · C9CQ | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · FFH7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2RDB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · S7YW | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
 

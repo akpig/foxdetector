@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-11-28 18:49:42 UTC
+**Son testin tamamlanma zamanı** · 2026-11-29 00:26:16 UTC
 
-**Testi geçen düğümler** · 6878
+**Testi geçen düğümler** · 7651
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,36 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 3924 |
-| 🇨🇦 Kanada | 429 |
-| 🇸🇬 Singapur | 360 |
-| 🇭🇰 Çin Hong Kong ÖİB | 266 |
-| 🇫🇷 Fransa | 265 |
-| 🇧🇷 Brezilya | 201 |
-| 🇯🇵 Japonya | 176 |
-| 🇬🇧 Birleşik Krallık | 174 |
-| 🇰🇷 Güney Kore | 168 |
-| 🇩🇪 Almanya | 164 |
-| 🇦🇹 Avusturya | 156 |
-| 🇸🇪 İsveç | 148 |
-| 🇮🇳 Hindistan | 111 |
-| 🇰🇿 Kazakistan | 108 |
-| 🇨🇭 İsviçre | 60 |
-| 🇲🇾 Malezya | 57 |
-| 🇳🇱 Hollanda | 56 |
-| 🇮🇪 İrlanda | 27 |
-| 🇹🇭 Tayland | 15 |
-| 🇨🇳 Çin | 8 |
-| 🇿🇦 Güney Afrika | 4 |
-| 🇹🇼 Tayvan | 1 |
+| 🇺🇸 Amerika Birleşik Devletleri | 4286 |
+| 🇨🇦 Kanada | 442 |
+| 🇸🇬 Singapur | 368 |
+| 🇭🇰 Çin Hong Kong ÖİB | 337 |
+| 🇫🇷 Fransa | 279 |
+| 🇧🇷 Brezilya | 216 |
+| 🇬🇧 Birleşik Krallık | 206 |
+| 🇯🇵 Japonya | 206 |
+| 🇦🇹 Avusturya | 198 |
+| 🇰🇷 Güney Kore | 178 |
+| 🇩🇪 Almanya | 176 |
+| 🇮🇳 Hindistan | 173 |
+| 🇸🇪 İsveç | 159 |
+| 🇰🇿 Kazakistan | 156 |
+| 🇲🇾 Malezya | 71 |
+| 🇨🇭 İsviçre | 61 |
+| 🇳🇱 Hollanda | 59 |
+| 🇮🇪 İrlanda | 33 |
+| 🇹🇭 Tayland | 16 |
+| 🇨🇳 Çin | 14 |
+| 🇹🇼 Tayvan | 12 |
+| 🇿🇦 Güney Afrika | 5 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 8044 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 8CQN | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · EDZA | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · CSYY | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 20/20 |
+| 🇫🇷 Fransa · BQJW | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 21/21 |
 | 🇫🇷 Fransa · H492 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 8CQN | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · EDZA | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 9H3YT | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 
