@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 12:06:02 UTC
+**Latest completed test** · 2026-11-30 18:12:49 UTC
 
-**Passed nodes** · 1579
+**Passed nodes** · 1069
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,61 +15,65 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇨🇦 Canada | 266 |
-| 🇯🇵 Japan | 213 |
-| 🇺🇸 United States | 194 |
-| 🇳🇱 Netherlands | 153 |
-| 🇩🇪 Germany | 142 |
-| 🇮🇶 Iraq | 102 |
-| 🇫🇷 France | 62 |
-| 🇮🇪 Ireland | 59 |
-| 🇫🇮 Finland | 55 |
-| 🇸🇬 Singapore | 38 |
-| 🇵🇱 Poland | 36 |
-| 🇬🇧 United Kingdom | 29 |
-| 🇰🇷 South Korea | 29 |
-| 🇮🇱 Israel | 27 |
-| 🇷🇺 Russia | 20 |
-| 🇪🇸 Spain | 16 |
-| 🇭🇰 Hong Kong SAR China | 15 |
-| 🇸🇪 Sweden | 11 |
-| 🇨🇿 Czechia | 10 |
-| 🇪🇪 Estonia | 9 |
+| 🇺🇸 United States | 157 |
+| 🇳🇱 Netherlands | 152 |
+| 🇩🇪 Germany | 132 |
+| 🇯🇵 Japan | 108 |
+| 🇫🇮 Finland | 58 |
+| 🇫🇷 France | 54 |
+| 🇮🇱 Israel | 40 |
+| 🇵🇱 Poland | 40 |
+| 🇸🇬 Singapore | 39 |
+| 🇨🇦 Canada | 31 |
+| 🇬🇧 United Kingdom | 30 |
+| 🇪🇸 Spain | 19 |
+| 🇰🇷 South Korea | 19 |
+| 🇷🇺 Russia | 19 |
+| 🇭🇰 Hong Kong SAR China | 17 |
+| 🇸🇪 Sweden | 16 |
+| 🇨🇿 Czechia | 13 |
+| 🇪🇪 Estonia | 12 |
+| 🇨🇭 Switzerland | 8 |
+| 🇹🇷 Turkey | 8 |
 | 🇧🇾 Belarus | 7 |
+| 🇮🇪 Ireland | 7 |
 | 🇻🇳 Vietnam | 7 |
-| 🇨🇭 Switzerland | 6 |
-| 🇮🇷 Iran | 6 |
 | 🇮🇹 Italy | 6 |
 | 🇱🇻 Latvia | 6 |
+| 🇮🇶 Iraq | 5 |
 | 🇰🇿 Kazakhstan | 5 |
 | 🇦🇪 United Arab Emirates | 4 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇬🇷 Greece | 4 |
-| 🇦🇷 Argentina | 3 |
+| 🇮🇩 Indonesia | 4 |
 | 🇦🇹 Austria | 3 |
-| 🇧🇷 Brazil | 3 |
+| 🇦🇺 Australia | 3 |
 | 🇨🇾 Cyprus | 3 |
-| 🇮🇩 Indonesia | 3 |
 | 🇱🇰 Sri Lanka | 3 |
 | 🇵🇹 Portugal | 3 |
-| 🇹🇷 Turkey | 3 |
 | 🇹🇼 Taiwan | 3 |
-| 🇦🇺 Australia | 2 |
+| 🇦🇲 Armenia | 2 |
+| 🇧🇷 Brazil | 2 |
+| 🇬🇪 Georgia | 2 |
 | 🇷🇴 Romania | 2 |
+| 🇸🇦 Saudi Arabia | 2 |
 | 🇹🇭 Thailand | 2 |
+| 🇧🇪 Belgium | 1 |
 | 🇨🇱 Chile | 1 |
+| 🇭🇺 Hungary | 1 |
+| 🇮🇳 India | 1 |
 | 🇱🇮 Liechtenstein | 1 |
 | 🇲🇰 Macedonia | 1 |
+| 🇲🇽 Mexico | 1 |
 | 🇵🇦 Panama | 1 |
-| 🇸🇦 Saudi Arabia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · D5BX | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · TFAB | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 4GE8 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · JMAP | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · K9DG | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2YAG | 🇫🇷 France | 4 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · E1Z6 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · N1GX | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 4GE8 | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · P0KB | 🇫🇷 France | 6 ms (🇫🇷 France) | 25/25 |
 
