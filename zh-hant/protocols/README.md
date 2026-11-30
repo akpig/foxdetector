@@ -5,16 +5,16 @@
 
 [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-11-29 19:03:58 UTC
+**最近完成檢測** · 2026-11-30 00:44:40 UTC
 
 [通訊協定 · 開啟狐探](https://www.foxdetector.com/zh-hant/protocol/?utm_campaign=repository&utm_content=protocols&utm_medium=referral&utm_source=github)
 
 | 通訊協定 | 通過節點 | 出口位置 | 檢測樣本 |
 | --- | --- | --- | --- |
-| [VMess](https://www.foxdetector.com/zh-hant/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 7770 | 21 | [檢測樣本](vmess.md) |
-| [Shadowsocks](https://www.foxdetector.com/zh-hant/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 3556 | 26 | [檢測樣本](shadowsocks.md) |
-| [VLESS](https://www.foxdetector.com/zh-hant/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 1391 | 50 | [檢測樣本](vless.md) |
-| [Hysteria2](https://www.foxdetector.com/zh-hant/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 96 | 20 | — |
-| [Trojan](https://www.foxdetector.com/zh-hant/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 14 | 8 | — |
-| [AnyTLS](https://www.foxdetector.com/zh-hant/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 6 | 4 | — |
+| [VMess](https://www.foxdetector.com/zh-hant/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 8325 | 21 | [檢測樣本](vmess.md) |
+| [Shadowsocks](https://www.foxdetector.com/zh-hant/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 3923 | 27 | [檢測樣本](shadowsocks.md) |
+| [VLESS](https://www.foxdetector.com/zh-hant/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 1745 | 51 | [檢測樣本](vless.md) |
+| [Hysteria2](https://www.foxdetector.com/zh-hant/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 93 | 20 | — |
+| [Trojan](https://www.foxdetector.com/zh-hant/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 33 | 11 | — |
+| [AnyTLS](https://www.foxdetector.com/zh-hant/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 9 | 4 | — |
 
