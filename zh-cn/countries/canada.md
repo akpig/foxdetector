@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-11-30 00:44:40 UTC
+**最近检测完成** · 2026-11-30 07:59:42 UTC
 
-**通过节点** · 982
+**通过节点** · 1064
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VMess | 487 |
-| VLESS | 314 |
-| Shadowsocks | 180 |
+| VMess | 494 |
+| VLESS | 383 |
+| Shadowsocks | 186 |
 | AnyTLS | 1 |
 
 ## 通过检测的节点示例
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · 4JT8 | VLESS | 5 ms (🇫🇷 法国) | 23/23 |
-| 🇨🇦 加拿大 · PFJF | VLESS | 5 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · KRAS | VLESS | 6 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · EGNV | VLESS | 6 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · K0JG | VLESS | 6 ms (🇫🇷 法国) | 25/25 |
+| 🇨🇦 加拿大 · 4660 | VLESS | 6 ms (🇫🇷 法国) | 21/21 |
+| 🇨🇦 加拿大 · QJNM | VLESS | 6 ms (🇫🇷 法国) | 20/20 |
+| 🇨🇦 加拿大 · K3KW | VLESS | 7 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · JVTW | VLESS | 7 ms (🇫🇷 法国) | 26/26 |
+| 🇨🇦 加拿大 · K0JG | VLESS | 8 ms (🇫🇷 法国) | 26/26 |
 

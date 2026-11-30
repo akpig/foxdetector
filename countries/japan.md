@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 00:44:40 UTC
+**Latest completed test** · 2026-11-30 07:59:42 UTC
 
-**Passed nodes** · 1274
+**Passed nodes** · 1490
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| Shadowsocks | 858 |
-| VMess | 213 |
-| VLESS | 195 |
-| Hysteria2 | 5 |
+| Shadowsocks | 879 |
+| VLESS | 408 |
+| VMess | 196 |
+| Hysteria2 | 4 |
 | Trojan | 3 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇯🇵 Japan · 4HD4 | Shadowsocks | 216 ms (🇫🇷 France) | 24/24 |
-| 🇯🇵 Japan · MN4M | Shadowsocks | 216 ms (🇫🇷 France) | 28/28 |
-| 🇯🇵 Japan · JDDG | Shadowsocks | 217 ms (🇫🇷 France) | 20/20 |
-| 🇯🇵 Japan · ZJMP | Shadowsocks | 217 ms (🇫🇷 France) | 23/23 |
-| 🇯🇵 Japan · 6S73 | Shadowsocks | 217 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · 17JS | Shadowsocks | 216 ms (🇫🇷 France) | 22/22 |
+| 🇯🇵 Japan · MTWT | Shadowsocks | 217 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · 58EQ | Shadowsocks | 217 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · 3Y00 | VLESS | 218 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · YB1X | Shadowsocks | 219 ms (🇫🇷 France) | 28/28 |
 

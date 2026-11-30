@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 00:44:40 UTC
+**Latest completed test** · 2026-11-30 07:59:42 UTC
 
-**Passed nodes** · 8325
+**Passed nodes** · 8332
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,36 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 4629 |
-| 🇨🇦 Canada | 487 |
-| 🇸🇬 Singapore | 423 |
-| 🇭🇰 Hong Kong SAR China | 355 |
-| 🇫🇷 France | 334 |
-| 🇧🇷 Brazil | 227 |
-| 🇬🇧 United Kingdom | 225 |
-| 🇯🇵 Japan | 213 |
-| 🇰🇷 South Korea | 212 |
-| 🇩🇪 Germany | 207 |
+| 🇺🇸 United States | 4656 |
+| 🇨🇦 Canada | 494 |
+| 🇸🇬 Singapore | 439 |
+| 🇭🇰 Hong Kong SAR China | 356 |
+| 🇫🇷 France | 345 |
+| 🇧🇷 Brazil | 229 |
+| 🇩🇪 Germany | 208 |
+| 🇬🇧 United Kingdom | 208 |
 | 🇦🇹 Austria | 205 |
-| 🇸🇪 Sweden | 182 |
-| 🇮🇳 India | 177 |
-| 🇰🇿 Kazakhstan | 154 |
-| 🇲🇾 Malaysia | 79 |
-| 🇳🇱 Netherlands | 68 |
-| 🇨🇭 Switzerland | 66 |
-| 🇮🇪 Ireland | 38 |
-| 🇨🇳 China | 21 |
-| 🇹🇭 Thailand | 21 |
+| 🇰🇷 South Korea | 201 |
+| 🇯🇵 Japan | 196 |
+| 🇸🇪 Sweden | 185 |
+| 🇮🇳 India | 178 |
+| 🇰🇿 Kazakhstan | 160 |
+| 🇲🇾 Malaysia | 71 |
+| 🇳🇱 Netherlands | 70 |
+| 🇨🇭 Switzerland | 67 |
+| 🇮🇪 Ireland | 30 |
+| 🇹🇭 Thailand | 22 |
+| 🇨🇳 China | 7 |
+| 🇨🇱 Chile | 3 |
 | 🇹🇼 Taiwan | 2 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 00Z1 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · QA8T | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6ES5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · T6ZZ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 8044 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · DPW4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · BQJW | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · N3GH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · D5BT | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
 
