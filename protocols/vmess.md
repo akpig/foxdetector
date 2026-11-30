@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 07:59:42 UTC
+**Latest completed test** · 2026-11-30 12:06:02 UTC
 
-**Passed nodes** · 8332
+**Passed nodes** · 8218
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,36 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 4656 |
-| 🇨🇦 Canada | 494 |
+| 🇺🇸 United States | 4556 |
+| 🇨🇦 Canada | 495 |
 | 🇸🇬 Singapore | 439 |
-| 🇭🇰 Hong Kong SAR China | 356 |
-| 🇫🇷 France | 345 |
+| 🇫🇷 France | 347 |
+| 🇭🇰 Hong Kong SAR China | 336 |
 | 🇧🇷 Brazil | 229 |
-| 🇩🇪 Germany | 208 |
-| 🇬🇧 United Kingdom | 208 |
-| 🇦🇹 Austria | 205 |
-| 🇰🇷 South Korea | 201 |
-| 🇯🇵 Japan | 196 |
+| 🇯🇵 Japan | 228 |
+| 🇬🇧 United Kingdom | 209 |
+| 🇰🇷 South Korea | 204 |
+| 🇦🇹 Austria | 193 |
 | 🇸🇪 Sweden | 185 |
-| 🇮🇳 India | 178 |
-| 🇰🇿 Kazakhstan | 160 |
-| 🇲🇾 Malaysia | 71 |
+| 🇩🇪 Germany | 182 |
+| 🇮🇳 India | 174 |
+| 🇰🇿 Kazakhstan | 165 |
 | 🇳🇱 Netherlands | 70 |
+| 🇲🇾 Malaysia | 69 |
 | 🇨🇭 Switzerland | 67 |
-| 🇮🇪 Ireland | 30 |
+| 🇮🇪 Ireland | 35 |
 | 🇹🇭 Thailand | 22 |
-| 🇨🇳 China | 7 |
+| 🇹🇼 Taiwan | 7 |
 | 🇨🇱 Chile | 3 |
-| 🇹🇼 Taiwan | 2 |
+| 🇨🇳 China | 3 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · DPW4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · BQJW | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
 | 🇫🇷 France · N3GH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · D5BT | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · SGRX | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · MEZY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZPXD | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WAF9 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 07:59:42 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 12:06:02 UTC
 
-**Nút đạt yêu cầu** · 8332
+**Nút đạt yêu cầu** · 8218
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,36 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 4656 |
-| 🇨🇦 Canada | 494 |
+| 🇺🇸 Hoa Kỳ | 4556 |
+| 🇨🇦 Canada | 495 |
 | 🇸🇬 Singapore | 439 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 356 |
-| 🇫🇷 Pháp | 345 |
+| 🇫🇷 Pháp | 347 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 336 |
 | 🇧🇷 Brazil | 229 |
-| 🇩🇪 Đức | 208 |
-| 🇬🇧 Vương quốc Anh | 208 |
-| 🇦🇹 Áo | 205 |
-| 🇰🇷 Hàn Quốc | 201 |
-| 🇯🇵 Nhật Bản | 196 |
+| 🇯🇵 Nhật Bản | 228 |
+| 🇬🇧 Vương quốc Anh | 209 |
+| 🇰🇷 Hàn Quốc | 204 |
+| 🇦🇹 Áo | 193 |
 | 🇸🇪 Thụy Điển | 185 |
-| 🇮🇳 Ấn Độ | 178 |
-| 🇰🇿 Kazakhstan | 160 |
-| 🇲🇾 Malaysia | 71 |
+| 🇩🇪 Đức | 182 |
+| 🇮🇳 Ấn Độ | 174 |
+| 🇰🇿 Kazakhstan | 165 |
 | 🇳🇱 Hà Lan | 70 |
+| 🇲🇾 Malaysia | 69 |
 | 🇨🇭 Thụy Sĩ | 67 |
-| 🇮🇪 Ireland | 30 |
+| 🇮🇪 Ireland | 35 |
 | 🇹🇭 Thái Lan | 22 |
-| 🇨🇳 Trung Quốc | 7 |
+| 🇹🇼 Đài Loan | 7 |
 | 🇨🇱 Chile | 3 |
-| 🇹🇼 Đài Loan | 2 |
+| 🇨🇳 Trung Quốc | 3 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · GY3Y | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 24/24 |
-| 🇫🇷 Pháp · DPW4 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · BQJW | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 26/26 |
 | 🇫🇷 Pháp · N3GH | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · D5BT | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
+| 🇫🇷 Pháp · SGRX | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MEZY | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · ZPXD | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · WAF9 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
 

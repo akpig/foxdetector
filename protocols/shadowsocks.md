@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 07:59:42 UTC
+**Latest completed test** · 2026-11-30 12:06:02 UTC
 
-**Passed nodes** · 4060
+**Passed nodes** · 4025
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -16,26 +16,26 @@
 | Exit location | Passed nodes |
 | --- | --- |
 | 🇺🇸 United States | 1418 |
-| 🇯🇵 Japan | 879 |
-| 🇳🇱 Netherlands | 350 |
-| 🇫🇷 France | 237 |
-| 🇮🇹 Italy | 205 |
-| 🇨🇦 Canada | 186 |
-| 🇬🇧 United Kingdom | 182 |
-| 🇩🇪 Germany | 153 |
+| 🇯🇵 Japan | 890 |
+| 🇳🇱 Netherlands | 346 |
+| 🇫🇷 France | 233 |
+| 🇮🇹 Italy | 200 |
+| 🇨🇦 Canada | 185 |
+| 🇬🇧 United Kingdom | 160 |
+| 🇩🇪 Germany | 149 |
 | 🇨🇭 Switzerland | 127 |
 | 🇸🇬 Singapore | 100 |
-| 🇦🇱 Albania | 40 |
-| 🇪🇸 Spain | 35 |
+| 🇪🇸 Spain | 36 |
+| 🇦🇱 Albania | 34 |
 | 🇦🇹 Austria | 28 |
 | 🇸🇪 Sweden | 27 |
-| 🇹🇷 Turkey | 18 |
 | 🇰🇷 South Korea | 17 |
+| 🇹🇷 Turkey | 15 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Lithuania | 9 |
-| 🇵🇱 Poland | 9 |
-| 🇷🇺 Russia | 9 |
-| 🇱🇻 Latvia | 6 |
+| 🇱🇹 Lithuania | 10 |
+| 🇵🇱 Poland | 10 |
+| 🇷🇺 Russia | 8 |
+| 🇱🇻 Latvia | 7 |
 | 🇮🇳 India | 3 |
 | 🇪🇬 Egypt | 2 |
 | 🇳🇴 Norway | 2 |
@@ -49,9 +49,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · DDEB | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · PCGG | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6PVN | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · FMCG | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · S7YW | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 653X | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 24/24 |
+| 🇬🇧 United Kingdom · SN7S | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZHFK | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · E53M | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 22/22 |
+| 🇬🇧 United Kingdom · 89HF | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 20/20 |
 
