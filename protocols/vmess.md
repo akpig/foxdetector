@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-01 12:19:54 UTC
+**Latest completed test** · 2026-12-01 18:28:08 UTC
 
-**Passed nodes** · 10162
+**Passed nodes** · 10154
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,34 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 5802 |
-| 🇨🇦 Canada | 639 |
-| 🇸🇬 Singapore | 628 |
-| 🇫🇷 France | 408 |
-| 🇭🇰 Hong Kong SAR China | 397 |
-| 🇯🇵 Japan | 302 |
-| 🇧🇷 Brazil | 246 |
-| 🇰🇷 South Korea | 246 |
-| 🇦🇹 Austria | 218 |
-| 🇩🇪 Germany | 214 |
-| 🇬🇧 United Kingdom | 208 |
-| 🇮🇳 India | 203 |
+| 🇺🇸 United States | 5740 |
+| 🇨🇦 Canada | 650 |
+| 🇸🇬 Singapore | 627 |
+| 🇫🇷 France | 411 |
+| 🇭🇰 Hong Kong SAR China | 408 |
+| 🇯🇵 Japan | 310 |
+| 🇰🇷 South Korea | 252 |
+| 🇧🇷 Brazil | 248 |
+| 🇬🇧 United Kingdom | 234 |
+| 🇦🇹 Austria | 222 |
+| 🇩🇪 Germany | 216 |
+| 🇮🇳 India | 211 |
 | 🇸🇪 Sweden | 177 |
-| 🇰🇿 Kazakhstan | 159 |
-| 🇳🇱 Netherlands | 98 |
-| 🇲🇾 Malaysia | 79 |
+| 🇰🇿 Kazakhstan | 164 |
+| 🇳🇱 Netherlands | 84 |
+| 🇲🇾 Malaysia | 82 |
 | 🇨🇭 Switzerland | 77 |
 | 🇨🇳 China | 28 |
-| 🇮🇪 Ireland | 17 |
 | 🇲🇽 Mexico | 9 |
-| 🇨🇱 Chile | 5 |
-| 🇮🇱 Israel | 2 |
+| 🇨🇱 Chile | 4 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · K2CN | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0NMA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · R8D8 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · EDZA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · QA8T | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WAF9 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1ZJ8 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · HKXX | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 6ES5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · SGRX | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 
