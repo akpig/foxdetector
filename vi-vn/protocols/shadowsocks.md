@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 23:58:44 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-01 07:52:36 UTC
 
-**Nút đạt yêu cầu** · 4211
+**Nút đạt yêu cầu** · 4185
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,45 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1474 |
-| 🇯🇵 Nhật Bản | 1007 |
+| 🇺🇸 Hoa Kỳ | 1477 |
+| 🇯🇵 Nhật Bản | 981 |
 | 🇳🇱 Hà Lan | 355 |
-| 🇫🇷 Pháp | 227 |
+| 🇫🇷 Pháp | 219 |
 | 🇮🇹 Italy | 208 |
-| 🇨🇦 Canada | 190 |
-| 🇬🇧 Vương quốc Anh | 161 |
-| 🇩🇪 Đức | 144 |
-| 🇨🇭 Thụy Sĩ | 106 |
+| 🇨🇦 Canada | 191 |
+| 🇬🇧 Vương quốc Anh | 188 |
+| 🇩🇪 Đức | 123 |
+| 🇨🇭 Thụy Sĩ | 109 |
 | 🇸🇬 Singapore | 94 |
-| 🇦🇱 Albania | 48 |
-| 🇪🇸 Tây Ban Nha | 33 |
+| 🇦🇱 Albania | 42 |
+| 🇪🇸 Tây Ban Nha | 31 |
 | 🇦🇹 Áo | 29 |
 | 🇸🇪 Thụy Điển | 28 |
-| 🇰🇷 Hàn Quốc | 18 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 14 |
+| 🇰🇷 Hàn Quốc | 20 |
 | 🇷🇺 Nga | 13 |
-| 🇧🇬 Bulgaria | 11 |
+| 🇧🇬 Bulgaria | 12 |
 | 🇵🇱 Ba Lan | 11 |
-| 🇱🇹 Litva | 10 |
-| 🇱🇻 Latvia | 9 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 11 |
+| 🇱🇹 Litva | 9 |
+| 🇱🇻 Latvia | 8 |
+| 🇮🇩 Indonesia | 6 |
+| 🇪🇬 Ai Cập | 4 |
 | 🇮🇳 Ấn Độ | 4 |
-| 🇷🇴 Romania | 4 |
-| 🇿🇦 Nam Phi | 4 |
-| 🇪🇬 Ai Cập | 3 |
+| 🇷🇴 Romania | 3 |
 | 🇫🇮 Phần Lan | 2 |
-| 🇹🇭 Thái Lan | 2 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
+| 🇿🇦 Nam Phi | 2 |
 | 🇨🇱 Chile | 1 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
+| 🇨🇴 Colombia | 1 |
+| 🇹🇭 Thái Lan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · PGBM | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0QTA | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · ZP31 | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 6MWG | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 6HFY | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 5FEE | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · YEP5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · NS4J | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · Y8HZ | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · 653X | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 27/27 |
 

@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-11-30 23:58:44 UTC
+**Son testin tamamlanma zamanı** · 2026-12-01 07:52:36 UTC
 
-**Testi geçen düğümler** · 14371  
-**Çıkış konumları** · 59  
+**Testi geçen düğümler** · 16569  
+**Çıkış konumları** · 60  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇷 Fransa · 113E | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 21/21 |
-| 4 | 🇫🇷 Fransa · 1KZ4 | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 7 | 🇫🇷 Fransa · 1T5V | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 9 | 🇸🇪 İsveç · 5MJK | 🇸🇪 İsveç | VMess | 45 ms (🇫🇷 Fransa) | 20 | 23/23 |
-| 11 | 🇸🇪 İsveç · AZ2W | 🇸🇪 İsveç | Shadowsocks | 43 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 1 | 🇫🇷 Fransa · 113E | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 22/22 |
+| 3 | 🇫🇷 Fransa · 1KZ4 | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 6 | 🇫🇷 Fransa · YS45 | 🇫🇷 Fransa | VLESS | 4 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 7 | 🇫🇷 Fransa · 1T5V | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 10 | 🇸🇪 İsveç · 5MJK | 🇸🇪 İsveç | VMess | 43 ms (🇫🇷 Fransa) | 20 | 24/24 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 

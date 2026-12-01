@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-11-30 23:58:44 UTC
+**Son testin tamamlanma zamanı** · 2026-12-01 07:52:36 UTC
 
-**Testi geçen düğümler** · 4211
+**Testi geçen düğümler** · 4185
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,45 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1474 |
-| 🇯🇵 Japonya | 1007 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1477 |
+| 🇯🇵 Japonya | 981 |
 | 🇳🇱 Hollanda | 355 |
-| 🇫🇷 Fransa | 227 |
+| 🇫🇷 Fransa | 219 |
 | 🇮🇹 İtalya | 208 |
-| 🇨🇦 Kanada | 190 |
-| 🇬🇧 Birleşik Krallık | 161 |
-| 🇩🇪 Almanya | 144 |
-| 🇨🇭 İsviçre | 106 |
+| 🇨🇦 Kanada | 191 |
+| 🇬🇧 Birleşik Krallık | 188 |
+| 🇩🇪 Almanya | 123 |
+| 🇨🇭 İsviçre | 109 |
 | 🇸🇬 Singapur | 94 |
-| 🇦🇱 Arnavutluk | 48 |
-| 🇪🇸 İspanya | 33 |
+| 🇦🇱 Arnavutluk | 42 |
+| 🇪🇸 İspanya | 31 |
 | 🇦🇹 Avusturya | 29 |
 | 🇸🇪 İsveç | 28 |
-| 🇰🇷 Güney Kore | 18 |
-| 🇹🇷 Türkiye | 14 |
+| 🇰🇷 Güney Kore | 20 |
 | 🇷🇺 Rusya | 13 |
-| 🇧🇬 Bulgaristan | 11 |
+| 🇧🇬 Bulgaristan | 12 |
 | 🇵🇱 Polonya | 11 |
-| 🇱🇹 Litvanya | 10 |
-| 🇱🇻 Letonya | 9 |
+| 🇹🇷 Türkiye | 11 |
+| 🇱🇹 Litvanya | 9 |
+| 🇱🇻 Letonya | 8 |
+| 🇮🇩 Endonezya | 6 |
+| 🇪🇬 Mısır | 4 |
 | 🇮🇳 Hindistan | 4 |
-| 🇷🇴 Romanya | 4 |
-| 🇿🇦 Güney Afrika | 4 |
-| 🇪🇬 Mısır | 3 |
+| 🇷🇴 Romanya | 3 |
 | 🇫🇮 Finlandiya | 2 |
-| 🇹🇭 Tayland | 2 |
+| 🇭🇰 Çin Hong Kong ÖİB | 2 |
+| 🇿🇦 Güney Afrika | 2 |
 | 🇨🇱 Şili | 1 |
-| 🇭🇰 Çin Hong Kong ÖİB | 1 |
+| 🇨🇴 Kolombiya | 1 |
+| 🇹🇭 Tayland | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · PGBM | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0QTA | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · ZP31 | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 6MWG | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 6HFY | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 5FEE | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YEP5 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · NS4J | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · Y8HZ | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · 653X | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 27/27 |
 
