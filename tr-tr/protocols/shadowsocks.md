@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-01 07:52:36 UTC
+**Son testin tamamlanma zamanı** · 2026-12-01 12:19:54 UTC
 
-**Testi geçen düğümler** · 4185
+**Testi geçen düğümler** · 4375
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,45 +15,44 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1477 |
-| 🇯🇵 Japonya | 981 |
-| 🇳🇱 Hollanda | 355 |
-| 🇫🇷 Fransa | 219 |
-| 🇮🇹 İtalya | 208 |
-| 🇨🇦 Kanada | 191 |
-| 🇬🇧 Birleşik Krallık | 188 |
-| 🇩🇪 Almanya | 123 |
-| 🇨🇭 İsviçre | 109 |
-| 🇸🇬 Singapur | 94 |
-| 🇦🇱 Arnavutluk | 42 |
-| 🇪🇸 İspanya | 31 |
-| 🇦🇹 Avusturya | 29 |
-| 🇸🇪 İsveç | 28 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1537 |
+| 🇯🇵 Japonya | 1056 |
+| 🇳🇱 Hollanda | 364 |
+| 🇫🇷 Fransa | 229 |
+| 🇮🇹 İtalya | 215 |
+| 🇨🇦 Kanada | 194 |
+| 🇬🇧 Birleşik Krallık | 194 |
+| 🇩🇪 Almanya | 132 |
+| 🇨🇭 İsviçre | 116 |
+| 🇸🇬 Singapur | 100 |
+| 🇦🇱 Arnavutluk | 40 |
+| 🇪🇸 İspanya | 32 |
+| 🇦🇹 Avusturya | 30 |
+| 🇸🇪 İsveç | 29 |
 | 🇰🇷 Güney Kore | 20 |
-| 🇷🇺 Rusya | 13 |
-| 🇧🇬 Bulgaristan | 12 |
-| 🇵🇱 Polonya | 11 |
-| 🇹🇷 Türkiye | 11 |
+| 🇷🇺 Rusya | 14 |
+| 🇧🇬 Bulgaristan | 13 |
+| 🇵🇱 Polonya | 10 |
 | 🇱🇹 Litvanya | 9 |
 | 🇱🇻 Letonya | 8 |
 | 🇮🇩 Endonezya | 6 |
-| 🇪🇬 Mısır | 4 |
-| 🇮🇳 Hindistan | 4 |
-| 🇷🇴 Romanya | 3 |
-| 🇫🇮 Finlandiya | 2 |
-| 🇭🇰 Çin Hong Kong ÖİB | 2 |
+| 🇪🇬 Mısır | 5 |
+| 🇮🇳 Hindistan | 5 |
+| 🇹🇷 Türkiye | 5 |
+| 🇷🇴 Romanya | 4 |
+| 🇫🇮 Finlandiya | 3 |
 | 🇿🇦 Güney Afrika | 2 |
 | 🇨🇱 Şili | 1 |
 | 🇨🇴 Kolombiya | 1 |
-| 🇹🇭 Tayland | 1 |
+| 🇭🇰 Çin Hong Kong ÖİB | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 5FEE | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · YEP5 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · NS4J | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · Y8HZ | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · 653X | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 27/27 |
+| 🇫🇷 Fransa · CDF3 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · 653X | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · 9F1E | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0PWT | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
+| 🇫🇷 Fransa · YQVT | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 26/26 |
 

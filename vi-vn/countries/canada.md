@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-01 07:52:36 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-01 12:19:54 UTC
 
-**Nút đạt yêu cầu** · 1042
+**Nút đạt yêu cầu** · 991
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VMess | 609 |
-| VLESS | 241 |
-| Shadowsocks | 191 |
+| VMess | 639 |
+| Shadowsocks | 194 |
+| VLESS | 157 |
 | AnyTLS | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · CS0Z | VLESS | 71 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · 5SAP | Shadowsocks | 84 ms (🇫🇷 Pháp) | 24/24 |
-| 🇨🇦 Canada · 4S71 | Shadowsocks | 85 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · GG76 | Shadowsocks | 85 ms (🇫🇷 Pháp) | 23/23 |
-| 🇨🇦 Canada · 7VNB | Shadowsocks | 85 ms (🇫🇷 Pháp) | 25/25 |
+| 🇨🇦 Canada · ZQFP | Shadowsocks | 85 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · 6078 | Shadowsocks | 86 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · ZQAC | Shadowsocks | 86 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · ZD4X | Shadowsocks | 86 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · 6J0B | Shadowsocks | 86 ms (🇫🇷 Pháp) | 28/28 |
 

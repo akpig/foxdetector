@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-01 07:52:36 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-01 12:19:54 UTC
 
-**گره‌های موفق در آزمایش** · 1042
+**گره‌های موفق در آزمایش** · 991
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| VMess | 609 |
-| VLESS | 241 |
-| Shadowsocks | 191 |
+| VMess | 639 |
+| Shadowsocks | 194 |
+| VLESS | 157 |
 | AnyTLS | 1 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇨🇦 کانادا · CS0Z | VLESS | 71 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇨🇦 کانادا · 5SAP | Shadowsocks | 84 ms (🇫🇷 فرانسه) | 24/24 |
-| 🇨🇦 کانادا · 4S71 | Shadowsocks | 85 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇨🇦 کانادا · GG76 | Shadowsocks | 85 ms (🇫🇷 فرانسه) | 23/23 |
-| 🇨🇦 کانادا · 7VNB | Shadowsocks | 85 ms (🇫🇷 فرانسه) | 25/25 |
+| 🇨🇦 کانادا · ZQFP | Shadowsocks | 85 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇨🇦 کانادا · 6078 | Shadowsocks | 86 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇨🇦 کانادا · ZQAC | Shadowsocks | 86 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇨🇦 کانادا · ZD4X | Shadowsocks | 86 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇨🇦 کانادا · 6J0B | Shadowsocks | 86 ms (🇫🇷 فرانسه) | 28/28 |
 
