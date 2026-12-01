@@ -13,22 +13,22 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 18:12:49 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 23:58:44 UTC
 
-**Nút đạt yêu cầu** · 13873  
-**Vị trí thoát** · 60  
-**Giao thức** · 6  
+**Nút đạt yêu cầu** · 14371  
+**Vị trí thoát** · 59  
+**Giao thức** · 7  
 **Nút được đề xuất** · 500
 
 ## Xem trước Top 500 toàn cầu
 
 | Hạng | Nút | Vị trí thoát | Giao thức | Độ trễ và nơi đo | Số lần đạt liên tiếp | Kết quả gần đây |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3 | 🇫🇷 Pháp · 1KZ4 | 🇫🇷 Pháp | VMess | 13 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 4 | 🇸🇪 Thụy Điển · 5MJK | 🇸🇪 Thụy Điển | VMess | 44 ms (🇫🇷 Pháp) | 20 | 22/22 |
-| 7 | 🇫🇷 Pháp · 113E | 🇫🇷 Pháp | VMess | 13 ms (🇫🇷 Pháp) | 20 | 20/20 |
-| 10 | 🇺🇸 Hoa Kỳ · HWGQ | 🇺🇸 Hoa Kỳ | VMess | 91 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 14 | 🇺🇸 Hoa Kỳ · WDDQ | 🇺🇸 Hoa Kỳ | Shadowsocks | 146 ms (🇫🇷 Pháp) | 20 | 21/21 |
+| 1 | 🇫🇷 Pháp · 113E | 🇫🇷 Pháp | VMess | 13 ms (🇫🇷 Pháp) | 20 | 21/21 |
+| 4 | 🇫🇷 Pháp · 1KZ4 | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 7 | 🇫🇷 Pháp · 1T5V | 🇫🇷 Pháp | VMess | 13 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 9 | 🇸🇪 Thụy Điển · 5MJK | 🇸🇪 Thụy Điển | VMess | 45 ms (🇫🇷 Pháp) | 20 | 23/23 |
+| 11 | 🇸🇪 Thụy Điển · AZ2W | 🇸🇪 Thụy Điển | Shadowsocks | 43 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 

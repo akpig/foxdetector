@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-11-30 18:12:49 UTC
+**最近完成檢測** · 2026-11-30 23:58:44 UTC
 
-**通過節點** · 729
+**通過節點** · 743
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,17 +15,17 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VMess | 512 |
-| Shadowsocks | 186 |
-| VLESS | 31 |
+| VMess | 520 |
+| Shadowsocks | 190 |
+| VLESS | 33 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · K7JJ | VMess | 92 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · QPQV | VMess | 92 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · 3VXJ | VMess | 92 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · MP20 | VMess | 92 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · YQ14 | VMess | 92 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · 4B2M | VMess | 91 ms (🇫🇷 法國) | 23/23 |
+| 🇨🇦 加拿大 · N4R6 | VMess | 92 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · XZF9 | VMess | 92 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · A4T6 | VMess | 92 ms (🇫🇷 法國) | 25/25 |
+| 🇨🇦 加拿大 · SR7S | VMess | 92 ms (🇫🇷 法國) | 22/22 |
 

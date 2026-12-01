@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 18:12:49 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 23:58:44 UTC
 
-**Nút đạt yêu cầu** · 8685
+**Nút đạt yêu cầu** · 9038
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,39 +15,37 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 4856 |
-| 🇨🇦 Canada | 512 |
-| 🇸🇬 Singapore | 447 |
-| 🇫🇷 Pháp | 373 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 370 |
-| 🇯🇵 Nhật Bản | 244 |
+| 🇺🇸 Hoa Kỳ | 5034 |
+| 🇨🇦 Canada | 520 |
+| 🇸🇬 Singapore | 468 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 408 |
+| 🇫🇷 Pháp | 381 |
+| 🇯🇵 Nhật Bản | 277 |
 | 🇧🇷 Brazil | 235 |
-| 🇬🇧 Vương quốc Anh | 214 |
-| 🇰🇷 Hàn Quốc | 212 |
-| 🇦🇹 Áo | 209 |
-| 🇸🇪 Thụy Điển | 196 |
-| 🇩🇪 Đức | 189 |
-| 🇮🇳 Ấn Độ | 175 |
-| 🇰🇿 Kazakhstan | 153 |
-| 🇳🇱 Hà Lan | 77 |
-| 🇨🇭 Thụy Sĩ | 68 |
-| 🇲🇾 Malaysia | 65 |
-| 🇮🇪 Ireland | 33 |
-| 🇹🇭 Thái Lan | 23 |
-| 🇨🇳 Trung Quốc | 14 |
-| 🇮🇷 Iran | 6 |
-| 🇨🇱 Chile | 5 |
-| 🇹🇼 Đài Loan | 4 |
-| 🇲🇽 Mexico | 3 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 2 |
+| 🇬🇧 Vương quốc Anh | 234 |
+| 🇰🇷 Hàn Quốc | 232 |
+| 🇩🇪 Đức | 204 |
+| 🇦🇹 Áo | 196 |
+| 🇮🇳 Ấn Độ | 185 |
+| 🇰🇿 Kazakhstan | 172 |
+| 🇸🇪 Thụy Điển | 166 |
+| 🇲🇾 Malaysia | 84 |
+| 🇳🇱 Hà Lan | 84 |
+| 🇨🇭 Thụy Sĩ | 72 |
+| 🇨🇳 Trung Quốc | 28 |
+| 🇮🇪 Ireland | 25 |
+| 🇹🇭 Thái Lan | 24 |
+| 🇨🇱 Chile | 4 |
+| 🇲🇽 Mexico | 4 |
+| 🇹🇼 Đài Loan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · BQJW | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · QA8T | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · N3GH | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · GY3Y | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 26/26 |
-| 🇫🇷 Pháp · YSHB | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 26/26 |
+| 🇫🇷 Pháp · H492 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 1ZJ8 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · SGRX | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MGFN | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 26/26 |
+| 🇫🇷 Pháp · 09CF | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 

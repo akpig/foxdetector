@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 18:12:49 UTC
+**Latest completed test** · 2026-11-30 23:58:44 UTC
 
-**Passed nodes** · 4008
+**Passed nodes** · 4211
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,43 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1413 |
-| 🇯🇵 Japan | 884 |
-| 🇳🇱 Netherlands | 343 |
-| 🇫🇷 France | 232 |
-| 🇮🇹 Italy | 204 |
-| 🇨🇦 Canada | 186 |
-| 🇬🇧 United Kingdom | 155 |
-| 🇩🇪 Germany | 143 |
-| 🇨🇭 Switzerland | 128 |
-| 🇸🇬 Singapore | 100 |
-| 🇦🇱 Albania | 37 |
-| 🇪🇸 Spain | 32 |
-| 🇦🇹 Austria | 28 |
-| 🇸🇪 Sweden | 27 |
-| 🇰🇷 South Korea | 17 |
+| 🇺🇸 United States | 1474 |
+| 🇯🇵 Japan | 1007 |
+| 🇳🇱 Netherlands | 355 |
+| 🇫🇷 France | 227 |
+| 🇮🇹 Italy | 208 |
+| 🇨🇦 Canada | 190 |
+| 🇬🇧 United Kingdom | 161 |
+| 🇩🇪 Germany | 144 |
+| 🇨🇭 Switzerland | 106 |
+| 🇸🇬 Singapore | 94 |
+| 🇦🇱 Albania | 48 |
+| 🇪🇸 Spain | 33 |
+| 🇦🇹 Austria | 29 |
+| 🇸🇪 Sweden | 28 |
+| 🇰🇷 South Korea | 18 |
+| 🇹🇷 Turkey | 14 |
+| 🇷🇺 Russia | 13 |
 | 🇧🇬 Bulgaria | 11 |
 | 🇵🇱 Poland | 11 |
-| 🇷🇺 Russia | 11 |
 | 🇱🇹 Lithuania | 10 |
 | 🇱🇻 Latvia | 9 |
-| 🇭🇰 Hong Kong SAR China | 8 |
-| 🇹🇷 Turkey | 6 |
-| 🇮🇳 India | 3 |
-| 🇪🇬 Egypt | 2 |
-| 🇳🇴 Norway | 2 |
-| 🇷🇴 Romania | 2 |
-| 🇿🇦 South Africa | 2 |
+| 🇮🇳 India | 4 |
+| 🇷🇴 Romania | 4 |
+| 🇿🇦 South Africa | 4 |
+| 🇪🇬 Egypt | 3 |
+| 🇫🇮 Finland | 2 |
+| 🇹🇭 Thailand | 2 |
 | 🇨🇱 Chile | 1 |
-| 🇫🇮 Finland | 1 |
+| 🇭🇰 Hong Kong SAR China | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
+| 🇬🇧 United Kingdom · PGBM | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · 0QTA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 6E7V | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · S2TH | 🇫🇷 France | 12 ms (🇫🇷 France) | 25/25 |
-| 🇬🇧 United Kingdom · N9FW | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · YQVT | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
+| 🇳🇱 Netherlands · ZP31 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 6MWG | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 6HFY | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
 

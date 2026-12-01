@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 18:12:49 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-11-30 23:58:44 UTC
 
-**Nút đạt yêu cầu** · 4008
+**Nút đạt yêu cầu** · 4211
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,43 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1413 |
-| 🇯🇵 Nhật Bản | 884 |
-| 🇳🇱 Hà Lan | 343 |
-| 🇫🇷 Pháp | 232 |
-| 🇮🇹 Italy | 204 |
-| 🇨🇦 Canada | 186 |
-| 🇬🇧 Vương quốc Anh | 155 |
-| 🇩🇪 Đức | 143 |
-| 🇨🇭 Thụy Sĩ | 128 |
-| 🇸🇬 Singapore | 100 |
-| 🇦🇱 Albania | 37 |
-| 🇪🇸 Tây Ban Nha | 32 |
-| 🇦🇹 Áo | 28 |
-| 🇸🇪 Thụy Điển | 27 |
-| 🇰🇷 Hàn Quốc | 17 |
+| 🇺🇸 Hoa Kỳ | 1474 |
+| 🇯🇵 Nhật Bản | 1007 |
+| 🇳🇱 Hà Lan | 355 |
+| 🇫🇷 Pháp | 227 |
+| 🇮🇹 Italy | 208 |
+| 🇨🇦 Canada | 190 |
+| 🇬🇧 Vương quốc Anh | 161 |
+| 🇩🇪 Đức | 144 |
+| 🇨🇭 Thụy Sĩ | 106 |
+| 🇸🇬 Singapore | 94 |
+| 🇦🇱 Albania | 48 |
+| 🇪🇸 Tây Ban Nha | 33 |
+| 🇦🇹 Áo | 29 |
+| 🇸🇪 Thụy Điển | 28 |
+| 🇰🇷 Hàn Quốc | 18 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 14 |
+| 🇷🇺 Nga | 13 |
 | 🇧🇬 Bulgaria | 11 |
 | 🇵🇱 Ba Lan | 11 |
-| 🇷🇺 Nga | 11 |
 | 🇱🇹 Litva | 10 |
 | 🇱🇻 Latvia | 9 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 8 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 6 |
-| 🇮🇳 Ấn Độ | 3 |
-| 🇪🇬 Ai Cập | 2 |
-| 🇳🇴 Na Uy | 2 |
-| 🇷🇴 Romania | 2 |
-| 🇿🇦 Nam Phi | 2 |
+| 🇮🇳 Ấn Độ | 4 |
+| 🇷🇴 Romania | 4 |
+| 🇿🇦 Nam Phi | 4 |
+| 🇪🇬 Ai Cập | 3 |
+| 🇫🇮 Phần Lan | 2 |
+| 🇹🇭 Thái Lan | 2 |
 | 🇨🇱 Chile | 1 |
-| 🇫🇮 Phần Lan | 1 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
+| 🇬🇧 Vương quốc Anh · PGBM | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
 | 🇫🇷 Pháp · 0QTA | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · 6E7V | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · S2TH | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 25/25 |
-| 🇬🇧 Vương quốc Anh · N9FW | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · YQVT | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 23/23 |
+| 🇳🇱 Hà Lan · ZP31 | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 6MWG | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 6HFY | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
 

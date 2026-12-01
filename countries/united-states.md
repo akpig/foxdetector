@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-11-30 18:12:49 UTC
+**Latest completed test** · 2026-11-30 23:58:44 UTC
 
-**Passed nodes** · 6448
+**Passed nodes** · 6685
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,10 +15,10 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VMess | 4856 |
-| Shadowsocks | 1413 |
-| VLESS | 157 |
-| Hysteria2 | 20 |
+| VMess | 5034 |
+| Shadowsocks | 1474 |
+| VLESS | 156 |
+| Hysteria2 | 19 |
 | AnyTLS | 1 |
 | Trojan | 1 |
 
@@ -26,9 +26,9 @@
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇺🇸 United States · DQ4F | Hysteria2 | 19 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · N22G | Hysteria2 | 20 ms (🇫🇷 France) | 26/26 |
-| 🇺🇸 United States · 8WPB | VLESS | 37 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · 0F8N | VLESS | 63 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · GNV0 | Hysteria2 | 76 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · HCSZ | VLESS | 12 ms (🇫🇷 France) | 21/21 |
+| 🇺🇸 United States · YRW4 | VLESS | 14 ms (🇫🇷 France) | 21/21 |
+| 🇺🇸 United States · DQ4F | Hysteria2 | 29 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · D3ND | VLESS | 29 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · BSRV | Hysteria2 | 34 ms (🇫🇷 France) | 25/25 |
 

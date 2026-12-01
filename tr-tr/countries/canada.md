@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-11-30 18:12:49 UTC
+**Son testin tamamlanma zamanı** · 2026-11-30 23:58:44 UTC
 
-**Testi geçen düğümler** · 729
+**Testi geçen düğümler** · 743
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,17 +15,17 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VMess | 512 |
-| Shadowsocks | 186 |
-| VLESS | 31 |
+| VMess | 520 |
+| Shadowsocks | 190 |
+| VLESS | 33 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇨🇦 Kanada · K7JJ | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
-| 🇨🇦 Kanada · QPQV | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
-| 🇨🇦 Kanada · 3VXJ | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
-| 🇨🇦 Kanada · MP20 | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
-| 🇨🇦 Kanada · YQ14 | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · 4B2M | VMess | 91 ms (🇫🇷 Fransa) | 23/23 |
+| 🇨🇦 Kanada · N4R6 | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · XZF9 | VMess | 92 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · A4T6 | VMess | 92 ms (🇫🇷 Fransa) | 25/25 |
+| 🇨🇦 Kanada · SR7S | VMess | 92 ms (🇫🇷 Fransa) | 22/22 |
 
