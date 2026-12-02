@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-02 12:32:11 UTC
+**Latest completed test** · 2026-12-02 18:31:24 UTC
 
-**Passed nodes** · 10992
+**Passed nodes** · 11346
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,37 +15,35 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 6361 |
-| 🇨🇦 Canada | 713 |
-| 🇸🇬 Singapore | 707 |
-| 🇫🇷 France | 455 |
-| 🇭🇰 Hong Kong SAR China | 353 |
+| 🇺🇸 United States | 6548 |
+| 🇸🇬 Singapore | 735 |
+| 🇨🇦 Canada | 734 |
+| 🇫🇷 France | 466 |
+| 🇭🇰 Hong Kong SAR China | 374 |
 | 🇯🇵 Japan | 343 |
-| 🇰🇷 South Korea | 279 |
-| 🇧🇷 Brazil | 262 |
-| 🇦🇹 Austria | 245 |
-| 🇬🇧 United Kingdom | 230 |
-| 🇩🇪 Germany | 215 |
-| 🇸🇪 Sweden | 194 |
-| 🇰🇿 Kazakhstan | 180 |
-| 🇮🇳 India | 170 |
-| 🇳🇱 Netherlands | 94 |
-| 🇨🇭 Switzerland | 84 |
-| 🇲🇾 Malaysia | 59 |
-| 🇨🇳 China | 16 |
-| 🇲🇽 Mexico | 16 |
-| 🇦🇺 Australia | 10 |
-| 🇨🇱 Chile | 4 |
-| 🇫🇮 Finland | 1 |
+| 🇰🇷 South Korea | 287 |
+| 🇧🇷 Brazil | 263 |
+| 🇦🇹 Austria | 255 |
+| 🇬🇧 United Kingdom | 244 |
+| 🇩🇪 Germany | 223 |
+| 🇸🇪 Sweden | 203 |
+| 🇮🇳 India | 198 |
+| 🇰🇿 Kazakhstan | 168 |
+| 🇳🇱 Netherlands | 97 |
+| 🇨🇭 Switzerland | 85 |
+| 🇲🇾 Malaysia | 84 |
+| 🇨🇳 China | 20 |
+| 🇲🇽 Mexico | 17 |
+| 🇨🇱 Chile | 1 |
 | 🇹🇼 Taiwan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · MEZY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · ZEY9 | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
-| 🇫🇷 France · PSYY | 🇫🇷 France | 11 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · FXYJ | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · PSYY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 6ES5 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 58HS | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
+| 🇫🇷 France · 8CQN | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · QDJ4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
 
