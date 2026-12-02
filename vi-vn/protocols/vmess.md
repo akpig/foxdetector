@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-02 06:28:19 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-02 12:32:11 UTC
 
-**Nút đạt yêu cầu** · 11070
+**Nút đạt yêu cầu** · 10992
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,37 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 6352 |
-| 🇨🇦 Canada | 700 |
-| 🇸🇬 Singapore | 674 |
-| 🇫🇷 Pháp | 442 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 441 |
-| 🇯🇵 Nhật Bản | 334 |
-| 🇰🇷 Hàn Quốc | 280 |
-| 🇧🇷 Brazil | 257 |
-| 🇬🇧 Vương quốc Anh | 245 |
-| 🇦🇹 Áo | 242 |
-| 🇮🇳 Ấn Độ | 224 |
-| 🇩🇪 Đức | 204 |
-| 🇸🇪 Thụy Điển | 190 |
-| 🇰🇿 Kazakhstan | 171 |
-| 🇳🇱 Hà Lan | 90 |
-| 🇲🇾 Malaysia | 87 |
-| 🇨🇭 Thụy Sĩ | 81 |
-| 🇨🇳 Trung Quốc | 26 |
-| 🇲🇽 Mexico | 14 |
-| 🇹🇼 Đài Loan | 7 |
-| 🇦🇺 Australia | 5 |
+| 🇺🇸 Hoa Kỳ | 6361 |
+| 🇨🇦 Canada | 713 |
+| 🇸🇬 Singapore | 707 |
+| 🇫🇷 Pháp | 455 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 353 |
+| 🇯🇵 Nhật Bản | 343 |
+| 🇰🇷 Hàn Quốc | 279 |
+| 🇧🇷 Brazil | 262 |
+| 🇦🇹 Áo | 245 |
+| 🇬🇧 Vương quốc Anh | 230 |
+| 🇩🇪 Đức | 215 |
+| 🇸🇪 Thụy Điển | 194 |
+| 🇰🇿 Kazakhstan | 180 |
+| 🇮🇳 Ấn Độ | 170 |
+| 🇳🇱 Hà Lan | 94 |
+| 🇨🇭 Thụy Sĩ | 84 |
+| 🇲🇾 Malaysia | 59 |
+| 🇨🇳 Trung Quốc | 16 |
+| 🇲🇽 Mexico | 16 |
+| 🇦🇺 Australia | 10 |
 | 🇨🇱 Chile | 4 |
+| 🇫🇮 Phần Lan | 1 |
+| 🇹🇼 Đài Loan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · FR98 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · MGFN | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · R8D8 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · H492 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · N9H0 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · GY3Y | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MEZY | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · ZEY9 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
+| 🇫🇷 Pháp · PSYY | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 27/27 |
+| 🇫🇷 Pháp · FXYJ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
 

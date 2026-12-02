@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-02 06:28:19 UTC
+**直近の検証完了時刻** · 2026-12-02 12:32:11 UTC
 
-**検証に合格したノード** · 1146
+**検証に合格したノード** · 1019
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VMess | 700 |
-| VLESS | 249 |
-| Shadowsocks | 196 |
+| VMess | 713 |
+| Shadowsocks | 202 |
+| VLESS | 103 |
 | AnyTLS | 1 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇨🇦 カナダ · 3QPZ | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
-| 🇨🇦 カナダ · 9DCK | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
-| 🇨🇦 カナダ · K8P1 | Shadowsocks | 87 ms (🇫🇷 フランス) | 28/28 |
-| 🇨🇦 カナダ · 38Z6 | Shadowsocks | 87 ms (🇫🇷 フランス) | 24/24 |
-| 🇨🇦 カナダ · 05YG | Shadowsocks | 87 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · H93J | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · K8P1 | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · ZQFP | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · 0MGA | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · E1TP | Shadowsocks | 86 ms (🇫🇷 フランス) | 28/28 |
 

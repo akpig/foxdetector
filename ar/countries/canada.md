@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-02 06:28:19 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-02 12:32:11 UTC
 
-**العُقد التي اجتازت الاختبار** · 1146
+**العُقد التي اجتازت الاختبار** · 1019
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| VMess | 700 |
-| VLESS | 249 |
-| Shadowsocks | 196 |
+| VMess | 713 |
+| Shadowsocks | 202 |
+| VLESS | 103 |
 | AnyTLS | 1 |
 
 ## عينة من العقد التي نجحت في الاختبار
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇨🇦 كندا · 3QPZ | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇨🇦 كندا · 9DCK | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇨🇦 كندا · K8P1 | Shadowsocks | 87 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇨🇦 كندا · 38Z6 | Shadowsocks | 87 ms (🇫🇷 فرنسا) | 24/24 |
-| 🇨🇦 كندا · 05YG | Shadowsocks | 87 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇨🇦 كندا · H93J | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇨🇦 كندا · K8P1 | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇨🇦 كندا · ZQFP | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇨🇦 كندا · 0MGA | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇨🇦 كندا · E1TP | Shadowsocks | 86 ms (🇫🇷 فرنسا) | 28/28 |
 

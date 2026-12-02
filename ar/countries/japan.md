@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-02 06:28:19 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-02 12:32:11 UTC
 
-**العُقد التي اجتازت الاختبار** · 1844
+**العُقد التي اجتازت الاختبار** · 1609
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| Shadowsocks | 1078 |
-| VLESS | 418 |
-| VMess | 334 |
-| TUIC | 8 |
+| Shadowsocks | 1134 |
+| VMess | 343 |
+| VLESS | 116 |
+| TUIC | 11 |
 | Hysteria2 | 3 |
-| AnyTLS | 2 |
+| AnyTLS | 1 |
 | Trojan | 1 |
 
 ## عينة من العقد التي نجحت في الاختبار
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇯🇵 اليابان · 812G | VLESS | 215 ms (🇫🇷 فرنسا) | 22/22 |
-| 🇯🇵 اليابان · YB1X | Shadowsocks | 217 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇯🇵 اليابان · KJPF | VLESS | 217 ms (🇫🇷 فرنسا) | 26/26 |
-| 🇯🇵 اليابان · FCBX | Shadowsocks | 219 ms (🇫🇷 فرنسا) | 22/22 |
-| 🇯🇵 اليابان · KAYY | Shadowsocks | 220 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇯🇵 اليابان · 9J8H | VLESS | 217 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇯🇵 اليابان · 4HD4 | Shadowsocks | 219 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇯🇵 اليابان · 4RF2 | Shadowsocks | 219 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇯🇵 اليابان · C56W | Shadowsocks | 219 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇯🇵 اليابان · MFFC | Shadowsocks | 220 ms (🇫🇷 فرنسا) | 25/25 |
 

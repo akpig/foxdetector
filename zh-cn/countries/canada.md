@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-02 06:28:19 UTC
+**最近检测完成** · 2026-12-02 12:32:11 UTC
 
-**通过节点** · 1146
+**通过节点** · 1019
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VMess | 700 |
-| VLESS | 249 |
-| Shadowsocks | 196 |
+| VMess | 713 |
+| Shadowsocks | 202 |
+| VLESS | 103 |
 | AnyTLS | 1 |
 
 ## 通过检测的节点示例
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · 3QPZ | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · 9DCK | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · K8P1 | Shadowsocks | 87 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · 38Z6 | Shadowsocks | 87 ms (🇫🇷 法国) | 24/24 |
-| 🇨🇦 加拿大 · 05YG | Shadowsocks | 87 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · H93J | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · K8P1 | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · ZQFP | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · 0MGA | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · E1TP | Shadowsocks | 86 ms (🇫🇷 法国) | 28/28 |
 
