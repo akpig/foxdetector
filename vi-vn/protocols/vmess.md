@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-02 00:15:09 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-02 06:28:19 UTC
 
-**Nút đạt yêu cầu** · 10908
+**Nút đạt yêu cầu** · 11070
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,36 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 6216 |
-| 🇨🇦 Canada | 671 |
-| 🇸🇬 Singapore | 671 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 469 |
-| 🇫🇷 Pháp | 439 |
-| 🇯🇵 Nhật Bản | 345 |
-| 🇰🇷 Hàn Quốc | 281 |
-| 🇧🇷 Brazil | 251 |
-| 🇬🇧 Vương quốc Anh | 247 |
-| 🇦🇹 Áo | 234 |
-| 🇮🇳 Ấn Độ | 223 |
-| 🇸🇪 Thụy Điển | 188 |
-| 🇩🇪 Đức | 187 |
-| 🇰🇿 Kazakhstan | 179 |
-| 🇳🇱 Hà Lan | 89 |
+| 🇺🇸 Hoa Kỳ | 6352 |
+| 🇨🇦 Canada | 700 |
+| 🇸🇬 Singapore | 674 |
+| 🇫🇷 Pháp | 442 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 441 |
+| 🇯🇵 Nhật Bản | 334 |
+| 🇰🇷 Hàn Quốc | 280 |
+| 🇧🇷 Brazil | 257 |
+| 🇬🇧 Vương quốc Anh | 245 |
+| 🇦🇹 Áo | 242 |
+| 🇮🇳 Ấn Độ | 224 |
+| 🇩🇪 Đức | 204 |
+| 🇸🇪 Thụy Điển | 190 |
+| 🇰🇿 Kazakhstan | 171 |
+| 🇳🇱 Hà Lan | 90 |
 | 🇲🇾 Malaysia | 87 |
-| 🇨🇭 Thụy Sĩ | 79 |
+| 🇨🇭 Thụy Sĩ | 81 |
 | 🇨🇳 Trung Quốc | 26 |
 | 🇲🇽 Mexico | 14 |
-| 🇨🇱 Chile | 7 |
-| 🇹🇼 Đài Loan | 4 |
-| 🇫🇮 Phần Lan | 1 |
+| 🇹🇼 Đài Loan | 7 |
+| 🇦🇺 Australia | 5 |
+| 🇨🇱 Chile | 4 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · DPW4 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · QDJ4 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 20/20 |
-| 🇫🇷 Pháp · WAF9 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · FR98 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
 | 🇫🇷 Pháp · MGFN | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 6ES5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · R8D8 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · H492 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · N9H0 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 

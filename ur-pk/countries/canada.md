@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2026-12-02 00:15:09 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2026-12-02 06:28:19 UTC
 
-**جانچ میں کامیاب نوڈز** · 947
+**جانچ میں کامیاب نوڈز** · 1146
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| VMess | 671 |
-| Shadowsocks | 195 |
-| VLESS | 80 |
+| VMess | 700 |
+| VLESS | 249 |
+| Shadowsocks | 196 |
 | AnyTLS | 1 |
 
 ## ٹیسٹ میں کامیاب نوڈز کے نمونے
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇨🇦 کینیڈا · CS0Z | VLESS | 31 ms (🇫🇷 فرانس) | 28/28 |
-| 🇨🇦 کینیڈا · ZQFP | Shadowsocks | 87 ms (🇫🇷 فرانس) | 28/28 |
-| 🇨🇦 کینیڈا · RZ91 | VMess | 92 ms (🇫🇷 فرانس) | 28/28 |
-| 🇨🇦 کینیڈا · K7JJ | VMess | 92 ms (🇫🇷 فرانس) | 28/28 |
-| 🇨🇦 کینیڈا · VC0Q | VMess | 92 ms (🇫🇷 فرانس) | 28/28 |
+| 🇨🇦 کینیڈا · 3QPZ | Shadowsocks | 86 ms (🇫🇷 فرانس) | 28/28 |
+| 🇨🇦 کینیڈا · 9DCK | Shadowsocks | 86 ms (🇫🇷 فرانس) | 28/28 |
+| 🇨🇦 کینیڈا · K8P1 | Shadowsocks | 87 ms (🇫🇷 فرانس) | 28/28 |
+| 🇨🇦 کینیڈا · 38Z6 | Shadowsocks | 87 ms (🇫🇷 فرانس) | 24/24 |
+| 🇨🇦 کینیڈا · 05YG | Shadowsocks | 87 ms (🇫🇷 فرانس) | 28/28 |
 

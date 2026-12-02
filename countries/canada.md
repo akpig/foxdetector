@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-02 00:15:09 UTC
+**Latest completed test** · 2026-12-02 06:28:19 UTC
 
-**Passed nodes** · 947
+**Passed nodes** · 1146
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VMess | 671 |
-| Shadowsocks | 195 |
-| VLESS | 80 |
+| VMess | 700 |
+| VLESS | 249 |
+| Shadowsocks | 196 |
 | AnyTLS | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · CS0Z | VLESS | 31 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · ZQFP | Shadowsocks | 87 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · RZ91 | VMess | 92 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · K7JJ | VMess | 92 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · VC0Q | VMess | 92 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · 3QPZ | Shadowsocks | 86 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · 9DCK | Shadowsocks | 86 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · K8P1 | Shadowsocks | 87 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · 38Z6 | Shadowsocks | 87 ms (🇫🇷 France) | 24/24 |
+| 🇨🇦 Canada · 05YG | Shadowsocks | 87 ms (🇫🇷 France) | 28/28 |
 
