@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-01 18:28:08 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-02 00:15:09 UTC
 
-**Nút đạt yêu cầu** · 894
+**Nút đạt yêu cầu** · 947
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VMess | 650 |
-| Shadowsocks | 193 |
-| VLESS | 50 |
+| VMess | 671 |
+| Shadowsocks | 195 |
+| VLESS | 80 |
 | AnyTLS | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · CS0Z | VLESS | 32 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · XZF9 | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · 374K | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · CS0Z | VLESS | 31 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · ZQFP | Shadowsocks | 87 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · RZ91 | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
 | 🇨🇦 Canada · K7JJ | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · 336S | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · VC0Q | VMess | 92 ms (🇫🇷 Pháp) | 28/28 |
 
