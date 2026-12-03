@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-03 06:30:36 UTC
+**Latest completed test** · 2026-12-03 12:38:55 UTC
 
-**Passed nodes** · 12025
+**Passed nodes** · 11848
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,35 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 6950 |
-| 🇸🇬 Singapore | 758 |
-| 🇨🇦 Canada | 750 |
-| 🇫🇷 France | 480 |
-| 🇭🇰 Hong Kong SAR China | 433 |
-| 🇯🇵 Japan | 352 |
-| 🇰🇷 South Korea | 300 |
-| 🇦🇹 Austria | 277 |
+| 🇺🇸 United States | 6932 |
+| 🇨🇦 Canada | 764 |
+| 🇸🇬 Singapore | 730 |
+| 🇫🇷 France | 483 |
+| 🇭🇰 Hong Kong SAR China | 398 |
+| 🇯🇵 Japan | 353 |
+| 🇰🇷 South Korea | 282 |
+| 🇦🇹 Austria | 279 |
 | 🇧🇷 Brazil | 276 |
-| 🇬🇧 United Kingdom | 273 |
-| 🇮🇳 India | 237 |
-| 🇩🇪 Germany | 236 |
+| 🇬🇧 United Kingdom | 267 |
+| 🇩🇪 Germany | 235 |
 | 🇸🇪 Sweden | 210 |
-| 🇰🇿 Kazakhstan | 161 |
+| 🇮🇳 India | 180 |
+| 🇰🇿 Kazakhstan | 151 |
 | 🇳🇱 Netherlands | 99 |
-| 🇨🇭 Switzerland | 88 |
-| 🇲🇾 Malaysia | 84 |
-| 🇨🇳 China | 22 |
-| 🇲🇽 Mexico | 20 |
-| 🇨🇱 Chile | 16 |
-| 🇹🇷 Turkey | 2 |
+| 🇨🇭 Switzerland | 90 |
+| 🇲🇾 Malaysia | 85 |
+| 🇨🇱 Chile | 11 |
+| 🇨🇳 China | 11 |
+| 🇲🇽 Mexico | 11 |
 | 🇹🇼 Taiwan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · N3GH | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · DNY0 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · GNJV | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
-| 🇫🇷 France · ZEY9 | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · PVBM | 🇫🇷 France | 10 ms (🇫🇷 France) | 27/27 |
+| 🇫🇷 France · PTWN | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GXDC | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · 88YQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GNJV | 🇫🇷 France | 11 ms (🇫🇷 France) | 23/23 |
 

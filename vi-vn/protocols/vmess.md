@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-03 06:30:36 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-03 12:38:55 UTC
 
-**Nút đạt yêu cầu** · 12025
+**Nút đạt yêu cầu** · 11848
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,35 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 6950 |
-| 🇸🇬 Singapore | 758 |
-| 🇨🇦 Canada | 750 |
-| 🇫🇷 Pháp | 480 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 433 |
-| 🇯🇵 Nhật Bản | 352 |
-| 🇰🇷 Hàn Quốc | 300 |
-| 🇦🇹 Áo | 277 |
+| 🇺🇸 Hoa Kỳ | 6932 |
+| 🇨🇦 Canada | 764 |
+| 🇸🇬 Singapore | 730 |
+| 🇫🇷 Pháp | 483 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 398 |
+| 🇯🇵 Nhật Bản | 353 |
+| 🇰🇷 Hàn Quốc | 282 |
+| 🇦🇹 Áo | 279 |
 | 🇧🇷 Brazil | 276 |
-| 🇬🇧 Vương quốc Anh | 273 |
-| 🇮🇳 Ấn Độ | 237 |
-| 🇩🇪 Đức | 236 |
+| 🇬🇧 Vương quốc Anh | 267 |
+| 🇩🇪 Đức | 235 |
 | 🇸🇪 Thụy Điển | 210 |
-| 🇰🇿 Kazakhstan | 161 |
+| 🇮🇳 Ấn Độ | 180 |
+| 🇰🇿 Kazakhstan | 151 |
 | 🇳🇱 Hà Lan | 99 |
-| 🇨🇭 Thụy Sĩ | 88 |
-| 🇲🇾 Malaysia | 84 |
-| 🇨🇳 Trung Quốc | 22 |
-| 🇲🇽 Mexico | 20 |
-| 🇨🇱 Chile | 16 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 2 |
+| 🇨🇭 Thụy Sĩ | 90 |
+| 🇲🇾 Malaysia | 85 |
+| 🇨🇱 Chile | 11 |
+| 🇨🇳 Trung Quốc | 11 |
+| 🇲🇽 Mexico | 11 |
 | 🇹🇼 Đài Loan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · N3GH | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · DNY0 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · GY3Y | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · GNJV | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
-| 🇫🇷 Pháp · ZEY9 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · PVBM | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 27/27 |
+| 🇫🇷 Pháp · PTWN | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · GXDC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
+| 🇫🇷 Pháp · 88YQ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · GNJV | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 23/23 |
 

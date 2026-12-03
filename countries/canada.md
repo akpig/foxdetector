@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-03 06:30:36 UTC
+**Latest completed test** · 2026-12-03 12:38:55 UTC
 
-**Passed nodes** · 1238
+**Passed nodes** · 1066
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,17 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VMess | 750 |
-| VLESS | 285 |
-| Shadowsocks | 202 |
-| AnyTLS | 1 |
+| VMess | 764 |
+| Shadowsocks | 201 |
+| VLESS | 101 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · 34EZ | VLESS | 43 ms (🇫🇷 France) | 21/21 |
-| 🇨🇦 Canada · THJ6 | Shadowsocks | 85 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · X3MD | Shadowsocks | 85 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · K8P1 | Shadowsocks | 86 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · 86H2 | Shadowsocks | 86 ms (🇫🇷 France) | 21/21 |
+| 🇨🇦 Canada · FKBV | VLESS | 24 ms (🇫🇷 France) | 22/22 |
+| 🇨🇦 Canada · FAEM | VLESS | 59 ms (🇫🇷 France) | 22/22 |
+| 🇨🇦 Canada · 90WS | VLESS | 75 ms (🇫🇷 France) | 22/22 |
+| 🇨🇦 Canada · CS0Z | VLESS | 75 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · 5SAP | Shadowsocks | 84 ms (🇫🇷 France) | 28/28 |
 

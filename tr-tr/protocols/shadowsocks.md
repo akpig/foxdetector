@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-03 06:30:36 UTC
+**Son testin tamamlanma zamanı** · 2026-12-03 12:38:55 UTC
 
-**Testi geçen düğümler** · 4609
+**Testi geçen düğümler** · 4563
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,28 +15,28 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1590 |
-| 🇯🇵 Japonya | 1158 |
-| 🇳🇱 Hollanda | 384 |
-| 🇫🇷 Fransa | 243 |
-| 🇮🇹 İtalya | 226 |
-| 🇨🇦 Kanada | 202 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1588 |
+| 🇯🇵 Japonya | 1137 |
+| 🇳🇱 Hollanda | 380 |
+| 🇫🇷 Fransa | 242 |
+| 🇮🇹 İtalya | 225 |
+| 🇨🇦 Kanada | 201 |
 | 🇬🇧 Birleşik Krallık | 200 |
-| 🇩🇪 Almanya | 140 |
+| 🇩🇪 Almanya | 137 |
 | 🇨🇭 İsviçre | 123 |
-| 🇸🇬 Singapur | 106 |
-| 🇦🇱 Arnavutluk | 43 |
+| 🇸🇬 Singapur | 102 |
+| 🇦🇱 Arnavutluk | 40 |
 | 🇦🇹 Avusturya | 35 |
 | 🇪🇸 İspanya | 35 |
 | 🇸🇪 İsveç | 30 |
-| 🇰🇷 Güney Kore | 21 |
-| 🇧🇬 Bulgaristan | 14 |
-| 🇹🇷 Türkiye | 14 |
-| 🇱🇹 Litvanya | 11 |
+| 🇰🇷 Güney Kore | 17 |
+| 🇧🇬 Bulgaristan | 15 |
+| 🇹🇷 Türkiye | 13 |
+| 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
 | 🇱🇻 Letonya | 9 |
 | 🇷🇴 Romanya | 4 |
-| 🇿🇦 Güney Afrika | 3 |
+| 🇿🇦 Güney Afrika | 2 |
 | 🇨🇱 Şili | 1 |
 | 🇨🇴 Kolombiya | 1 |
 | 🇪🇬 Mısır | 1 |
@@ -50,9 +50,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · G6M7 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · G05N | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · HCF4 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
-| 🇫🇷 Fransa · DX9Z | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 26/26 |
-| 🇫🇷 Fransa · TSCF | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 22/22 |
+| 🇬🇧 Birleşik Krallık · SRW8 | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 27/27 |
+| 🇫🇷 Fransa · MKC7 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · EN2S | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 6PVN | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YQVT | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 
