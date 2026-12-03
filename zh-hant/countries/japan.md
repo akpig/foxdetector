@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-03 00:22:01 UTC
+**最近完成檢測** · 2026-12-03 06:30:36 UTC
 
-**通過節點** · 1759
+**通過節點** · 1971
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| Shadowsocks | 1168 |
-| VMess | 359 |
-| VLESS | 214 |
-| TUIC | 11 |
-| Hysteria2 | 3 |
-| AnyTLS | 2 |
-| Trojan | 2 |
+| Shadowsocks | 1158 |
+| VLESS | 436 |
+| VMess | 352 |
+| TUIC | 19 |
+| Hysteria2 | 4 |
+| AnyTLS | 1 |
+| Trojan | 1 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇯🇵 日本 · MW7E | VLESS | 214 ms (🇫🇷 法國) | 24/24 |
-| 🇯🇵 日本 · D9Q3 | Shadowsocks | 217 ms (🇫🇷 法國) | 21/21 |
-| 🇯🇵 日本 · RGMN | VLESS | 217 ms (🇫🇷 法國) | 28/28 |
-| 🇯🇵 日本 · 7G7D | Shadowsocks | 218 ms (🇫🇷 法國) | 26/26 |
-| 🇯🇵 日本 · V2MJ | Shadowsocks | 219 ms (🇫🇷 法國) | 28/28 |
+| 🇯🇵 日本 · MN4M | Shadowsocks | 216 ms (🇫🇷 法國) | 28/28 |
+| 🇯🇵 日本 · WBQR | VLESS | 218 ms (🇫🇷 法國) | 28/28 |
+| 🇯🇵 日本 · 4HD4 | Shadowsocks | 219 ms (🇫🇷 法國) | 28/28 |
+| 🇯🇵 日本 · S1NV | Shadowsocks | 219 ms (🇫🇷 法國) | 26/26 |
+| 🇯🇵 日本 · RPTK | Shadowsocks | 219 ms (🇫🇷 法國) | 28/28 |
 
