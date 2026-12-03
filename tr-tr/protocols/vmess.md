@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-03 12:38:55 UTC
+**Son testin tamamlanma zamanı** · 2026-12-03 18:53:33 UTC
 
-**Testi geçen düğümler** · 11848
+**Testi geçen düğümler** · 11953
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,33 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 6932 |
-| 🇨🇦 Kanada | 764 |
-| 🇸🇬 Singapur | 730 |
-| 🇫🇷 Fransa | 483 |
-| 🇭🇰 Çin Hong Kong ÖİB | 398 |
-| 🇯🇵 Japonya | 353 |
-| 🇰🇷 Güney Kore | 282 |
-| 🇦🇹 Avusturya | 279 |
-| 🇧🇷 Brezilya | 276 |
-| 🇬🇧 Birleşik Krallık | 267 |
-| 🇩🇪 Almanya | 235 |
-| 🇸🇪 İsveç | 210 |
-| 🇮🇳 Hindistan | 180 |
-| 🇰🇿 Kazakistan | 151 |
-| 🇳🇱 Hollanda | 99 |
-| 🇨🇭 İsviçre | 90 |
-| 🇲🇾 Malezya | 85 |
-| 🇨🇱 Şili | 11 |
+| 🇺🇸 Amerika Birleşik Devletleri | 6961 |
+| 🇨🇦 Kanada | 772 |
+| 🇸🇬 Singapur | 737 |
+| 🇫🇷 Fransa | 491 |
+| 🇭🇰 Çin Hong Kong ÖİB | 423 |
+| 🇯🇵 Japonya | 370 |
+| 🇰🇷 Güney Kore | 285 |
+| 🇦🇹 Avusturya | 281 |
+| 🇧🇷 Brezilya | 277 |
+| 🇬🇧 Birleşik Krallık | 256 |
+| 🇩🇪 Almanya | 240 |
+| 🇮🇳 Hindistan | 227 |
+| 🇸🇪 İsveç | 212 |
+| 🇰🇿 Kazakistan | 118 |
+| 🇳🇱 Hollanda | 101 |
+| 🇨🇭 İsviçre | 91 |
+| 🇲🇾 Malezya | 88 |
+| 🇨🇱 Şili | 12 |
 | 🇨🇳 Çin | 11 |
-| 🇲🇽 Meksika | 11 |
-| 🇹🇼 Tayvan | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · PVBM | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · PTWN | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · GXDC | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 22/22 |
-| 🇫🇷 Fransa · 88YQ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · GNJV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 23/23 |
+| 🇫🇷 Fransa · BDWV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 21/21 |
+| 🇫🇷 Fransa · TKBA | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · BQJW | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · TB83 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · BCPZ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 23/23 |
 

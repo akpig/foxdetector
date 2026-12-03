@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-03 12:38:55 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-03 18:53:33 UTC
 
-**Nút đạt yêu cầu** · 4563
+**Nút đạt yêu cầu** · 4479
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,27 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1588 |
-| 🇯🇵 Nhật Bản | 1137 |
-| 🇳🇱 Hà Lan | 380 |
-| 🇫🇷 Pháp | 242 |
-| 🇮🇹 Italy | 225 |
-| 🇨🇦 Canada | 201 |
-| 🇬🇧 Vương quốc Anh | 200 |
-| 🇩🇪 Đức | 137 |
-| 🇨🇭 Thụy Sĩ | 123 |
-| 🇸🇬 Singapore | 102 |
-| 🇦🇱 Albania | 40 |
-| 🇦🇹 Áo | 35 |
-| 🇪🇸 Tây Ban Nha | 35 |
-| 🇸🇪 Thụy Điển | 30 |
-| 🇰🇷 Hàn Quốc | 17 |
+| 🇺🇸 Hoa Kỳ | 1542 |
+| 🇯🇵 Nhật Bản | 1150 |
+| 🇳🇱 Hà Lan | 374 |
+| 🇫🇷 Pháp | 248 |
+| 🇮🇹 Italy | 212 |
+| 🇨🇦 Canada | 177 |
+| 🇬🇧 Vương quốc Anh | 176 |
+| 🇩🇪 Đức | 145 |
+| 🇨🇭 Thụy Sĩ | 130 |
+| 🇸🇬 Singapore | 112 |
+| 🇦🇹 Áo | 38 |
+| 🇪🇸 Tây Ban Nha | 36 |
+| 🇦🇱 Albania | 32 |
+| 🇸🇪 Thụy Điển | 31 |
+| 🇰🇷 Hàn Quốc | 18 |
 | 🇧🇬 Bulgaria | 15 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 13 |
-| 🇱🇹 Litva | 10 |
+| 🇱🇹 Litva | 11 |
 | 🇵🇱 Ba Lan | 10 |
 | 🇱🇻 Latvia | 9 |
 | 🇷🇴 Romania | 4 |
 | 🇿🇦 Nam Phi | 2 |
-| 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇪🇬 Ai Cập | 1 |
 | 🇫🇮 Phần Lan | 1 |
@@ -50,9 +48,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · SRW8 | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 27/27 |
-| 🇫🇷 Pháp · MKC7 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · EN2S | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · DX9Z | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 | 🇫🇷 Pháp · 6PVN | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · YQVT | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · HCF4 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 26/26 |
+| 🇫🇷 Pháp · S2TH | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · CGGG | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 

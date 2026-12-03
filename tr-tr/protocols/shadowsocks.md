@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-03 12:38:55 UTC
+**Son testin tamamlanma zamanı** · 2026-12-03 18:53:33 UTC
 
-**Testi geçen düğümler** · 4563
+**Testi geçen düğümler** · 4479
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,27 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1588 |
-| 🇯🇵 Japonya | 1137 |
-| 🇳🇱 Hollanda | 380 |
-| 🇫🇷 Fransa | 242 |
-| 🇮🇹 İtalya | 225 |
-| 🇨🇦 Kanada | 201 |
-| 🇬🇧 Birleşik Krallık | 200 |
-| 🇩🇪 Almanya | 137 |
-| 🇨🇭 İsviçre | 123 |
-| 🇸🇬 Singapur | 102 |
-| 🇦🇱 Arnavutluk | 40 |
-| 🇦🇹 Avusturya | 35 |
-| 🇪🇸 İspanya | 35 |
-| 🇸🇪 İsveç | 30 |
-| 🇰🇷 Güney Kore | 17 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1542 |
+| 🇯🇵 Japonya | 1150 |
+| 🇳🇱 Hollanda | 374 |
+| 🇫🇷 Fransa | 248 |
+| 🇮🇹 İtalya | 212 |
+| 🇨🇦 Kanada | 177 |
+| 🇬🇧 Birleşik Krallık | 176 |
+| 🇩🇪 Almanya | 145 |
+| 🇨🇭 İsviçre | 130 |
+| 🇸🇬 Singapur | 112 |
+| 🇦🇹 Avusturya | 38 |
+| 🇪🇸 İspanya | 36 |
+| 🇦🇱 Arnavutluk | 32 |
+| 🇸🇪 İsveç | 31 |
+| 🇰🇷 Güney Kore | 18 |
 | 🇧🇬 Bulgaristan | 15 |
-| 🇹🇷 Türkiye | 13 |
-| 🇱🇹 Litvanya | 10 |
+| 🇱🇹 Litvanya | 11 |
 | 🇵🇱 Polonya | 10 |
 | 🇱🇻 Letonya | 9 |
 | 🇷🇴 Romanya | 4 |
 | 🇿🇦 Güney Afrika | 2 |
-| 🇨🇱 Şili | 1 |
 | 🇨🇴 Kolombiya | 1 |
 | 🇪🇬 Mısır | 1 |
 | 🇫🇮 Finlandiya | 1 |
@@ -50,9 +48,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · SRW8 | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · MKC7 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · EN2S | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · DX9Z | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · 6PVN | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · YQVT | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · HCF4 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 26/26 |
+| 🇫🇷 Fransa · S2TH | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · CGGG | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 

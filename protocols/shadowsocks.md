@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-03 12:38:55 UTC
+**Latest completed test** · 2026-12-03 18:53:33 UTC
 
-**Passed nodes** · 4563
+**Passed nodes** · 4479
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,27 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1588 |
-| 🇯🇵 Japan | 1137 |
-| 🇳🇱 Netherlands | 380 |
-| 🇫🇷 France | 242 |
-| 🇮🇹 Italy | 225 |
-| 🇨🇦 Canada | 201 |
-| 🇬🇧 United Kingdom | 200 |
-| 🇩🇪 Germany | 137 |
-| 🇨🇭 Switzerland | 123 |
-| 🇸🇬 Singapore | 102 |
-| 🇦🇱 Albania | 40 |
-| 🇦🇹 Austria | 35 |
-| 🇪🇸 Spain | 35 |
-| 🇸🇪 Sweden | 30 |
-| 🇰🇷 South Korea | 17 |
+| 🇺🇸 United States | 1542 |
+| 🇯🇵 Japan | 1150 |
+| 🇳🇱 Netherlands | 374 |
+| 🇫🇷 France | 248 |
+| 🇮🇹 Italy | 212 |
+| 🇨🇦 Canada | 177 |
+| 🇬🇧 United Kingdom | 176 |
+| 🇩🇪 Germany | 145 |
+| 🇨🇭 Switzerland | 130 |
+| 🇸🇬 Singapore | 112 |
+| 🇦🇹 Austria | 38 |
+| 🇪🇸 Spain | 36 |
+| 🇦🇱 Albania | 32 |
+| 🇸🇪 Sweden | 31 |
+| 🇰🇷 South Korea | 18 |
 | 🇧🇬 Bulgaria | 15 |
-| 🇹🇷 Turkey | 13 |
-| 🇱🇹 Lithuania | 10 |
+| 🇱🇹 Lithuania | 11 |
 | 🇵🇱 Poland | 10 |
 | 🇱🇻 Latvia | 9 |
 | 🇷🇴 Romania | 4 |
 | 🇿🇦 South Africa | 2 |
-| 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇪🇬 Egypt | 1 |
 | 🇫🇮 Finland | 1 |
@@ -50,9 +48,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · SRW8 | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · MKC7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · EN2S | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · DX9Z | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · 6PVN | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · YQVT | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · HCF4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · S2TH | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · CGGG | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

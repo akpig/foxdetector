@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2026-12-03 12:38:55 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2026-12-03 18:53:33 UTC
 
-**جانچ میں کامیاب نوڈز** · 1623
+**جانچ میں کامیاب نوڈز** · 1640
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| Shadowsocks | 1137 |
-| VMess | 353 |
-| VLESS | 120 |
+| Shadowsocks | 1150 |
+| VMess | 370 |
+| VLESS | 105 |
+| Trojan | 6 |
 | Hysteria2 | 5 |
-| TUIC | 4 |
-| AnyTLS | 2 |
-| Trojan | 2 |
+| TUIC | 3 |
+| AnyTLS | 1 |
 
 ## ٹیسٹ میں کامیاب نوڈز کے نمونے
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇯🇵 جاپان · R7SS | Shadowsocks | 216 ms (🇫🇷 فرانس) | 28/28 |
-| 🇯🇵 جاپان · M0BH | VLESS | 217 ms (🇫🇷 فرانس) | 27/27 |
-| 🇯🇵 جاپان · Q3EP | VLESS | 218 ms (🇫🇷 فرانس) | 28/28 |
-| 🇯🇵 جاپان · V2MJ | Shadowsocks | 219 ms (🇫🇷 فرانس) | 28/28 |
-| 🇯🇵 جاپان · Y9AW | Shadowsocks | 219 ms (🇫🇷 فرانس) | 28/28 |
+| 🇯🇵 جاپان · ZS9B | VLESS | 223 ms (🇫🇷 فرانس) | 28/28 |
+| 🇯🇵 جاپان · EQBF | VLESS | 225 ms (🇫🇷 فرانس) | 22/22 |
+| 🇯🇵 جاپان · CBE1 | Shadowsocks | 228 ms (🇫🇷 فرانس) | 28/28 |
+| 🇯🇵 جاپان · KVYW | Shadowsocks | 228 ms (🇫🇷 فرانس) | 28/28 |
+| 🇯🇵 جاپان · 6C4H | VLESS | 228 ms (🇫🇷 فرانس) | 28/28 |
 
