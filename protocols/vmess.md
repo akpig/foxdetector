@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-02 18:31:24 UTC
+**Latest completed test** · 2026-12-03 00:22:01 UTC
 
-**Passed nodes** · 11346
+**Passed nodes** · 11840
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,35 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 6548 |
-| 🇸🇬 Singapore | 735 |
-| 🇨🇦 Canada | 734 |
-| 🇫🇷 France | 466 |
-| 🇭🇰 Hong Kong SAR China | 374 |
-| 🇯🇵 Japan | 343 |
-| 🇰🇷 South Korea | 287 |
-| 🇧🇷 Brazil | 263 |
-| 🇦🇹 Austria | 255 |
-| 🇬🇧 United Kingdom | 244 |
-| 🇩🇪 Germany | 223 |
-| 🇸🇪 Sweden | 203 |
-| 🇮🇳 India | 198 |
-| 🇰🇿 Kazakhstan | 168 |
-| 🇳🇱 Netherlands | 97 |
-| 🇨🇭 Switzerland | 85 |
-| 🇲🇾 Malaysia | 84 |
-| 🇨🇳 China | 20 |
-| 🇲🇽 Mexico | 17 |
-| 🇨🇱 Chile | 1 |
-| 🇹🇼 Taiwan | 1 |
+| 🇺🇸 United States | 6835 |
+| 🇸🇬 Singapore | 751 |
+| 🇨🇦 Canada | 738 |
+| 🇫🇷 France | 474 |
+| 🇭🇰 Hong Kong SAR China | 436 |
+| 🇯🇵 Japan | 359 |
+| 🇰🇷 South Korea | 299 |
+| 🇬🇧 United Kingdom | 277 |
+| 🇧🇷 Brazil | 265 |
+| 🇦🇹 Austria | 257 |
+| 🇩🇪 Germany | 231 |
+| 🇸🇪 Sweden | 207 |
+| 🇮🇳 India | 206 |
+| 🇰🇿 Kazakhstan | 176 |
+| 🇳🇱 Netherlands | 99 |
+| 🇲🇾 Malaysia | 89 |
+| 🇨🇭 Switzerland | 87 |
+| 🇨🇳 China | 21 |
+| 🇲🇽 Mexico | 18 |
+| 🇨🇱 Chile | 13 |
+| 🇹🇼 Taiwan | 2 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · PSYY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6ES5 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 58HS | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
-| 🇫🇷 France · 8CQN | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · QDJ4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 23/23 |
+| 🇫🇷 France · GNJV | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
+| 🇫🇷 France · GXDC | 🇫🇷 France | 10 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · END6 | 🇫🇷 France | 10 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · HAYP | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 9K5V | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
 

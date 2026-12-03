@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-02 18:31:24 UTC
+**Son testin tamamlanma zamanı** · 2026-12-03 00:22:01 UTC
 
-**Testi geçen düğümler** · 4507
+**Testi geçen düğümler** · 4623
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,44 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1587 |
-| 🇯🇵 Japonya | 1105 |
-| 🇳🇱 Hollanda | 377 |
-| 🇫🇷 Fransa | 240 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1590 |
+| 🇯🇵 Japonya | 1168 |
+| 🇳🇱 Hollanda | 383 |
+| 🇫🇷 Fransa | 243 |
 | 🇮🇹 İtalya | 226 |
+| 🇨🇦 Kanada | 202 |
 | 🇬🇧 Birleşik Krallık | 200 |
-| 🇨🇦 Kanada | 189 |
-| 🇩🇪 Almanya | 136 |
+| 🇩🇪 Almanya | 140 |
 | 🇨🇭 İsviçre | 123 |
-| 🇸🇬 Singapur | 107 |
+| 🇸🇬 Singapur | 106 |
+| 🇦🇱 Arnavutluk | 48 |
 | 🇦🇹 Avusturya | 35 |
-| 🇪🇸 İspanya | 33 |
-| 🇦🇱 Arnavutluk | 32 |
+| 🇪🇸 İspanya | 35 |
 | 🇸🇪 İsveç | 30 |
-| 🇰🇷 Güney Kore | 21 |
+| 🇰🇷 Güney Kore | 20 |
+| 🇹🇷 Türkiye | 15 |
 | 🇧🇬 Bulgaristan | 14 |
 | 🇱🇹 Litvanya | 11 |
-| 🇵🇱 Polonya | 11 |
+| 🇵🇱 Polonya | 10 |
 | 🇱🇻 Letonya | 9 |
-| 🇹🇷 Türkiye | 8 |
 | 🇷🇴 Romanya | 4 |
-| 🇭🇰 Çin Hong Kong ÖİB | 2 |
-| 🇿🇦 Güney Afrika | 2 |
+| 🇿🇦 Güney Afrika | 3 |
+| 🇨🇱 Şili | 1 |
 | 🇨🇴 Kolombiya | 1 |
 | 🇪🇬 Mısır | 1 |
 | 🇫🇮 Finlandiya | 1 |
+| 🇭🇰 Çin Hong Kong ÖİB | 1 |
 | 🇮🇳 Hindistan | 1 |
 | 🇲🇾 Malezya | 1 |
+| 🇷🇺 Rusya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · YEP5 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · DDEB | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · YQVT | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · G6M7 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 825T | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 2VDQ | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 56RW | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · EMNJ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · PGBM | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · Y4XY | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 
