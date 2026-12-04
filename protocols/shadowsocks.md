@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-03 18:53:33 UTC
+**Latest completed test** · 2026-12-04 00:37:07 UTC
 
-**Passed nodes** · 4479
+**Passed nodes** · 4548
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,45 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1542 |
-| 🇯🇵 Japan | 1150 |
-| 🇳🇱 Netherlands | 374 |
-| 🇫🇷 France | 248 |
-| 🇮🇹 Italy | 212 |
+| 🇺🇸 United States | 1545 |
+| 🇯🇵 Japan | 1194 |
+| 🇳🇱 Netherlands | 373 |
+| 🇫🇷 France | 254 |
+| 🇮🇹 Italy | 208 |
 | 🇨🇦 Canada | 177 |
-| 🇬🇧 United Kingdom | 176 |
-| 🇩🇪 Germany | 145 |
-| 🇨🇭 Switzerland | 130 |
-| 🇸🇬 Singapore | 112 |
-| 🇦🇹 Austria | 38 |
+| 🇬🇧 United Kingdom | 175 |
+| 🇩🇪 Germany | 152 |
+| 🇨🇭 Switzerland | 122 |
+| 🇸🇬 Singapore | 104 |
+| 🇦🇱 Albania | 52 |
 | 🇪🇸 Spain | 36 |
-| 🇦🇱 Albania | 32 |
+| 🇦🇹 Austria | 32 |
 | 🇸🇪 Sweden | 31 |
-| 🇰🇷 South Korea | 18 |
+| 🇰🇷 South Korea | 17 |
 | 🇧🇬 Bulgaria | 15 |
+| 🇹🇷 Turkey | 15 |
 | 🇱🇹 Lithuania | 11 |
-| 🇵🇱 Poland | 10 |
+| 🇵🇱 Poland | 11 |
 | 🇱🇻 Latvia | 9 |
 | 🇷🇴 Romania | 4 |
 | 🇿🇦 South Africa | 2 |
+| 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇪🇬 Egypt | 1 |
 | 🇫🇮 Finland | 1 |
 | 🇭🇰 Hong Kong SAR China | 1 |
 | 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
+| 🇵🇭 Philippines | 1 |
 | 🇷🇺 Russia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · DX9Z | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 32XR | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · 6PVN | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · HCF4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 26/26 |
-| 🇫🇷 France · S2TH | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · CGGG | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · YEP5 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · HCF4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 27/27 |
+| 🇳🇱 Netherlands · QB0P | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 24/24 |
 
