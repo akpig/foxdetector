@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-04 00:37:07 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-04 06:47:12 UTC
 
-**Nút đạt yêu cầu** · 12778
+**Nút đạt yêu cầu** · 13030
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,34 +15,37 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 7527 |
-| 🇨🇦 Canada | 797 |
-| 🇸🇬 Singapore | 640 |
-| 🇫🇷 Pháp | 515 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 471 |
-| 🇯🇵 Nhật Bản | 376 |
-| 🇰🇷 Hàn Quốc | 322 |
-| 🇦🇹 Áo | 300 |
-| 🇬🇧 Vương quốc Anh | 291 |
-| 🇧🇷 Brazil | 289 |
-| 🇩🇪 Đức | 262 |
-| 🇮🇳 Ấn Độ | 256 |
-| 🇸🇪 Thụy Điển | 222 |
-| 🇰🇿 Kazakhstan | 185 |
-| 🇳🇱 Hà Lan | 105 |
-| 🇨🇭 Thụy Sĩ | 99 |
-| 🇲🇾 Malaysia | 92 |
-| 🇨🇱 Chile | 16 |
-| 🇨🇳 Trung Quốc | 11 |
-| 🇹🇼 Đài Loan | 2 |
+| 🇺🇸 Hoa Kỳ | 7706 |
+| 🇨🇦 Canada | 825 |
+| 🇸🇬 Singapore | 638 |
+| 🇫🇷 Pháp | 537 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 469 |
+| 🇯🇵 Nhật Bản | 372 |
+| 🇰🇷 Hàn Quốc | 315 |
+| 🇦🇹 Áo | 312 |
+| 🇧🇷 Brazil | 295 |
+| 🇬🇧 Vương quốc Anh | 289 |
+| 🇩🇪 Đức | 277 |
+| 🇮🇳 Ấn Độ | 247 |
+| 🇸🇪 Thụy Điển | 228 |
+| 🇰🇿 Kazakhstan | 165 |
+| 🇳🇱 Hà Lan | 109 |
+| 🇨🇭 Thụy Sĩ | 100 |
+| 🇲🇾 Malaysia | 88 |
+| 🇨🇱 Chile | 21 |
+| 🇲🇽 Mexico | 18 |
+| 🇨🇳 Trung Quốc | 13 |
+| 🇹🇼 Đài Loan | 3 |
+| 🇫🇮 Phần Lan | 2 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
 | 🇫🇷 Pháp · 2VD8 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · GY3Y | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 6ES5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2X38 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · N3GH | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · F9TC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · GXDC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · 0NMA | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · BCPZ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 25/25 |
 

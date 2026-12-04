@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-04 00:37:07 UTC
+**Latest completed test** · 2026-12-04 06:47:12 UTC
 
-**Passed nodes** · 12778
+**Passed nodes** · 13030
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,34 +15,37 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 7527 |
-| 🇨🇦 Canada | 797 |
-| 🇸🇬 Singapore | 640 |
-| 🇫🇷 France | 515 |
-| 🇭🇰 Hong Kong SAR China | 471 |
-| 🇯🇵 Japan | 376 |
-| 🇰🇷 South Korea | 322 |
-| 🇦🇹 Austria | 300 |
-| 🇬🇧 United Kingdom | 291 |
-| 🇧🇷 Brazil | 289 |
-| 🇩🇪 Germany | 262 |
-| 🇮🇳 India | 256 |
-| 🇸🇪 Sweden | 222 |
-| 🇰🇿 Kazakhstan | 185 |
-| 🇳🇱 Netherlands | 105 |
-| 🇨🇭 Switzerland | 99 |
-| 🇲🇾 Malaysia | 92 |
-| 🇨🇱 Chile | 16 |
-| 🇨🇳 China | 11 |
-| 🇹🇼 Taiwan | 2 |
+| 🇺🇸 United States | 7706 |
+| 🇨🇦 Canada | 825 |
+| 🇸🇬 Singapore | 638 |
+| 🇫🇷 France | 537 |
+| 🇭🇰 Hong Kong SAR China | 469 |
+| 🇯🇵 Japan | 372 |
+| 🇰🇷 South Korea | 315 |
+| 🇦🇹 Austria | 312 |
+| 🇧🇷 Brazil | 295 |
+| 🇬🇧 United Kingdom | 289 |
+| 🇩🇪 Germany | 277 |
+| 🇮🇳 India | 247 |
+| 🇸🇪 Sweden | 228 |
+| 🇰🇿 Kazakhstan | 165 |
+| 🇳🇱 Netherlands | 109 |
+| 🇨🇭 Switzerland | 100 |
+| 🇲🇾 Malaysia | 88 |
+| 🇨🇱 Chile | 21 |
+| 🇲🇽 Mexico | 18 |
+| 🇨🇳 China | 13 |
+| 🇹🇼 Taiwan | 3 |
+| 🇫🇮 Finland | 2 |
+| 🇹🇷 Turkey | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
 | 🇫🇷 France · 2VD8 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6ES5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2X38 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · N3GH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · F9TC | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · GXDC | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · 0NMA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · BCPZ | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
 
