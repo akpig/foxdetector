@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-12-04 12:54:35 UTC
+**Son testin tamamlanma zamanı** · 2026-12-04 19:05:23 UTC
 
-**Testi geçen düğümler** · 19474  
-**Çıkış konumları** · 54  
+**Testi geçen düğümler** · 19749  
+**Çıkış konumları** · 53  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 🇨🇦 Kanada · X826 | 🇨🇦 Kanada | Shadowsocks | 93 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 8 | 🇫🇷 Fransa · 1KZ4 | 🇫🇷 Fransa | VMess | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 14 | 🇺🇸 Amerika Birleşik Devletleri · 94EW | 🇺🇸 Amerika Birleşik Devletleri | VMess | 91 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 16 | 🇫🇷 Fransa · YSHB | 🇫🇷 Fransa | VMess | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 21 | 🇺🇸 Amerika Birleşik Devletleri · EKAP | 🇺🇸 Amerika Birleşik Devletleri | VMess | 90 ms (🇫🇷 Fransa) | 20 | 22/22 |
+| 6 | 🇫🇷 Fransa · EQDN | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 23/23 |
+| 14 | 🇫🇷 Fransa · 1KZ4 | 🇫🇷 Fransa | VMess | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 18 | 🇫🇷 Fransa · YSHB | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 20 | 🇫🇷 Fransa · 5SNJ | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 27 | 🇨🇦 Kanada · C395 | 🇨🇦 Kanada | VMess | 93 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 

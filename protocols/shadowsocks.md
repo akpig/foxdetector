@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-04 12:54:35 UTC
+**Latest completed test** · 2026-12-04 19:05:23 UTC
 
-**Passed nodes** · 4672
+**Passed nodes** · 4597
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,27 +15,27 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1595 |
-| 🇯🇵 Japan | 1248 |
+| 🇺🇸 United States | 1597 |
+| 🇯🇵 Japan | 1191 |
 | 🇳🇱 Netherlands | 384 |
-| 🇫🇷 France | 259 |
-| 🇮🇹 Italy | 213 |
-| 🇬🇧 United Kingdom | 181 |
-| 🇨🇦 Canada | 179 |
-| 🇩🇪 Germany | 155 |
-| 🇨🇭 Switzerland | 126 |
+| 🇫🇷 France | 258 |
+| 🇮🇹 Italy | 214 |
+| 🇬🇧 United Kingdom | 183 |
+| 🇨🇦 Canada | 159 |
+| 🇩🇪 Germany | 150 |
+| 🇨🇭 Switzerland | 127 |
 | 🇸🇬 Singapore | 107 |
-| 🇪🇸 Spain | 36 |
-| 🇦🇱 Albania | 34 |
+| 🇦🇱 Albania | 37 |
+| 🇪🇸 Spain | 37 |
 | 🇦🇹 Austria | 33 |
 | 🇸🇪 Sweden | 32 |
-| 🇰🇷 South Korea | 17 |
-| 🇧🇬 Bulgaria | 16 |
+| 🇰🇷 South Korea | 19 |
+| 🇧🇬 Bulgaria | 17 |
 | 🇱🇹 Lithuania | 11 |
-| 🇹🇷 Turkey | 11 |
-| 🇵🇱 Poland | 9 |
-| 🇱🇻 Latvia | 8 |
+| 🇵🇱 Poland | 11 |
+| 🇱🇻 Latvia | 9 |
 | 🇷🇴 Romania | 5 |
+| 🇹🇷 Turkey | 3 |
 | 🇭🇰 Hong Kong SAR China | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇨🇱 Chile | 1 |
@@ -52,9 +52,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · FFH7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · TSCF | 🇫🇷 France | 11 ms (🇫🇷 France) | 27/27 |
-| 🇳🇱 Netherlands · HWTS | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · FWD5 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · G3R5 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · HCF4 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2RDB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 9JW4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 73D5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · VGTM | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 
