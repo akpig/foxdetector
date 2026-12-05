@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-05 13:05:05 UTC
+**Latest completed test** · 2026-12-05 19:19:08 UTC
 
-**Passed nodes** · 15649
+**Passed nodes** · 15877
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,34 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 9635 |
-| 🇨🇦 Canada | 993 |
-| 🇸🇬 Singapore | 726 |
-| 🇫🇷 France | 638 |
-| 🇭🇰 Hong Kong SAR China | 504 |
-| 🇯🇵 Japan | 427 |
-| 🇦🇹 Austria | 403 |
-| 🇩🇪 Germany | 353 |
-| 🇧🇷 Brazil | 348 |
-| 🇬🇧 United Kingdom | 316 |
-| 🇰🇷 South Korea | 292 |
-| 🇸🇪 Sweden | 277 |
-| 🇰🇿 Kazakhstan | 201 |
-| 🇮🇳 India | 188 |
-| 🇳🇱 Netherlands | 128 |
-| 🇨🇭 Switzerland | 120 |
-| 🇲🇾 Malaysia | 76 |
-| 🇮🇷 Iran | 12 |
-| 🇨🇳 China | 11 |
-| 🇹🇼 Taiwan | 1 |
+| 🇺🇸 United States | 9778 |
+| 🇨🇦 Canada | 1006 |
+| 🇸🇬 Singapore | 737 |
+| 🇫🇷 France | 653 |
+| 🇭🇰 Hong Kong SAR China | 515 |
+| 🇯🇵 Japan | 440 |
+| 🇦🇹 Austria | 418 |
+| 🇧🇷 Brazil | 365 |
+| 🇩🇪 Germany | 365 |
+| 🇬🇧 United Kingdom | 328 |
+| 🇸🇪 Sweden | 280 |
+| 🇮🇳 India | 270 |
+| 🇰🇷 South Korea | 210 |
+| 🇰🇿 Kazakhstan | 172 |
+| 🇳🇱 Netherlands | 129 |
+| 🇨🇭 Switzerland | 122 |
+| 🇲🇾 Malaysia | 80 |
+| 🇨🇳 China | 9 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · D7Z0 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · HAYP | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 3Z57 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 4SEY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 9G6T | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8E35 | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
+| 🇫🇷 France · DE5P | 🇫🇷 France | 10 ms (🇫🇷 France) | 27/27 |
+| 🇫🇷 France · RE6C | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
+| 🇫🇷 France · GXDC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · BJ45 | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
 

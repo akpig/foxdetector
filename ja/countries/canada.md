@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-05 13:05:05 UTC
+**直近の検証完了時刻** · 2026-12-05 19:19:08 UTC
 
-**検証に合格したノード** · 1267
+**検証に合格したノード** · 1271
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VMess | 993 |
-| Shadowsocks | 187 |
-| VLESS | 86 |
+| VMess | 1006 |
+| Shadowsocks | 185 |
+| VLESS | 79 |
 | AnyTLS | 1 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇨🇦 カナダ · X3N0 | VLESS | 7 ms (🇫🇷 フランス) | 22/22 |
-| 🇨🇦 カナダ · K24R | VLESS | 9 ms (🇫🇷 フランス) | 20/20 |
-| 🇨🇦 カナダ · 34EZ | VLESS | 11 ms (🇫🇷 フランス) | 28/28 |
-| 🇨🇦 カナダ · FKBV | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
-| 🇨🇦 カナダ · MJG2 | VLESS | 19 ms (🇫🇷 フランス) | 20/20 |
+| 🇨🇦 カナダ · K24R | VLESS | 6 ms (🇫🇷 フランス) | 21/21 |
+| 🇨🇦 カナダ · JPQA | VLESS | 7 ms (🇫🇷 フランス) | 23/23 |
+| 🇨🇦 カナダ · 34EZ | VLESS | 8 ms (🇫🇷 フランス) | 28/28 |
+| 🇨🇦 カナダ · SJ6N | VLESS | 8 ms (🇫🇷 フランス) | 23/23 |
+| 🇨🇦 カナダ · WTYF | VLESS | 8 ms (🇫🇷 フランス) | 25/25 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-05 13:05:05 UTC
+**Latest completed test** · 2026-12-05 19:19:08 UTC
 
-**Passed nodes** · 5067
+**Passed nodes** · 5227
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,41 +15,44 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1703 |
-| 🇯🇵 Japan | 1413 |
-| 🇳🇱 Netherlands | 408 |
-| 🇫🇷 France | 283 |
-| 🇮🇹 Italy | 227 |
-| 🇬🇧 United Kingdom | 193 |
-| 🇨🇦 Canada | 187 |
-| 🇩🇪 Germany | 168 |
-| 🇨🇭 Switzerland | 138 |
-| 🇸🇬 Singapore | 115 |
-| 🇦🇱 Albania | 41 |
-| 🇪🇸 Spain | 37 |
-| 🇦🇹 Austria | 35 |
-| 🇸🇪 Sweden | 34 |
-| 🇰🇷 South Korea | 21 |
-| 🇧🇬 Bulgaria | 18 |
+| 🇺🇸 United States | 1757 |
+| 🇯🇵 Japan | 1448 |
+| 🇳🇱 Netherlands | 418 |
+| 🇫🇷 France | 284 |
+| 🇮🇹 Italy | 233 |
+| 🇬🇧 United Kingdom | 203 |
+| 🇨🇦 Canada | 185 |
+| 🇩🇪 Germany | 180 |
+| 🇨🇭 Switzerland | 146 |
+| 🇸🇬 Singapore | 123 |
+| 🇦🇱 Albania | 42 |
+| 🇪🇸 Spain | 40 |
+| 🇦🇹 Austria | 36 |
+| 🇸🇪 Sweden | 35 |
+| 🇰🇷 South Korea | 22 |
+| 🇧🇬 Bulgaria | 19 |
 | 🇱🇹 Lithuania | 11 |
 | 🇵🇱 Poland | 10 |
 | 🇱🇻 Latvia | 9 |
 | 🇷🇴 Romania | 7 |
+| 🇹🇷 Turkey | 7 |
 | 🇿🇦 South Africa | 3 |
+| 🇮🇪 Ireland | 2 |
 | 🇨🇴 Colombia | 1 |
 | 🇫🇮 Finland | 1 |
-| 🇮🇪 Ireland | 1 |
+| 🇭🇰 Hong Kong SAR China | 1 |
 | 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇵🇭 Philippines | 1 |
+| 🇷🇺 Russia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · WJ9A | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · S2TH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · FMCG | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · R6WY | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · HCF4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · FFH7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0PFQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · B1F7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · PCGG | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

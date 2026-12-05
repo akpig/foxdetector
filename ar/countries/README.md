@@ -5,65 +5,64 @@
 
 [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-05 13:05:05 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-05 19:19:08 UTC
 
 [مواقع الخروج · افتح FoxDetector](https://www.foxdetector.com/ar/location/?utm_campaign=repository&utm_content=countries&utm_medium=referral&utm_source=github)
 
 | موقع الخروج | العُقد التي اجتازت الاختبار | البروتوكولات | عينة اختبار |
 | --- | --- | --- | --- |
-| [🇺🇸 الولايات المتحدة](https://www.foxdetector.com/ar/location/united-states/?utm_campaign=repository&utm_content=location_united-states&utm_medium=referral&utm_source=github) | 11544 | 7 | [عينة اختبار](united-states.md) |
-| [🇯🇵 اليابان](https://www.foxdetector.com/ar/location/japan/?utm_campaign=repository&utm_content=location_japan&utm_medium=referral&utm_source=github) | 1969 | 7 | [عينة اختبار](japan.md) |
-| [🇨🇦 كندا](https://www.foxdetector.com/ar/location/canada/?utm_campaign=repository&utm_content=location_canada&utm_medium=referral&utm_source=github) | 1267 | 4 | [عينة اختبار](canada.md) |
-| [🇫🇷 فرنسا](https://www.foxdetector.com/ar/location/france/?utm_campaign=repository&utm_content=location_france&utm_medium=referral&utm_source=github) | 979 | 4 | — |
-| [🇸🇬 سنغافورة](https://www.foxdetector.com/ar/location/singapore/?utm_campaign=repository&utm_content=location_singapore&utm_medium=referral&utm_source=github) | 922 | 5 | — |
-| [🇳🇱 هولندا](https://www.foxdetector.com/ar/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands&utm_medium=referral&utm_source=github) | 682 | 4 | — |
-| [🇩🇪 ألمانيا](https://www.foxdetector.com/ar/location/germany/?utm_campaign=repository&utm_content=location_germany&utm_medium=referral&utm_source=github) | 675 | 5 | — |
-| [🇭🇰 هونغ كونغ الصينية (منطقة إدارية خاصة)](https://www.foxdetector.com/ar/location/hong-kong-sar-china/?utm_campaign=repository&utm_content=location_hong-kong-sar-china&utm_medium=referral&utm_source=github) | 606 | 6 | — |
-| [🇬🇧 المملكة المتحدة](https://www.foxdetector.com/ar/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom&utm_medium=referral&utm_source=github) | 552 | 4 | — |
-| [🇦🇹 النمسا](https://www.foxdetector.com/ar/location/austria/?utm_campaign=repository&utm_content=location_austria&utm_medium=referral&utm_source=github) | 438 | 2 | — |
-| [🇧🇷 البرازيل](https://www.foxdetector.com/ar/location/brazil/?utm_campaign=repository&utm_content=location_brazil&utm_medium=referral&utm_source=github) | 352 | 3 | — |
-| [🇰🇷 كوريا الجنوبية](https://www.foxdetector.com/ar/location/south-korea/?utm_campaign=repository&utm_content=location_south-korea&utm_medium=referral&utm_source=github) | 346 | 4 | — |
-| [🇸🇪 السويد](https://www.foxdetector.com/ar/location/sweden/?utm_campaign=repository&utm_content=location_sweden&utm_medium=referral&utm_source=github) | 334 | 4 | — |
-| [🇨🇭 سويسرا](https://www.foxdetector.com/ar/location/switzerland/?utm_campaign=repository&utm_content=location_switzerland&utm_medium=referral&utm_source=github) | 281 | 4 | — |
-| [🇮🇹 إيطاليا](https://www.foxdetector.com/ar/location/italy/?utm_campaign=repository&utm_content=location_italy&utm_medium=referral&utm_source=github) | 238 | 3 | — |
-| [🇰🇿 كازاخستان](https://www.foxdetector.com/ar/location/kazakhstan/?utm_campaign=repository&utm_content=location_kazakhstan&utm_medium=referral&utm_source=github) | 208 | 2 | — |
-| [🇮🇳 الهند](https://www.foxdetector.com/ar/location/india/?utm_campaign=repository&utm_content=location_india&utm_medium=referral&utm_source=github) | 190 | 3 | — |
-| [🇲🇾 ماليزيا](https://www.foxdetector.com/ar/location/malaysia/?utm_campaign=repository&utm_content=location_malaysia&utm_medium=referral&utm_source=github) | 78 | 3 | — |
-| [🇵🇱 بولندا](https://www.foxdetector.com/ar/location/poland/?utm_campaign=repository&utm_content=location_poland&utm_medium=referral&utm_source=github) | 55 | 3 | — |
-| [🇫🇮 فنلندا](https://www.foxdetector.com/ar/location/finland/?utm_campaign=repository&utm_content=location_finland&utm_medium=referral&utm_source=github) | 52 | 3 | — |
-| [🇪🇸 إسبانيا](https://www.foxdetector.com/ar/location/spain/?utm_campaign=repository&utm_content=location_spain&utm_medium=referral&utm_source=github) | 49 | 3 | — |
-| [🇦🇱 ألبانيا](https://www.foxdetector.com/ar/location/albania/?utm_campaign=repository&utm_content=location_albania&utm_medium=referral&utm_source=github) | 44 | 2 | — |
-| [🇮🇶 العراق](https://www.foxdetector.com/ar/location/iraq/?utm_campaign=repository&utm_content=location_iraq&utm_medium=referral&utm_source=github) | 23 | 1 | — |
-| [🇷🇺 روسيا](https://www.foxdetector.com/ar/location/russia/?utm_campaign=repository&utm_content=location_russia&utm_medium=referral&utm_source=github) | 23 | 2 | — |
-| [🇧🇬 بلغاريا](https://www.foxdetector.com/ar/location/bulgaria/?utm_campaign=repository&utm_content=location_bulgaria&utm_medium=referral&utm_source=github) | 21 | 2 | — |
-| [🇨🇿 التشيك](https://www.foxdetector.com/ar/location/czechia/?utm_campaign=repository&utm_content=location_czechia&utm_medium=referral&utm_source=github) | 20 | 2 | — |
-| [🇱🇰 سريلانكا](https://www.foxdetector.com/ar/location/sri-lanka/?utm_campaign=repository&utm_content=location_sri-lanka&utm_medium=referral&utm_source=github) | 20 | 1 | — |
-| [🇮🇪 أيرلندا](https://www.foxdetector.com/ar/location/ireland/?utm_campaign=repository&utm_content=location_ireland&utm_medium=referral&utm_source=github) | 17 | 2 | — |
-| [🇱🇹 ليتوانيا](https://www.foxdetector.com/ar/location/lithuania/?utm_campaign=repository&utm_content=location_lithuania&utm_medium=referral&utm_source=github) | 17 | 2 | — |
-| [🇱🇻 لاتفيا](https://www.foxdetector.com/ar/location/latvia/?utm_campaign=repository&utm_content=location_latvia&utm_medium=referral&utm_source=github) | 15 | 3 | — |
+| [🇺🇸 الولايات المتحدة](https://www.foxdetector.com/ar/location/united-states/?utm_campaign=repository&utm_content=location_united-states&utm_medium=referral&utm_source=github) | 11758 | 7 | [عينة اختبار](united-states.md) |
+| [🇯🇵 اليابان](https://www.foxdetector.com/ar/location/japan/?utm_campaign=repository&utm_content=location_japan&utm_medium=referral&utm_source=github) | 2015 | 7 | [عينة اختبار](japan.md) |
+| [🇨🇦 كندا](https://www.foxdetector.com/ar/location/canada/?utm_campaign=repository&utm_content=location_canada&utm_medium=referral&utm_source=github) | 1271 | 4 | [عينة اختبار](canada.md) |
+| [🇫🇷 فرنسا](https://www.foxdetector.com/ar/location/france/?utm_campaign=repository&utm_content=location_france&utm_medium=referral&utm_source=github) | 996 | 4 | — |
+| [🇸🇬 سنغافورة](https://www.foxdetector.com/ar/location/singapore/?utm_campaign=repository&utm_content=location_singapore&utm_medium=referral&utm_source=github) | 914 | 5 | — |
+| [🇳🇱 هولندا](https://www.foxdetector.com/ar/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands&utm_medium=referral&utm_source=github) | 709 | 4 | — |
+| [🇩🇪 ألمانيا](https://www.foxdetector.com/ar/location/germany/?utm_campaign=repository&utm_content=location_germany&utm_medium=referral&utm_source=github) | 703 | 5 | — |
+| [🇭🇰 هونغ كونغ الصينية (منطقة إدارية خاصة)](https://www.foxdetector.com/ar/location/hong-kong-sar-china/?utm_campaign=repository&utm_content=location_hong-kong-sar-china&utm_medium=referral&utm_source=github) | 585 | 7 | — |
+| [🇬🇧 المملكة المتحدة](https://www.foxdetector.com/ar/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom&utm_medium=referral&utm_source=github) | 579 | 5 | — |
+| [🇦🇹 النمسا](https://www.foxdetector.com/ar/location/austria/?utm_campaign=repository&utm_content=location_austria&utm_medium=referral&utm_source=github) | 454 | 2 | — |
+| [🇧🇷 البرازيل](https://www.foxdetector.com/ar/location/brazil/?utm_campaign=repository&utm_content=location_brazil&utm_medium=referral&utm_source=github) | 372 | 3 | — |
+| [🇸🇪 السويد](https://www.foxdetector.com/ar/location/sweden/?utm_campaign=repository&utm_content=location_sweden&utm_medium=referral&utm_source=github) | 338 | 4 | — |
+| [🇨🇭 سويسرا](https://www.foxdetector.com/ar/location/switzerland/?utm_campaign=repository&utm_content=location_switzerland&utm_medium=referral&utm_source=github) | 288 | 4 | — |
+| [🇮🇳 الهند](https://www.foxdetector.com/ar/location/india/?utm_campaign=repository&utm_content=location_india&utm_medium=referral&utm_source=github) | 272 | 3 | — |
+| [🇰🇷 كوريا الجنوبية](https://www.foxdetector.com/ar/location/south-korea/?utm_campaign=repository&utm_content=location_south-korea&utm_medium=referral&utm_source=github) | 272 | 4 | — |
+| [🇮🇹 إيطاليا](https://www.foxdetector.com/ar/location/italy/?utm_campaign=repository&utm_content=location_italy&utm_medium=referral&utm_source=github) | 243 | 3 | — |
+| [🇰🇿 كازاخستان](https://www.foxdetector.com/ar/location/kazakhstan/?utm_campaign=repository&utm_content=location_kazakhstan&utm_medium=referral&utm_source=github) | 179 | 2 | — |
+| [🇲🇾 ماليزيا](https://www.foxdetector.com/ar/location/malaysia/?utm_campaign=repository&utm_content=location_malaysia&utm_medium=referral&utm_source=github) | 83 | 3 | — |
+| [🇵🇱 بولندا](https://www.foxdetector.com/ar/location/poland/?utm_campaign=repository&utm_content=location_poland&utm_medium=referral&utm_source=github) | 61 | 3 | — |
+| [🇪🇸 إسبانيا](https://www.foxdetector.com/ar/location/spain/?utm_campaign=repository&utm_content=location_spain&utm_medium=referral&utm_source=github) | 51 | 3 | — |
+| [🇫🇮 فنلندا](https://www.foxdetector.com/ar/location/finland/?utm_campaign=repository&utm_content=location_finland&utm_medium=referral&utm_source=github) | 49 | 3 | — |
+| [🇦🇱 ألبانيا](https://www.foxdetector.com/ar/location/albania/?utm_campaign=repository&utm_content=location_albania&utm_medium=referral&utm_source=github) | 42 | 1 | — |
+| [🇷🇺 روسيا](https://www.foxdetector.com/ar/location/russia/?utm_campaign=repository&utm_content=location_russia&utm_medium=referral&utm_source=github) | 26 | 3 | — |
+| [🇧🇬 بلغاريا](https://www.foxdetector.com/ar/location/bulgaria/?utm_campaign=repository&utm_content=location_bulgaria&utm_medium=referral&utm_source=github) | 25 | 2 | — |
+| [🇱🇹 ليتوانيا](https://www.foxdetector.com/ar/location/lithuania/?utm_campaign=repository&utm_content=location_lithuania&utm_medium=referral&utm_source=github) | 24 | 2 | — |
+| [🇱🇰 سريلانكا](https://www.foxdetector.com/ar/location/sri-lanka/?utm_campaign=repository&utm_content=location_sri-lanka&utm_medium=referral&utm_source=github) | 21 | 1 | — |
+| [🇮🇶 العراق](https://www.foxdetector.com/ar/location/iraq/?utm_campaign=repository&utm_content=location_iraq&utm_medium=referral&utm_source=github) | 18 | 1 | — |
+| [🇱🇻 لاتفيا](https://www.foxdetector.com/ar/location/latvia/?utm_campaign=repository&utm_content=location_latvia&utm_medium=referral&utm_source=github) | 16 | 3 | — |
 | [🇨🇳 الصين](https://www.foxdetector.com/ar/location/china/?utm_campaign=repository&utm_content=location_china&utm_medium=referral&utm_source=github) | 12 | 2 | — |
-| [🇮🇷 إيران](https://www.foxdetector.com/ar/location/iran/?utm_campaign=repository&utm_content=location_iran&utm_medium=referral&utm_source=github) | 12 | 1 | — |
+| [🇮🇪 أيرلندا](https://www.foxdetector.com/ar/location/ireland/?utm_campaign=repository&utm_content=location_ireland&utm_medium=referral&utm_source=github) | 12 | 2 | — |
+| [🇹🇷 تركيا](https://www.foxdetector.com/ar/location/turkey/?utm_campaign=repository&utm_content=location_turkey&utm_medium=referral&utm_source=github) | 12 | 2 | — |
+| [🇨🇿 التشيك](https://www.foxdetector.com/ar/location/czechia/?utm_campaign=repository&utm_content=location_czechia&utm_medium=referral&utm_source=github) | 11 | 2 | — |
+| [🇹🇼 تايوان](https://www.foxdetector.com/ar/location/taiwan/?utm_campaign=repository&utm_content=location_taiwan&utm_medium=referral&utm_source=github) | 11 | 3 | — |
 | [🇷🇴 رومانيا](https://www.foxdetector.com/ar/location/romania/?utm_campaign=repository&utm_content=location_romania&utm_medium=referral&utm_source=github) | 10 | 3 | — |
-| [🇹🇼 تايوان](https://www.foxdetector.com/ar/location/taiwan/?utm_campaign=repository&utm_content=location_taiwan&utm_medium=referral&utm_source=github) | 10 | 4 | — |
-| [🇪🇪 إستونيا](https://www.foxdetector.com/ar/location/estonia/?utm_campaign=repository&utm_content=location_estonia&utm_medium=referral&utm_source=github) | 9 | 1 | — |
 | [🇧🇾 بيلاروس](https://www.foxdetector.com/ar/location/belarus/?utm_campaign=repository&utm_content=location_belarus&utm_medium=referral&utm_source=github) | 8 | 1 | — |
-| [🇻🇳 فيتنام](https://www.foxdetector.com/ar/location/vietnam/?utm_campaign=repository&utm_content=location_vietnam&utm_medium=referral&utm_source=github) | 6 | 1 | — |
+| [🇪🇪 إستونيا](https://www.foxdetector.com/ar/location/estonia/?utm_campaign=repository&utm_content=location_estonia&utm_medium=referral&utm_source=github) | 7 | 1 | — |
+| [🇦🇪 الإمارات العربية المتحدة](https://www.foxdetector.com/ar/location/united-arab-emirates/?utm_campaign=repository&utm_content=location_united-arab-emirates&utm_medium=referral&utm_source=github) | 6 | 1 | — |
 | [🇦🇺 أستراليا](https://www.foxdetector.com/ar/location/australia/?utm_campaign=repository&utm_content=location_australia&utm_medium=referral&utm_source=github) | 5 | 2 | — |
 | [🇮🇱 إسرائيل](https://www.foxdetector.com/ar/location/israel/?utm_campaign=repository&utm_content=location_israel&utm_medium=referral&utm_source=github) | 5 | 2 | — |
-| [🇹🇷 تركيا](https://www.foxdetector.com/ar/location/turkey/?utm_campaign=repository&utm_content=location_turkey&utm_medium=referral&utm_source=github) | 5 | 1 | — |
-| [🇦🇪 الإمارات العربية المتحدة](https://www.foxdetector.com/ar/location/united-arab-emirates/?utm_campaign=repository&utm_content=location_united-arab-emirates&utm_medium=referral&utm_source=github) | 4 | 1 | — |
-| [🇧🇪 بلجيكا](https://www.foxdetector.com/ar/location/belgium/?utm_campaign=repository&utm_content=location_belgium&utm_medium=referral&utm_source=github) | 3 | 1 | — |
+| [🇻🇳 فيتنام](https://www.foxdetector.com/ar/location/vietnam/?utm_campaign=repository&utm_content=location_vietnam&utm_medium=referral&utm_source=github) | 5 | 1 | — |
 | [🇨🇾 قبرص](https://www.foxdetector.com/ar/location/cyprus/?utm_campaign=repository&utm_content=location_cyprus&utm_medium=referral&utm_source=github) | 3 | 1 | — |
+| [🇳🇴 النرويج](https://www.foxdetector.com/ar/location/norway/?utm_campaign=repository&utm_content=location_norway&utm_medium=referral&utm_source=github) | 3 | 1 | — |
 | [🇵🇹 البرتغال](https://www.foxdetector.com/ar/location/portugal/?utm_campaign=repository&utm_content=location_portugal&utm_medium=referral&utm_source=github) | 3 | 1 | — |
 | [🇿🇦 جنوب أفريقيا](https://www.foxdetector.com/ar/location/south-africa/?utm_campaign=repository&utm_content=location_south-africa&utm_medium=referral&utm_source=github) | 3 | 1 | — |
-| [🇧🇿 بليز](https://www.foxdetector.com/ar/location/belize/?utm_campaign=repository&utm_content=location_belize&utm_medium=referral&utm_source=github) | 2 | 1 | — |
 | [🇩🇰 الدانمرك](https://www.foxdetector.com/ar/location/denmark/?utm_campaign=repository&utm_content=location_denmark&utm_medium=referral&utm_source=github) | 2 | 1 | — |
 | [🇬🇷 اليونان](https://www.foxdetector.com/ar/location/greece/?utm_campaign=repository&utm_content=location_greece&utm_medium=referral&utm_source=github) | 2 | 1 | — |
 | [🇹🇭 تايلاند](https://www.foxdetector.com/ar/location/thailand/?utm_campaign=repository&utm_content=location_thailand&utm_medium=referral&utm_source=github) | 2 | 1 | — |
+| [🇦🇷 الأرجنتين](https://www.foxdetector.com/ar/location/argentina/?utm_campaign=repository&utm_content=location_argentina&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇨🇱 تشيلي](https://www.foxdetector.com/ar/location/chile/?utm_campaign=repository&utm_content=location_chile&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇨🇴 كولومبيا](https://www.foxdetector.com/ar/location/colombia/?utm_campaign=repository&utm_content=location_colombia&utm_medium=referral&utm_source=github) | 1 | 1 | — |
+| [🇱🇾 ليبيا](https://www.foxdetector.com/ar/location/libya/?utm_campaign=repository&utm_content=location_libya&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇲🇽 المكسيك](https://www.foxdetector.com/ar/location/mexico/?utm_campaign=repository&utm_content=location_mexico&utm_medium=referral&utm_source=github) | 1 | 1 | — |
-| [🇳🇴 النرويج](https://www.foxdetector.com/ar/location/norway/?utm_campaign=repository&utm_content=location_norway&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇵🇦 بنما](https://www.foxdetector.com/ar/location/panama/?utm_campaign=repository&utm_content=location_panama&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇵🇭 الفلبين](https://www.foxdetector.com/ar/location/philippines/?utm_campaign=repository&utm_content=location_philippines&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇸🇦 المملكة العربية السعودية](https://www.foxdetector.com/ar/location/saudi-arabia/?utm_campaign=repository&utm_content=location_saudi-arabia&utm_medium=referral&utm_source=github) | 1 | 1 | — |
