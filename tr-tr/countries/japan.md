@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-05 06:56:19 UTC
+**Son testin tamamlanma zamanı** · 2026-12-05 13:05:05 UTC
 
-**Testi geçen düğümler** · 2191
+**Testi geçen düğümler** · 1969
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,10 +15,10 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| Shadowsocks | 1443 |
-| VMess | 417 |
-| VLESS | 317 |
-| Hysteria2 | 7 |
+| Shadowsocks | 1413 |
+| VMess | 427 |
+| VLESS | 114 |
+| Hysteria2 | 8 |
 | Trojan | 3 |
 | AnyTLS | 2 |
 | TUIC | 2 |
@@ -27,9 +27,9 @@
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇯🇵 Japonya · ZS9B | VLESS | 212 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · WBM0 | VLESS | 217 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · NVCX | Shadowsocks | 217 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · EWNR | Shadowsocks | 218 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · W4PK | VLESS | 218 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · 41BH | Shadowsocks | 218 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · RGMN | VLESS | 218 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · 9RKV | VLESS | 218 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · 1553 | Shadowsocks | 218 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · Y9AW | Shadowsocks | 219 ms (🇫🇷 Fransa) | 28/28 |
 
