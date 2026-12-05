@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-04 19:05:23 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-05 00:45:00 UTC
 
-**Nút đạt yêu cầu** · 1107
+**Nút đạt yêu cầu** · 1311
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VMess | 888 |
-| Shadowsocks | 159 |
-| VLESS | 59 |
+| VMess | 917 |
+| VLESS | 208 |
+| Shadowsocks | 185 |
 | AnyTLS | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · FAEM | VLESS | 12 ms (🇫🇷 Pháp) | 27/27 |
-| 🇨🇦 Canada · SYTC | VLESS | 15 ms (🇫🇷 Pháp) | 23/23 |
-| 🇨🇦 Canada · WTYF | VLESS | 17 ms (🇫🇷 Pháp) | 21/21 |
-| 🇨🇦 Canada · JEGX | VLESS | 34 ms (🇫🇷 Pháp) | 28/28 |
-| 🇨🇦 Canada · 34EZ | VLESS | 48 ms (🇫🇷 Pháp) | 27/27 |
+| 🇨🇦 Canada · WTYF | VLESS | 7 ms (🇫🇷 Pháp) | 22/22 |
+| 🇨🇦 Canada · FKBV | VLESS | 7 ms (🇫🇷 Pháp) | 28/28 |
+| 🇨🇦 Canada · FWK9 | VLESS | 29 ms (🇫🇷 Pháp) | 23/23 |
+| 🇨🇦 Canada · 15DF | VLESS | 29 ms (🇫🇷 Pháp) | 22/22 |
+| 🇨🇦 Canada · 34EZ | VLESS | 31 ms (🇫🇷 Pháp) | 28/28 |
 

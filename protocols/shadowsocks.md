@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-04 19:05:23 UTC
+**Latest completed test** · 2026-12-05 00:45:00 UTC
 
-**Passed nodes** · 4597
+**Passed nodes** · 4949
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,33 +15,33 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1597 |
-| 🇯🇵 Japan | 1191 |
-| 🇳🇱 Netherlands | 384 |
-| 🇫🇷 France | 258 |
-| 🇮🇹 Italy | 214 |
-| 🇬🇧 United Kingdom | 183 |
-| 🇨🇦 Canada | 159 |
-| 🇩🇪 Germany | 150 |
-| 🇨🇭 Switzerland | 127 |
-| 🇸🇬 Singapore | 107 |
-| 🇦🇱 Albania | 37 |
-| 🇪🇸 Spain | 37 |
-| 🇦🇹 Austria | 33 |
-| 🇸🇪 Sweden | 32 |
-| 🇰🇷 South Korea | 19 |
+| 🇺🇸 United States | 1650 |
+| 🇯🇵 Japan | 1382 |
+| 🇳🇱 Netherlands | 394 |
+| 🇫🇷 France | 270 |
+| 🇮🇹 Italy | 219 |
+| 🇬🇧 United Kingdom | 189 |
+| 🇨🇦 Canada | 185 |
+| 🇩🇪 Germany | 159 |
+| 🇨🇭 Switzerland | 132 |
+| 🇸🇬 Singapore | 110 |
+| 🇦🇱 Albania | 51 |
+| 🇪🇸 Spain | 38 |
+| 🇦🇹 Austria | 34 |
+| 🇸🇪 Sweden | 33 |
+| 🇰🇷 South Korea | 21 |
 | 🇧🇬 Bulgaria | 17 |
+| 🇹🇷 Turkey | 16 |
 | 🇱🇹 Lithuania | 11 |
-| 🇵🇱 Poland | 11 |
+| 🇵🇱 Poland | 10 |
 | 🇱🇻 Latvia | 9 |
-| 🇷🇴 Romania | 5 |
-| 🇹🇷 Turkey | 3 |
-| 🇭🇰 Hong Kong SAR China | 2 |
-| 🇿🇦 South Africa | 2 |
+| 🇷🇴 Romania | 6 |
+| 🇿🇦 South Africa | 3 |
 | 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇪🇬 Egypt | 1 |
 | 🇫🇮 Finland | 1 |
+| 🇭🇰 Hong Kong SAR China | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
@@ -52,9 +52,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · HCF4 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2RDB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 9JW4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 73D5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · VGTM | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · PCGG | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 6PVN | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · YEP5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · VYY2 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 23/23 |
+| 🇳🇱 Netherlands · HSAB | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
 

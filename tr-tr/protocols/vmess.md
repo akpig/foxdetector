@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-04 19:05:23 UTC
+**Son testin tamamlanma zamanı** · 2026-12-05 00:45:00 UTC
 
-**Testi geçen düğümler** · 13738
+**Testi geçen düğümler** · 14649
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,32 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 8283 |
-| 🇨🇦 Kanada | 888 |
-| 🇸🇬 Singapur | 646 |
-| 🇫🇷 Fransa | 569 |
-| 🇭🇰 Çin Hong Kong ÖİB | 466 |
-| 🇯🇵 Japonya | 400 |
-| 🇦🇹 Avusturya | 340 |
-| 🇧🇷 Brezilya | 324 |
-| 🇩🇪 Almanya | 298 |
-| 🇬🇧 Birleşik Krallık | 292 |
-| 🇰🇷 Güney Kore | 284 |
-| 🇮🇳 Hindistan | 251 |
-| 🇸🇪 İsveç | 246 |
-| 🇳🇱 Hollanda | 117 |
-| 🇰🇿 Kazakistan | 112 |
-| 🇨🇭 İsviçre | 111 |
-| 🇲🇾 Malezya | 72 |
-| 🇨🇱 Şili | 16 |
-| 🇨🇳 Çin | 12 |
-| 🇲🇽 Meksika | 10 |
-| 🇹🇷 Türkiye | 1 |
+| 🇺🇸 Amerika Birleşik Devletleri | 8863 |
+| 🇨🇦 Kanada | 917 |
+| 🇸🇬 Singapur | 622 |
+| 🇫🇷 Fransa | 593 |
+| 🇭🇰 Çin Hong Kong ÖİB | 541 |
+| 🇯🇵 Japonya | 424 |
+| 🇦🇹 Avusturya | 360 |
+| 🇧🇷 Brezilya | 336 |
+| 🇩🇪 Almanya | 327 |
+| 🇬🇧 Birleşik Krallık | 315 |
+| 🇰🇷 Güney Kore | 310 |
+| 🇮🇳 Hindistan | 274 |
+| 🇸🇪 İsveç | 255 |
+| 🇰🇿 Kazakistan | 201 |
+| 🇳🇱 Hollanda | 120 |
+| 🇨🇭 İsviçre | 113 |
+| 🇲🇾 Malezya | 61 |
+| 🇨🇳 Çin | 17 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 712P | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 24/24 |
-| 🇫🇷 Fransa · DE5P | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 23/23 |
-| 🇫🇷 Fransa · R8D8 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 88YQ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · KR3Z | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YS9J | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · G06V | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 24/24 |
+| 🇫🇷 Fransa · FKBS | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 2VD8 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · WAF9 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 

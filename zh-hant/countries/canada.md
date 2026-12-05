@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-04 19:05:23 UTC
+**最近完成檢測** · 2026-12-05 00:45:00 UTC
 
-**通過節點** · 1107
+**通過節點** · 1311
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VMess | 888 |
-| Shadowsocks | 159 |
-| VLESS | 59 |
+| VMess | 917 |
+| VLESS | 208 |
+| Shadowsocks | 185 |
 | AnyTLS | 1 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · FAEM | VLESS | 12 ms (🇫🇷 法國) | 27/27 |
-| 🇨🇦 加拿大 · SYTC | VLESS | 15 ms (🇫🇷 法國) | 23/23 |
-| 🇨🇦 加拿大 · WTYF | VLESS | 17 ms (🇫🇷 法國) | 21/21 |
-| 🇨🇦 加拿大 · JEGX | VLESS | 34 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · 34EZ | VLESS | 48 ms (🇫🇷 法國) | 27/27 |
+| 🇨🇦 加拿大 · WTYF | VLESS | 7 ms (🇫🇷 法國) | 22/22 |
+| 🇨🇦 加拿大 · FKBV | VLESS | 7 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · FWK9 | VLESS | 29 ms (🇫🇷 法國) | 23/23 |
+| 🇨🇦 加拿大 · 15DF | VLESS | 29 ms (🇫🇷 法國) | 22/22 |
+| 🇨🇦 加拿大 · 34EZ | VLESS | 31 ms (🇫🇷 法國) | 28/28 |
 

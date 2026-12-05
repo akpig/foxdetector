@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-04 19:05:23 UTC
+**Latest completed test** · 2026-12-05 00:45:00 UTC
 
-**Passed nodes** · 13738
+**Passed nodes** · 14649
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 8283 |
-| 🇨🇦 Canada | 888 |
-| 🇸🇬 Singapore | 646 |
-| 🇫🇷 France | 569 |
-| 🇭🇰 Hong Kong SAR China | 466 |
-| 🇯🇵 Japan | 400 |
-| 🇦🇹 Austria | 340 |
-| 🇧🇷 Brazil | 324 |
-| 🇩🇪 Germany | 298 |
-| 🇬🇧 United Kingdom | 292 |
-| 🇰🇷 South Korea | 284 |
-| 🇮🇳 India | 251 |
-| 🇸🇪 Sweden | 246 |
-| 🇳🇱 Netherlands | 117 |
-| 🇰🇿 Kazakhstan | 112 |
-| 🇨🇭 Switzerland | 111 |
-| 🇲🇾 Malaysia | 72 |
-| 🇨🇱 Chile | 16 |
-| 🇨🇳 China | 12 |
-| 🇲🇽 Mexico | 10 |
-| 🇹🇷 Turkey | 1 |
+| 🇺🇸 United States | 8863 |
+| 🇨🇦 Canada | 917 |
+| 🇸🇬 Singapore | 622 |
+| 🇫🇷 France | 593 |
+| 🇭🇰 Hong Kong SAR China | 541 |
+| 🇯🇵 Japan | 424 |
+| 🇦🇹 Austria | 360 |
+| 🇧🇷 Brazil | 336 |
+| 🇩🇪 Germany | 327 |
+| 🇬🇧 United Kingdom | 315 |
+| 🇰🇷 South Korea | 310 |
+| 🇮🇳 India | 274 |
+| 🇸🇪 Sweden | 255 |
+| 🇰🇿 Kazakhstan | 201 |
+| 🇳🇱 Netherlands | 120 |
+| 🇨🇭 Switzerland | 113 |
+| 🇲🇾 Malaysia | 61 |
+| 🇨🇳 China | 17 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 712P | 🇫🇷 France | 10 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · DE5P | 🇫🇷 France | 10 ms (🇫🇷 France) | 23/23 |
-| 🇫🇷 France · R8D8 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 88YQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · KR3Z | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · YS9J | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · G06V | 🇫🇷 France | 10 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · FKBS | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2VD8 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WAF9 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 
