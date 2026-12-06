@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-06 00:55:49 UTC
+**Latest completed test** · 2026-12-06 07:05:45 UTC
 
-**Passed nodes** · 5362
+**Passed nodes** · 5537
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,31 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1764 |
-| 🇯🇵 Japan | 1536 |
-| 🇳🇱 Netherlands | 421 |
-| 🇫🇷 France | 288 |
-| 🇮🇹 Italy | 233 |
-| 🇬🇧 United Kingdom | 201 |
-| 🇨🇦 Canada | 193 |
-| 🇩🇪 Germany | 185 |
-| 🇨🇭 Switzerland | 146 |
-| 🇸🇬 Singapore | 125 |
-| 🇦🇱 Albania | 58 |
-| 🇪🇸 Spain | 40 |
-| 🇦🇹 Austria | 36 |
-| 🇸🇪 Sweden | 35 |
-| 🇰🇷 South Korea | 20 |
-| 🇧🇬 Bulgaria | 19 |
-| 🇹🇷 Turkey | 14 |
+| 🇺🇸 United States | 1820 |
+| 🇯🇵 Japan | 1593 |
+| 🇳🇱 Netherlands | 432 |
+| 🇫🇷 France | 292 |
+| 🇮🇹 Italy | 238 |
+| 🇬🇧 United Kingdom | 208 |
+| 🇨🇦 Canada | 197 |
+| 🇩🇪 Germany | 194 |
+| 🇨🇭 Switzerland | 153 |
+| 🇸🇬 Singapore | 132 |
+| 🇦🇱 Albania | 62 |
+| 🇪🇸 Spain | 41 |
+| 🇦🇹 Austria | 37 |
+| 🇸🇪 Sweden | 36 |
+| 🇰🇷 South Korea | 24 |
+| 🇧🇬 Bulgaria | 20 |
+| 🇵🇱 Poland | 12 |
 | 🇱🇹 Lithuania | 11 |
-| 🇱🇻 Latvia | 9 |
-| 🇵🇱 Poland | 9 |
+| 🇱🇻 Latvia | 10 |
 | 🇷🇴 Romania | 7 |
+| 🇹🇷 Turkey | 4 |
 | 🇮🇪 Ireland | 3 |
+| 🇿🇦 South Africa | 3 |
 | 🇲🇾 Malaysia | 2 |
-| 🇿🇦 South Africa | 2 |
+| 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇫🇮 Finland | 1 |
 | 🇮🇳 India | 1 |
@@ -49,9 +50,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
+| 🇫🇷 France · 912G | 🇫🇷 France | 10 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · FFH7 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · D0A1 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · PCGG | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · HCF4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · S2TH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0PFQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · XXDW | 🇫🇷 France | 11 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · YQVT | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 

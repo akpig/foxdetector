@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-06 00:55:49 UTC
+**Latest completed test** · 2026-12-06 07:05:45 UTC
 
-**Passed nodes** · 16975
+**Passed nodes** · 17325
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,33 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 10421 |
-| 🇨🇦 Canada | 1045 |
-| 🇸🇬 Singapore | 765 |
-| 🇫🇷 France | 679 |
-| 🇭🇰 Hong Kong SAR China | 595 |
-| 🇯🇵 Japan | 468 |
-| 🇦🇹 Austria | 438 |
-| 🇩🇪 Germany | 404 |
-| 🇧🇷 Brazil | 383 |
-| 🇬🇧 United Kingdom | 367 |
-| 🇮🇳 India | 297 |
-| 🇸🇪 Sweden | 288 |
-| 🇰🇷 South Korea | 234 |
+| 🇺🇸 United States | 10537 |
+| 🇨🇦 Canada | 1220 |
+| 🇸🇬 Singapore | 784 |
+| 🇫🇷 France | 699 |
+| 🇭🇰 Hong Kong SAR China | 575 |
+| 🇦🇹 Austria | 463 |
+| 🇩🇪 Germany | 456 |
+| 🇯🇵 Japan | 453 |
+| 🇧🇷 Brazil | 386 |
+| 🇬🇧 United Kingdom | 345 |
+| 🇸🇪 Sweden | 295 |
+| 🇮🇳 India | 281 |
+| 🇰🇷 South Korea | 241 |
 | 🇰🇿 Kazakhstan | 213 |
 | 🇳🇱 Netherlands | 131 |
-| 🇨🇭 Switzerland | 126 |
-| 🇲🇾 Malaysia | 95 |
-| 🇨🇳 China | 26 |
+| 🇨🇭 Switzerland | 130 |
+| 🇲🇾 Malaysia | 88 |
+| 🇨🇳 China | 24 |
+| 🇫🇮 Finland | 4 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · F9TC | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · DPW4 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · RZKH | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · S8NY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · FFS0 | 🇫🇷 France | 10 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · 1MEZ | 🇫🇷 France | 10 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · EBJB | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
+| 🇫🇷 France · MT13 | 🇫🇷 France | 10 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · J8SP | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
 

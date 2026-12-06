@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-06 00:55:49 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-06 07:05:45 UTC
 
-**Nút đạt yêu cầu** · 5362
+**Nút đạt yêu cầu** · 5537
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,31 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1764 |
-| 🇯🇵 Nhật Bản | 1536 |
-| 🇳🇱 Hà Lan | 421 |
-| 🇫🇷 Pháp | 288 |
-| 🇮🇹 Italy | 233 |
-| 🇬🇧 Vương quốc Anh | 201 |
-| 🇨🇦 Canada | 193 |
-| 🇩🇪 Đức | 185 |
-| 🇨🇭 Thụy Sĩ | 146 |
-| 🇸🇬 Singapore | 125 |
-| 🇦🇱 Albania | 58 |
-| 🇪🇸 Tây Ban Nha | 40 |
-| 🇦🇹 Áo | 36 |
-| 🇸🇪 Thụy Điển | 35 |
-| 🇰🇷 Hàn Quốc | 20 |
-| 🇧🇬 Bulgaria | 19 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 14 |
+| 🇺🇸 Hoa Kỳ | 1820 |
+| 🇯🇵 Nhật Bản | 1593 |
+| 🇳🇱 Hà Lan | 432 |
+| 🇫🇷 Pháp | 292 |
+| 🇮🇹 Italy | 238 |
+| 🇬🇧 Vương quốc Anh | 208 |
+| 🇨🇦 Canada | 197 |
+| 🇩🇪 Đức | 194 |
+| 🇨🇭 Thụy Sĩ | 153 |
+| 🇸🇬 Singapore | 132 |
+| 🇦🇱 Albania | 62 |
+| 🇪🇸 Tây Ban Nha | 41 |
+| 🇦🇹 Áo | 37 |
+| 🇸🇪 Thụy Điển | 36 |
+| 🇰🇷 Hàn Quốc | 24 |
+| 🇧🇬 Bulgaria | 20 |
+| 🇵🇱 Ba Lan | 12 |
 | 🇱🇹 Litva | 11 |
-| 🇱🇻 Latvia | 9 |
-| 🇵🇱 Ba Lan | 9 |
+| 🇱🇻 Latvia | 10 |
 | 🇷🇴 Romania | 7 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 4 |
 | 🇮🇪 Ireland | 3 |
+| 🇿🇦 Nam Phi | 3 |
 | 🇲🇾 Malaysia | 2 |
-| 🇿🇦 Nam Phi | 2 |
+| 🇨🇱 Chile | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇫🇮 Phần Lan | 1 |
 | 🇮🇳 Ấn Độ | 1 |
@@ -49,9 +50,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
+| 🇫🇷 Pháp · 912G | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 20/20 |
+| 🇫🇷 Pháp · FFH7 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · D0A1 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
 | 🇫🇷 Pháp · PCGG | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · HCF4 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · S2TH | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0PFQ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · XXDW | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 20/20 |
+| 🇫🇷 Pháp · YQVT | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 
