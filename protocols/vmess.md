@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-05 19:19:08 UTC
+**Latest completed test** · 2026-12-06 00:55:49 UTC
 
-**Passed nodes** · 15877
+**Passed nodes** · 16975
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 9778 |
-| 🇨🇦 Canada | 1006 |
-| 🇸🇬 Singapore | 737 |
-| 🇫🇷 France | 653 |
-| 🇭🇰 Hong Kong SAR China | 515 |
-| 🇯🇵 Japan | 440 |
-| 🇦🇹 Austria | 418 |
-| 🇧🇷 Brazil | 365 |
-| 🇩🇪 Germany | 365 |
-| 🇬🇧 United Kingdom | 328 |
-| 🇸🇪 Sweden | 280 |
-| 🇮🇳 India | 270 |
-| 🇰🇷 South Korea | 210 |
-| 🇰🇿 Kazakhstan | 172 |
-| 🇳🇱 Netherlands | 129 |
-| 🇨🇭 Switzerland | 122 |
-| 🇲🇾 Malaysia | 80 |
-| 🇨🇳 China | 9 |
+| 🇺🇸 United States | 10421 |
+| 🇨🇦 Canada | 1045 |
+| 🇸🇬 Singapore | 765 |
+| 🇫🇷 France | 679 |
+| 🇭🇰 Hong Kong SAR China | 595 |
+| 🇯🇵 Japan | 468 |
+| 🇦🇹 Austria | 438 |
+| 🇩🇪 Germany | 404 |
+| 🇧🇷 Brazil | 383 |
+| 🇬🇧 United Kingdom | 367 |
+| 🇮🇳 India | 297 |
+| 🇸🇪 Sweden | 288 |
+| 🇰🇷 South Korea | 234 |
+| 🇰🇿 Kazakhstan | 213 |
+| 🇳🇱 Netherlands | 131 |
+| 🇨🇭 Switzerland | 126 |
+| 🇲🇾 Malaysia | 95 |
+| 🇨🇳 China | 26 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 8E35 | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · DE5P | 🇫🇷 France | 10 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · RE6C | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · GXDC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · BJ45 | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · F9TC | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · DPW4 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · RZKH | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · S8NY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 

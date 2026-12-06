@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-05 19:19:08 UTC
+**Son testin tamamlanma zamanı** · 2026-12-06 00:55:49 UTC
 
-**Testi geçen düğümler** · 15877
+**Testi geçen düğümler** · 16975
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 9778 |
-| 🇨🇦 Kanada | 1006 |
-| 🇸🇬 Singapur | 737 |
-| 🇫🇷 Fransa | 653 |
-| 🇭🇰 Çin Hong Kong ÖİB | 515 |
-| 🇯🇵 Japonya | 440 |
-| 🇦🇹 Avusturya | 418 |
-| 🇧🇷 Brezilya | 365 |
-| 🇩🇪 Almanya | 365 |
-| 🇬🇧 Birleşik Krallık | 328 |
-| 🇸🇪 İsveç | 280 |
-| 🇮🇳 Hindistan | 270 |
-| 🇰🇷 Güney Kore | 210 |
-| 🇰🇿 Kazakistan | 172 |
-| 🇳🇱 Hollanda | 129 |
-| 🇨🇭 İsviçre | 122 |
-| 🇲🇾 Malezya | 80 |
-| 🇨🇳 Çin | 9 |
+| 🇺🇸 Amerika Birleşik Devletleri | 10421 |
+| 🇨🇦 Kanada | 1045 |
+| 🇸🇬 Singapur | 765 |
+| 🇫🇷 Fransa | 679 |
+| 🇭🇰 Çin Hong Kong ÖİB | 595 |
+| 🇯🇵 Japonya | 468 |
+| 🇦🇹 Avusturya | 438 |
+| 🇩🇪 Almanya | 404 |
+| 🇧🇷 Brezilya | 383 |
+| 🇬🇧 Birleşik Krallık | 367 |
+| 🇮🇳 Hindistan | 297 |
+| 🇸🇪 İsveç | 288 |
+| 🇰🇷 Güney Kore | 234 |
+| 🇰🇿 Kazakistan | 213 |
+| 🇳🇱 Hollanda | 131 |
+| 🇨🇭 İsviçre | 126 |
+| 🇲🇾 Malezya | 95 |
+| 🇨🇳 Çin | 26 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 8E35 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 21/21 |
-| 🇫🇷 Fransa · DE5P | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · RE6C | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 21/21 |
-| 🇫🇷 Fransa · GXDC | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · BJ45 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 26/26 |
+| 🇫🇷 Fransa · F9TC | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · DPW4 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · RZKH | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · GY3Y | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · S8NY | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 
