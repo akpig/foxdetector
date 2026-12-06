@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-06 07:05:45 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-06 13:17:11 UTC
 
-**گره‌های موفق در آزمایش** · 12755
+**گره‌های موفق در آزمایش** · 12591
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| VMess | 10537 |
-| Shadowsocks | 1820 |
-| VLESS | 333 |
-| Trojan | 45 |
-| Hysteria2 | 15 |
+| VMess | 10447 |
+| Shadowsocks | 1875 |
+| VLESS | 242 |
+| Hysteria2 | 13 |
+| Trojan | 8 |
 | AnyTLS | 3 |
-| TUIC | 2 |
+| TUIC | 3 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇺🇸 ایالات متحده · WFYS | Hysteria2 | 17 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇺🇸 ایالات متحده · D2K6 | VLESS | 76 ms (🇫🇷 فرانسه) | 23/23 |
-| 🇺🇸 ایالات متحده · D5K6 | Shadowsocks | 77 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇺🇸 ایالات متحده · 6HP2 | VLESS | 77 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇺🇸 ایالات متحده · 3NNW | Shadowsocks | 77 ms (🇫🇷 فرانسه) | 27/27 |
+| 🇺🇸 ایالات متحده · SYTC | VLESS | 23 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇺🇸 ایالات متحده · WFYS | Hysteria2 | 36 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇺🇸 ایالات متحده · ZFMER | VLESS | 76 ms (🇫🇷 فرانسه) | 21/21 |
+| 🇺🇸 ایالات متحده · 66SP | Shadowsocks | 76 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇺🇸 ایالات متحده · ARP5 | VLESS | 77 ms (🇫🇷 فرانسه) | 28/28 |
 

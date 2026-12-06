@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-06 07:05:45 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-06 13:17:11 UTC
 
-**Nút đạt yêu cầu** · 2601
+**Nút đạt yêu cầu** · 2305
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,20 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| Shadowsocks | 1593 |
-| VLESS | 544 |
-| VMess | 453 |
-| Hysteria2 | 7 |
+| Shadowsocks | 1644 |
+| VMess | 476 |
+| VLESS | 174 |
+| Hysteria2 | 6 |
+| Trojan | 3 |
 | AnyTLS | 2 |
-| Trojan | 2 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇯🇵 Nhật Bản · E32H | VLESS | 212 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · V2MJ | Shadowsocks | 217 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · XD6F | Shadowsocks | 217 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · FZE3 | Shadowsocks | 217 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · GPQS | Shadowsocks | 217 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · 133B | VLESS | 217 ms (🇫🇷 Pháp) | 22/22 |
+| 🇯🇵 Nhật Bản · W4PK | VLESS | 217 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · EMAB | Shadowsocks | 217 ms (🇫🇷 Pháp) | 23/23 |
+| 🇯🇵 Nhật Bản · DQ78 | Shadowsocks | 218 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · GPQS | Shadowsocks | 218 ms (🇫🇷 Pháp) | 28/28 |
 

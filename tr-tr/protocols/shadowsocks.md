@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-06 07:05:45 UTC
+**Son testin tamamlanma zamanı** · 2026-12-06 13:17:11 UTC
 
-**Testi geçen düğümler** · 5537
+**Testi geçen düğümler** · 5689
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,44 +15,42 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1820 |
-| 🇯🇵 Japonya | 1593 |
-| 🇳🇱 Hollanda | 432 |
-| 🇫🇷 Fransa | 292 |
-| 🇮🇹 İtalya | 238 |
-| 🇬🇧 Birleşik Krallık | 208 |
-| 🇨🇦 Kanada | 197 |
-| 🇩🇪 Almanya | 194 |
-| 🇨🇭 İsviçre | 153 |
-| 🇸🇬 Singapur | 132 |
-| 🇦🇱 Arnavutluk | 62 |
-| 🇪🇸 İspanya | 41 |
-| 🇦🇹 Avusturya | 37 |
-| 🇸🇪 İsveç | 36 |
-| 🇰🇷 Güney Kore | 24 |
-| 🇧🇬 Bulgaristan | 20 |
-| 🇵🇱 Polonya | 12 |
-| 🇱🇹 Litvanya | 11 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1875 |
+| 🇯🇵 Japonya | 1644 |
+| 🇳🇱 Hollanda | 442 |
+| 🇫🇷 Fransa | 293 |
+| 🇮🇹 İtalya | 245 |
+| 🇬🇧 Birleşik Krallık | 217 |
+| 🇨🇦 Kanada | 201 |
+| 🇩🇪 Almanya | 199 |
+| 🇨🇭 İsviçre | 160 |
+| 🇸🇬 Singapur | 140 |
+| 🇦🇱 Arnavutluk | 54 |
+| 🇪🇸 İspanya | 42 |
+| 🇦🇹 Avusturya | 38 |
+| 🇸🇪 İsveç | 37 |
+| 🇰🇷 Güney Kore | 26 |
+| 🇧🇬 Bulgaristan | 19 |
+| 🇵🇱 Polonya | 14 |
+| 🇱🇹 Litvanya | 10 |
 | 🇱🇻 Letonya | 10 |
 | 🇷🇴 Romanya | 7 |
-| 🇹🇷 Türkiye | 4 |
-| 🇮🇪 İrlanda | 3 |
-| 🇿🇦 Güney Afrika | 3 |
+| 🇹🇷 Türkiye | 6 |
+| 🇭🇰 Çin Hong Kong ÖİB | 2 |
 | 🇲🇾 Malezya | 2 |
+| 🇿🇦 Güney Afrika | 2 |
 | 🇨🇱 Şili | 1 |
-| 🇨🇴 Kolombiya | 1 |
 | 🇫🇮 Finlandiya | 1 |
 | 🇮🇳 Hindistan | 1 |
 | 🇵🇭 Filipinler | 1 |
-| 🇷🇺 Rusya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 912G | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 20/20 |
-| 🇫🇷 Fransa · FFH7 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · D0A1 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · PCGG | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · YQVT | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0QTA | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 912G | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 21/21 |
+| 🇫🇷 Fransa · WJ9A | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · V8SV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 
