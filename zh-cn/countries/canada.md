@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-06 13:17:11 UTC
+**最近检测完成** · 2026-12-06 19:30:12 UTC
 
-**通过节点** · 1597
+**通过节点** · 1571
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VMess | 1247 |
-| Shadowsocks | 201 |
-| VLESS | 145 |
+| VMess | 1281 |
+| Shadowsocks | 203 |
+| VLESS | 83 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
 
@@ -25,9 +25,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · 4GJP | VLESS | 4 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · JPQA | VLESS | 5 ms (🇫🇷 法国) | 26/26 |
-| 🇨🇦 加拿大 · CV2A | VLESS | 7 ms (🇫🇷 法国) | 20/20 |
-| 🇨🇦 加拿大 · 15DF | VLESS | 7 ms (🇫🇷 法国) | 28/28 |
-| 🇨🇦 加拿大 · XZ6A | VLESS | 8 ms (🇫🇷 法国) | 22/22 |
+| 🇨🇦 加拿大 · M5YK | VLESS | 7 ms (🇫🇷 法国) | 23/23 |
+| 🇨🇦 加拿大 · CQDV | VLESS | 7 ms (🇫🇷 法国) | 23/23 |
+| 🇨🇦 加拿大 · XZ6A | VLESS | 7 ms (🇫🇷 法国) | 23/23 |
+| 🇨🇦 加拿大 · FKBV | VLESS | 7 ms (🇫🇷 法国) | 28/28 |
+| 🇨🇦 加拿大 · 9S46 | VLESS | 7 ms (🇫🇷 法国) | 20/20 |
 
