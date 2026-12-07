@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-07 13:36:13 UTC
+**最近检测完成** · 2026-12-07 19:15:17 UTC
 
-**通过节点** · 2495
+**通过节点** · 2365
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| Shadowsocks | 1812 |
-| VMess | 523 |
-| VLESS | 155 |
+| Shadowsocks | 1672 |
+| VMess | 540 |
+| VLESS | 148 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
 | Trojan | 1 |
@@ -26,9 +26,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇯🇵 日本 · J9CS | VMess | 218 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · MPBG | VLESS | 218 ms (🇫🇷 法国) | 23/23 |
-| 🇯🇵 日本 · T7XP | VLESS | 219 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · WA7X | Shadowsocks | 219 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · 5X7W | VMess | 219 ms (🇫🇷 法国) | 26/26 |
+| 🇯🇵 日本 · 8K72 | VLESS | 216 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · HY2A | VLESS | 217 ms (🇫🇷 法国) | 22/22 |
+| 🇯🇵 日本 · Z0SE | VMess | 217 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · YB1X | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · XD6F | Shadowsocks | 217 ms (🇫🇷 法国) | 28/28 |
 

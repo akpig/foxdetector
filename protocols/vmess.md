@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-07 13:36:13 UTC
+**Latest completed test** · 2026-12-07 19:15:17 UTC
 
-**Passed nodes** · 18677
+**Passed nodes** · 18855
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 11446 |
-| 🇨🇦 Canada | 1437 |
-| 🇸🇬 Singapore | 871 |
-| 🇫🇷 France | 782 |
-| 🇦🇹 Austria | 560 |
-| 🇩🇪 Germany | 544 |
-| 🇯🇵 Japan | 523 |
-| 🇧🇷 Brazil | 419 |
-| 🇬🇧 United Kingdom | 355 |
-| 🇸🇪 Sweden | 332 |
-| 🇭🇰 Hong Kong SAR China | 318 |
-| 🇰🇷 South Korea | 245 |
-| 🇮🇳 India | 243 |
-| 🇰🇿 Kazakhstan | 219 |
-| 🇨🇭 Switzerland | 140 |
-| 🇳🇱 Netherlands | 140 |
-| 🇲🇾 Malaysia | 90 |
-| 🇨🇳 China | 13 |
+| 🇺🇸 United States | 11410 |
+| 🇨🇦 Canada | 1482 |
+| 🇸🇬 Singapore | 859 |
+| 🇫🇷 France | 799 |
+| 🇩🇪 Germany | 586 |
+| 🇦🇹 Austria | 584 |
+| 🇯🇵 Japan | 540 |
+| 🇧🇷 Brazil | 427 |
+| 🇬🇧 United Kingdom | 396 |
+| 🇸🇪 Sweden | 339 |
+| 🇭🇰 Hong Kong SAR China | 332 |
+| 🇰🇷 South Korea | 268 |
+| 🇮🇳 India | 261 |
+| 🇰🇿 Kazakhstan | 197 |
+| 🇳🇱 Netherlands | 142 |
+| 🇨🇭 Switzerland | 141 |
+| 🇲🇾 Malaysia | 83 |
+| 🇨🇳 China | 9 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 3E46 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2W5M | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · CXJC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · QDJ4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · F9TC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 88YQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JZC6 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · SGRX | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · MT13 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 712P | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-07 13:36:13 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-07 19:15:17 UTC
 
-**Nút đạt yêu cầu** · 18677
+**Nút đạt yêu cầu** · 18855
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 11446 |
-| 🇨🇦 Canada | 1437 |
-| 🇸🇬 Singapore | 871 |
-| 🇫🇷 Pháp | 782 |
-| 🇦🇹 Áo | 560 |
-| 🇩🇪 Đức | 544 |
-| 🇯🇵 Nhật Bản | 523 |
-| 🇧🇷 Brazil | 419 |
-| 🇬🇧 Vương quốc Anh | 355 |
-| 🇸🇪 Thụy Điển | 332 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 318 |
-| 🇰🇷 Hàn Quốc | 245 |
-| 🇮🇳 Ấn Độ | 243 |
-| 🇰🇿 Kazakhstan | 219 |
-| 🇨🇭 Thụy Sĩ | 140 |
-| 🇳🇱 Hà Lan | 140 |
-| 🇲🇾 Malaysia | 90 |
-| 🇨🇳 Trung Quốc | 13 |
+| 🇺🇸 Hoa Kỳ | 11410 |
+| 🇨🇦 Canada | 1482 |
+| 🇸🇬 Singapore | 859 |
+| 🇫🇷 Pháp | 799 |
+| 🇩🇪 Đức | 586 |
+| 🇦🇹 Áo | 584 |
+| 🇯🇵 Nhật Bản | 540 |
+| 🇧🇷 Brazil | 427 |
+| 🇬🇧 Vương quốc Anh | 396 |
+| 🇸🇪 Thụy Điển | 339 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 332 |
+| 🇰🇷 Hàn Quốc | 268 |
+| 🇮🇳 Ấn Độ | 261 |
+| 🇰🇿 Kazakhstan | 197 |
+| 🇳🇱 Hà Lan | 142 |
+| 🇨🇭 Thụy Sĩ | 141 |
+| 🇲🇾 Malaysia | 83 |
+| 🇨🇳 Trung Quốc | 9 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 3E46 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2W5M | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · CXJC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · QDJ4 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · F9TC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 88YQ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · JZC6 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · SGRX | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MT13 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 712P | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
 
