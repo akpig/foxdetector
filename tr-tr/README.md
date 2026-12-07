@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-12-07 01:04:00 UTC
+**Son testin tamamlanma zamanı** · 2026-12-07 07:15:09 UTC
 
-**Testi geçen düğümler** · 26540  
-**Çıkış konumları** · 57  
+**Testi geçen düğümler** · 27764  
+**Çıkış konumları** · 61  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 🇺🇸 Amerika Birleşik Devletleri · QZ3R | 🇺🇸 Amerika Birleşik Devletleri | VMess | 81 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 14 | 🇫🇷 Fransa · WMDE | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 15 | 🇺🇸 Amerika Birleşik Devletleri · HQEH | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 83 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 17 | 🇺🇸 Amerika Birleşik Devletleri · HQ86 | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 82 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 18 | 🇺🇸 Amerika Birleşik Devletleri · 9K48 | 🇺🇸 Amerika Birleşik Devletleri | VMess | 90 ms (🇫🇷 Fransa) | 20 | 26/26 |
+| 3 | 🇨🇦 Kanada · XR2D | 🇨🇦 Kanada | Shadowsocks | 93 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 8 | 🇺🇸 Amerika Birleşik Devletleri · AA48 | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 80 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 10 | 🇺🇸 Amerika Birleşik Devletleri · HQEH | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 84 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 12 | 🇺🇸 Amerika Birleşik Devletleri · RM600 | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 84 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 15 | 🇫🇷 Fransa · WMDE | 🇫🇷 Fransa | VMess | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 

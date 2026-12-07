@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-07 01:04:00 UTC
+**Latest completed test** · 2026-12-07 07:15:09 UTC
 
-**Passed nodes** · 1854
+**Passed nodes** · 2027
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,20 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VMess | 1354 |
-| VLESS | 288 |
-| Shadowsocks | 209 |
+| VMess | 1412 |
+| VLESS | 395 |
+| Shadowsocks | 216 |
 | Hysteria2 | 2 |
 | AnyTLS | 1 |
+| Trojan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · M5YK | VLESS | 5 ms (🇫🇷 France) | 24/24 |
-| 🇨🇦 Canada · CV2A | VLESS | 5 ms (🇫🇷 France) | 22/22 |
-| 🇨🇦 Canada · WTYF | VLESS | 6 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · 9S46 | VLESS | 7 ms (🇫🇷 France) | 21/21 |
-| 🇨🇦 Canada · 7V2P | VLESS | 10 ms (🇫🇷 France) | 21/21 |
+| 🇨🇦 Canada · 4GTV | VLESS | 6 ms (🇫🇷 France) | 20/20 |
+| 🇨🇦 Canada · 4GJP | VLESS | 6 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · 6CBC | VLESS | 6 ms (🇫🇷 France) | 20/20 |
+| 🇨🇦 Canada · 0MBC | VLESS | 7 ms (🇫🇷 France) | 21/21 |
+| 🇨🇦 Canada · P3K0 | VLESS | 7 ms (🇫🇷 France) | 25/25 |
 

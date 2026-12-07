@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-07 01:04:00 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-07 07:15:09 UTC
 
-**گره‌های موفق در آزمایش** · 2640
+**گره‌های موفق در آزمایش** · 2903
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| Shadowsocks | 1742 |
-| VMess | 512 |
-| VLESS | 379 |
+| Shadowsocks | 1819 |
+| VLESS | 561 |
+| VMess | 517 |
 | Hysteria2 | 4 |
-| AnyTLS | 2 |
+| AnyTLS | 1 |
 | Trojan | 1 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
@@ -27,8 +27,8 @@
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
 | 🇯🇵 ژاپن · EQBF | VLESS | 212 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇯🇵 ژاپن · 2CM7 | Shadowsocks | 216 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇯🇵 ژاپن · FCBX | Shadowsocks | 216 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇯🇵 ژاپن · ZYK3 | VLESS | 217 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇯🇵 ژاپن · 4RF2 | Shadowsocks | 218 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇯🇵 ژاپن · 3Y009 | VLESS | 217 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇯🇵 ژاپن · KFBB | VMess | 217 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇯🇵 ژاپن · BJP8 | Shadowsocks | 217 ms (🇫🇷 فرانسه) | 20/20 |
+| 🇯🇵 ژاپن · N2QF | Shadowsocks | 217 ms (🇫🇷 فرانسه) | 28/28 |
 
