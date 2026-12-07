@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-07 07:15:09 UTC
+**Son testin tamamlanma zamanı** · 2026-12-07 13:36:13 UTC
 
-**Testi geçen düğümler** · 6110
+**Testi geçen düğümler** · 6106
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,42 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1977 |
-| 🇯🇵 Japonya | 1819 |
-| 🇳🇱 Hollanda | 468 |
-| 🇫🇷 Fransa | 301 |
-| 🇮🇹 İtalya | 256 |
-| 🇩🇪 Almanya | 247 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1976 |
+| 🇯🇵 Japonya | 1812 |
+| 🇳🇱 Hollanda | 464 |
+| 🇫🇷 Fransa | 313 |
+| 🇮🇹 İtalya | 257 |
+| 🇩🇪 Almanya | 239 |
 | 🇬🇧 Birleşik Krallık | 222 |
-| 🇨🇦 Kanada | 216 |
+| 🇨🇦 Kanada | 212 |
 | 🇨🇭 İsviçre | 164 |
-| 🇸🇬 Singapur | 139 |
-| 🇦🇱 Arnavutluk | 55 |
+| 🇸🇬 Singapur | 140 |
+| 🇦🇱 Arnavutluk | 53 |
 | 🇪🇸 İspanya | 44 |
 | 🇦🇹 Avusturya | 40 |
 | 🇸🇪 İsveç | 39 |
-| 🇰🇷 Güney Kore | 30 |
-| 🇧🇬 Bulgaristan | 28 |
+| 🇧🇬 Bulgaristan | 29 |
+| 🇰🇷 Güney Kore | 29 |
 | 🇵🇱 Polonya | 16 |
+| 🇱🇹 Litvanya | 10 |
 | 🇱🇻 Letonya | 10 |
-| 🇱🇹 Litvanya | 8 |
-| 🇲🇾 Malezya | 7 |
+| 🇹🇷 Türkiye | 9 |
+| 🇲🇾 Malezya | 8 |
 | 🇷🇴 Romanya | 7 |
 | 🇭🇰 Çin Hong Kong ÖİB | 4 |
-| 🇹🇷 Türkiye | 4 |
-| 🇿🇦 Güney Afrika | 3 |
+| 🇿🇦 Güney Afrika | 4 |
 | 🇫🇮 Finlandiya | 2 |
-| 🇯🇲 Jamaika | 2 |
 | 🇨🇱 Şili | 1 |
 | 🇮🇳 Hindistan | 1 |
+| 🇷🇺 Rusya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · M8MK | 🇳🇱 Hollanda | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · RBXW | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · MY6T | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 0SKY | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · YDH8 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · F17A | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · FMEV | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · J4J1 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · Z45A | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 22/22 |
+| 🇳🇱 Hollanda · AH22 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 

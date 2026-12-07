@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-07 07:15:09 UTC
+**Latest completed test** · 2026-12-07 13:36:13 UTC
 
-**Passed nodes** · 6110
+**Passed nodes** · 6106
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1977 |
-| 🇯🇵 Japan | 1819 |
-| 🇳🇱 Netherlands | 468 |
-| 🇫🇷 France | 301 |
-| 🇮🇹 Italy | 256 |
-| 🇩🇪 Germany | 247 |
+| 🇺🇸 United States | 1976 |
+| 🇯🇵 Japan | 1812 |
+| 🇳🇱 Netherlands | 464 |
+| 🇫🇷 France | 313 |
+| 🇮🇹 Italy | 257 |
+| 🇩🇪 Germany | 239 |
 | 🇬🇧 United Kingdom | 222 |
-| 🇨🇦 Canada | 216 |
+| 🇨🇦 Canada | 212 |
 | 🇨🇭 Switzerland | 164 |
-| 🇸🇬 Singapore | 139 |
-| 🇦🇱 Albania | 55 |
+| 🇸🇬 Singapore | 140 |
+| 🇦🇱 Albania | 53 |
 | 🇪🇸 Spain | 44 |
 | 🇦🇹 Austria | 40 |
 | 🇸🇪 Sweden | 39 |
-| 🇰🇷 South Korea | 30 |
-| 🇧🇬 Bulgaria | 28 |
+| 🇧🇬 Bulgaria | 29 |
+| 🇰🇷 South Korea | 29 |
 | 🇵🇱 Poland | 16 |
+| 🇱🇹 Lithuania | 10 |
 | 🇱🇻 Latvia | 10 |
-| 🇱🇹 Lithuania | 8 |
-| 🇲🇾 Malaysia | 7 |
+| 🇹🇷 Turkey | 9 |
+| 🇲🇾 Malaysia | 8 |
 | 🇷🇴 Romania | 7 |
 | 🇭🇰 Hong Kong SAR China | 4 |
-| 🇹🇷 Turkey | 4 |
-| 🇿🇦 South Africa | 3 |
+| 🇿🇦 South Africa | 4 |
 | 🇫🇮 Finland | 2 |
-| 🇯🇲 Jamaica | 2 |
 | 🇨🇱 Chile | 1 |
 | 🇮🇳 India | 1 |
+| 🇷🇺 Russia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · M8MK | 🇳🇱 Netherlands | 10 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · RBXW | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · MY6T | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 0SKY | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · YDH8 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · F17A | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · FMEV | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · J4J1 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · Z45A | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 22/22 |
+| 🇳🇱 Netherlands · AH22 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 
