@@ -5,17 +5,17 @@
 
 [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-06 19:30:12 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-07 01:04:00 UTC
 
 [پروتکل‌ها · باز کردن FoxDetector](https://www.foxdetector.com/fa-ir/protocol/?utm_campaign=repository&utm_content=protocols&utm_medium=referral&utm_source=github)
 
 | پروتکل | گره‌های موفق در آزمایش | محل‌های خروج | نمونهٔ آزمایش |
 | --- | --- | --- | --- |
-| [VMess](https://www.foxdetector.com/fa-ir/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 16973 | 19 | [نمونهٔ آزمایش](vmess.md) |
-| [Shadowsocks](https://www.foxdetector.com/fa-ir/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 5569 | 29 | [نمونهٔ آزمایش](shadowsocks.md) |
-| [VLESS](https://www.foxdetector.com/fa-ir/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 1314 | 49 | [نمونهٔ آزمایش](vless.md) |
-| [Hysteria2](https://www.foxdetector.com/fa-ir/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 124 | 23 | — |
-| [Trojan](https://www.foxdetector.com/fa-ir/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 31 | 11 | — |
-| [AnyTLS](https://www.foxdetector.com/fa-ir/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 14 | 6 | — |
+| [VMess](https://www.foxdetector.com/fa-ir/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 18221 | 19 | [نمونهٔ آزمایش](vmess.md) |
+| [Shadowsocks](https://www.foxdetector.com/fa-ir/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 5889 | 28 | [نمونهٔ آزمایش](shadowsocks.md) |
+| [VLESS](https://www.foxdetector.com/fa-ir/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 2224 | 54 | [نمونهٔ آزمایش](vless.md) |
+| [Hysteria2](https://www.foxdetector.com/fa-ir/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 125 | 22 | — |
+| [Trojan](https://www.foxdetector.com/fa-ir/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 64 | 11 | — |
+| [AnyTLS](https://www.foxdetector.com/fa-ir/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 13 | 6 | — |
 | [TUIC](https://www.foxdetector.com/fa-ir/protocol/tuic/?utm_campaign=repository&utm_content=protocol_tuic&utm_medium=referral&utm_source=github) | 4 | 2 | — |
 

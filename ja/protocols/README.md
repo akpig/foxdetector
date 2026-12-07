@@ -5,17 +5,17 @@
 
 [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-06 19:30:12 UTC
+**直近の検証完了時刻** · 2026-12-07 01:04:00 UTC
 
 [プロトコル · FoxDetector を開く](https://www.foxdetector.com/ja/protocol/?utm_campaign=repository&utm_content=protocols&utm_medium=referral&utm_source=github)
 
 | プロトコル | 検証に合格したノード | 出口拠点 | 検査サンプル |
 | --- | --- | --- | --- |
-| [VMess](https://www.foxdetector.com/ja/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 16973 | 19 | [検査サンプル](vmess.md) |
-| [Shadowsocks](https://www.foxdetector.com/ja/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 5569 | 29 | [検査サンプル](shadowsocks.md) |
-| [VLESS](https://www.foxdetector.com/ja/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 1314 | 49 | [検査サンプル](vless.md) |
-| [Hysteria2](https://www.foxdetector.com/ja/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 124 | 23 | — |
-| [Trojan](https://www.foxdetector.com/ja/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 31 | 11 | — |
-| [AnyTLS](https://www.foxdetector.com/ja/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 14 | 6 | — |
+| [VMess](https://www.foxdetector.com/ja/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 18221 | 19 | [検査サンプル](vmess.md) |
+| [Shadowsocks](https://www.foxdetector.com/ja/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 5889 | 28 | [検査サンプル](shadowsocks.md) |
+| [VLESS](https://www.foxdetector.com/ja/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 2224 | 54 | [検査サンプル](vless.md) |
+| [Hysteria2](https://www.foxdetector.com/ja/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 125 | 22 | — |
+| [Trojan](https://www.foxdetector.com/ja/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 64 | 11 | — |
+| [AnyTLS](https://www.foxdetector.com/ja/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 13 | 6 | — |
 | [TUIC](https://www.foxdetector.com/ja/protocol/tuic/?utm_campaign=repository&utm_content=protocol_tuic&utm_medium=referral&utm_source=github) | 4 | 2 | — |
 

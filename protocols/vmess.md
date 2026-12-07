@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-06 19:30:12 UTC
+**Latest completed test** · 2026-12-07 01:04:00 UTC
 
-**Passed nodes** · 16973
+**Passed nodes** · 18221
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,33 +15,33 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 10364 |
-| 🇨🇦 Canada | 1281 |
-| 🇸🇬 Singapore | 799 |
-| 🇫🇷 France | 722 |
-| 🇯🇵 Japan | 491 |
-| 🇦🇹 Austria | 488 |
-| 🇩🇪 Germany | 440 |
-| 🇧🇷 Brazil | 404 |
-| 🇬🇧 United Kingdom | 346 |
-| 🇸🇪 Sweden | 304 |
-| 🇭🇰 Hong Kong SAR China | 294 |
-| 🇮🇳 India | 285 |
-| 🇰🇷 South Korea | 241 |
-| 🇰🇿 Kazakhstan | 144 |
+| 🇺🇸 United States | 11209 |
+| 🇨🇦 Canada | 1354 |
+| 🇸🇬 Singapore | 835 |
+| 🇫🇷 France | 677 |
+| 🇦🇹 Austria | 517 |
+| 🇯🇵 Japan | 512 |
+| 🇩🇪 Germany | 497 |
+| 🇧🇷 Brazil | 411 |
+| 🇬🇧 United Kingdom | 395 |
+| 🇸🇪 Sweden | 316 |
+| 🇭🇰 Hong Kong SAR China | 305 |
+| 🇮🇳 India | 301 |
+| 🇰🇷 South Korea | 272 |
+| 🇰🇿 Kazakhstan | 224 |
 | 🇨🇭 Switzerland | 134 |
-| 🇳🇱 Netherlands | 132 |
-| 🇲🇾 Malaysia | 80 |
-| 🇮🇹 Italy | 14 |
-| 🇨🇳 China | 10 |
+| 🇳🇱 Netherlands | 134 |
+| 🇲🇾 Malaysia | 99 |
+| 🇨🇳 China | 27 |
+| 🇮🇹 Italy | 2 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · BDWV | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 4SEY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2VD8 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2ABM | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 24W1 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8CQN | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 6HPA | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GXDC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2W5M | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · CXJC | 🇫🇷 France | 11 ms (🇫🇷 France) | 26/26 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-06 19:30:12 UTC
+**Latest completed test** · 2026-12-07 01:04:00 UTC
 
-**Passed nodes** · 5569
+**Passed nodes** · 5889
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1870 |
-| 🇯🇵 Japan | 1538 |
-| 🇳🇱 Netherlands | 438 |
-| 🇫🇷 France | 288 |
-| 🇮🇹 Italy | 244 |
-| 🇬🇧 United Kingdom | 213 |
-| 🇩🇪 Germany | 206 |
-| 🇨🇦 Canada | 203 |
-| 🇨🇭 Switzerland | 156 |
-| 🇸🇬 Singapore | 134 |
-| 🇦🇱 Albania | 57 |
-| 🇪🇸 Spain | 41 |
-| 🇦🇹 Austria | 38 |
-| 🇸🇪 Sweden | 37 |
-| 🇰🇷 South Korea | 26 |
-| 🇧🇬 Bulgaria | 21 |
-| 🇵🇱 Poland | 14 |
-| 🇱🇹 Lithuania | 11 |
+| 🇺🇸 United States | 1923 |
+| 🇯🇵 Japan | 1742 |
+| 🇳🇱 Netherlands | 457 |
+| 🇫🇷 France | 274 |
+| 🇮🇹 Italy | 251 |
+| 🇩🇪 Germany | 224 |
+| 🇬🇧 United Kingdom | 216 |
+| 🇨🇦 Canada | 209 |
+| 🇨🇭 Switzerland | 158 |
+| 🇸🇬 Singapore | 135 |
+| 🇦🇱 Albania | 68 |
+| 🇪🇸 Spain | 42 |
+| 🇦🇹 Austria | 39 |
+| 🇸🇪 Sweden | 38 |
+| 🇰🇷 South Korea | 28 |
+| 🇧🇬 Bulgaria | 25 |
+| 🇵🇱 Poland | 15 |
 | 🇱🇻 Latvia | 10 |
+| 🇱🇹 Lithuania | 9 |
 | 🇷🇴 Romania | 7 |
-| 🇹🇷 Turkey | 6 |
-| 🇭🇰 Hong Kong SAR China | 2 |
-| 🇲🇾 Malaysia | 2 |
-| 🇿🇦 South Africa | 2 |
+| 🇲🇾 Malaysia | 6 |
+| 🇭🇰 Hong Kong SAR China | 3 |
+| 🇹🇷 Turkey | 3 |
+| 🇿🇦 South Africa | 3 |
 | 🇨🇱 Chile | 1 |
 | 🇫🇮 Finland | 1 |
 | 🇮🇳 India | 1 |
-| 🇵🇭 Philippines | 1 |
 | 🇷🇺 Russia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · S2TH | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · TSCF | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 9A1W | 🇫🇷 France | 11 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · FFH7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 94DZ | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 84D0 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · E7DM | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · PEV2 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 1YGV | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · QXRP | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
 
