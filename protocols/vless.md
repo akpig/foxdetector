@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-08 07:03:14 UTC
+**Latest completed test** · 2026-12-08 13:02:33 UTC
 
-**Passed nodes** · 2142
+**Passed nodes** · 1309
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,56 +15,51 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇩🇪 Germany | 321 |
-| 🇺🇸 United States | 278 |
-| 🇯🇵 Japan | 275 |
-| 🇨🇦 Canada | 250 |
-| 🇳🇱 Netherlands | 184 |
-| 🇮🇶 Iraq | 113 |
-| 🇫🇷 France | 108 |
-| 🇮🇪 Ireland | 75 |
-| 🇬🇧 United Kingdom | 65 |
-| 🇫🇮 Finland | 61 |
-| 🇵🇱 Poland | 46 |
-| 🇱🇰 Sri Lanka | 39 |
-| 🇰🇷 South Korea | 34 |
-| 🇸🇬 Singapore | 33 |
-| 🇷🇺 Russia | 27 |
-| 🇸🇪 Sweden | 19 |
-| 🇨🇭 Switzerland | 18 |
-| 🇨🇿 Czechia | 18 |
-| 🇪🇪 Estonia | 17 |
-| 🇹🇷 Turkey | 16 |
-| 🇪🇸 Spain | 13 |
-| 🇭🇰 Hong Kong SAR China | 12 |
-| 🇮🇹 Italy | 10 |
-| 🇱🇻 Latvia | 10 |
-| 🇦🇪 United Arab Emirates | 9 |
-| 🇦🇷 Argentina | 8 |
-| 🇧🇬 Bulgaria | 8 |
-| 🇰🇿 Kazakhstan | 8 |
+| 🇺🇸 United States | 206 |
+| 🇩🇪 Germany | 181 |
+| 🇳🇱 Netherlands | 154 |
+| 🇯🇵 Japan | 117 |
+| 🇨🇦 Canada | 74 |
+| 🇫🇷 France | 59 |
+| 🇫🇮 Finland | 52 |
+| 🇵🇱 Poland | 48 |
+| 🇬🇧 United Kingdom | 41 |
+| 🇮🇶 Iraq | 39 |
+| 🇱🇰 Sri Lanka | 38 |
+| 🇰🇷 South Korea | 35 |
+| 🇷🇺 Russia | 33 |
+| 🇸🇬 Singapore | 27 |
+| 🇮🇪 Ireland | 21 |
+| 🇹🇷 Turkey | 18 |
+| 🇨🇭 Switzerland | 17 |
+| 🇪🇪 Estonia | 16 |
+| 🇸🇪 Sweden | 13 |
+| 🇨🇿 Czechia | 12 |
+| 🇪🇸 Spain | 10 |
+| 🇭🇰 Hong Kong SAR China | 10 |
+| 🇱🇻 Latvia | 9 |
+| 🇮🇹 Italy | 7 |
 | 🇦🇹 Austria | 6 |
-| 🇮🇳 India | 5 |
-| 🇱🇹 Lithuania | 5 |
-| 🇧🇪 Belgium | 4 |
+| 🇧🇬 Bulgaria | 6 |
+| 🇱🇹 Lithuania | 6 |
+| 🇦🇪 United Arab Emirates | 5 |
+| 🇳🇴 Norway | 5 |
 | 🇧🇷 Brazil | 4 |
 | 🇭🇷 Croatia | 4 |
-| 🇮🇷 Iran | 4 |
-| 🇳🇴 Norway | 4 |
 | 🇹🇭 Thailand | 4 |
-| 🇦🇲 Armenia | 3 |
-| 🇮🇱 Israel | 3 |
+| 🇮🇳 India | 3 |
+| 🇮🇷 Iran | 3 |
+| 🇰🇿 Kazakhstan | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇻🇳 Vietnam | 3 |
 | 🇦🇺 Australia | 2 |
+| 🇧🇾 Belarus | 2 |
 | 🇬🇷 Greece | 2 |
+| 🇮🇱 Israel | 2 |
+| 🇲🇩 Moldova | 2 |
 | 🇷🇸 Serbia | 2 |
-| 🇦🇿 Azerbaijan | 1 |
-| 🇧🇾 Belarus | 1 |
 | 🇨🇾 Cyprus | 1 |
 | 🇭🇺 Hungary | 1 |
-| 🇮🇩 Indonesia | 1 |
-| 🇲🇩 Moldova | 1 |
 | 🇵🇦 Panama | 1 |
 | 🇸🇦 Saudi Arabia | 1 |
 | 🇻🇮 U.S. Virgin Islands | 1 |
@@ -73,9 +68,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 4PGJ | 🇫🇷 France | 3 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · RHCZ | 🇫🇷 France | 3 ms (🇫🇷 France) | 23/23 |
-| 🇫🇷 France · H8A5 | 🇫🇷 France | 4 ms (🇫🇷 France) | 27/27 |
-| 🇫🇷 France · 39JV | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · XJF3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 3CC3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8WZG | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8V8N | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 4DHE | 🇫🇷 France | 4 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · B6R0 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
 
