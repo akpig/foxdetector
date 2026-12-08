@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-08 00:44:42 UTC
+**Latest completed test** · 2026-12-08 07:03:14 UTC
 
-**Passed nodes** · 19842
+**Passed nodes** · 20099
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 12051 |
-| 🇨🇦 Canada | 1529 |
-| 🇸🇬 Singapore | 911 |
-| 🇫🇷 France | 824 |
-| 🇩🇪 Germany | 618 |
-| 🇦🇹 Austria | 587 |
+| 🇺🇸 United States | 12201 |
+| 🇨🇦 Canada | 1562 |
+| 🇸🇬 Singapore | 928 |
+| 🇫🇷 France | 858 |
+| 🇩🇪 Germany | 634 |
+| 🇦🇹 Austria | 607 |
 | 🇯🇵 Japan | 552 |
-| 🇧🇷 Brazil | 435 |
-| 🇬🇧 United Kingdom | 417 |
-| 🇸🇪 Sweden | 344 |
-| 🇭🇰 Hong Kong SAR China | 333 |
-| 🇮🇳 India | 316 |
-| 🇰🇷 South Korea | 291 |
-| 🇰🇿 Kazakhstan | 234 |
-| 🇳🇱 Netherlands | 144 |
-| 🇨🇭 Switzerland | 143 |
-| 🇲🇾 Malaysia | 99 |
-| 🇨🇳 China | 14 |
+| 🇧🇷 Brazil | 439 |
+| 🇬🇧 United Kingdom | 406 |
+| 🇸🇪 Sweden | 351 |
+| 🇭🇰 Hong Kong SAR China | 345 |
+| 🇮🇳 India | 304 |
+| 🇰🇷 South Korea | 297 |
+| 🇰🇿 Kazakhstan | 218 |
+| 🇳🇱 Netherlands | 146 |
+| 🇨🇭 Switzerland | 145 |
+| 🇲🇾 Malaysia | 94 |
+| 🇨🇳 China | 12 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 1MEZ | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2W5M | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 88YQ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 3E46 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · CXJC | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · HKXX | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JZC6 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 9G6T | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JDE8 | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
 

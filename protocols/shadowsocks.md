@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-08 00:44:42 UTC
+**Latest completed test** · 2026-12-08 07:03:14 UTC
 
-**Passed nodes** · 6269
+**Passed nodes** · 6232
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,41 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 2004 |
-| 🇯🇵 Japan | 1884 |
-| 🇳🇱 Netherlands | 483 |
-| 🇫🇷 France | 337 |
-| 🇮🇹 Italy | 262 |
-| 🇬🇧 United Kingdom | 232 |
-| 🇩🇪 Germany | 227 |
-| 🇨🇦 Canada | 214 |
+| 🇺🇸 United States | 2003 |
+| 🇯🇵 Japan | 1871 |
+| 🇳🇱 Netherlands | 484 |
+| 🇫🇷 France | 317 |
+| 🇮🇹 Italy | 263 |
+| 🇩🇪 Germany | 240 |
+| 🇬🇧 United Kingdom | 231 |
+| 🇨🇦 Canada | 211 |
 | 🇨🇭 Switzerland | 170 |
 | 🇸🇬 Singapore | 131 |
-| 🇦🇱 Albania | 78 |
-| 🇪🇸 Spain | 44 |
+| 🇦🇱 Albania | 72 |
+| 🇪🇸 Spain | 42 |
 | 🇦🇹 Austria | 41 |
 | 🇸🇪 Sweden | 40 |
-| 🇧🇬 Bulgaria | 30 |
-| 🇰🇷 South Korea | 30 |
+| 🇧🇬 Bulgaria | 29 |
+| 🇰🇷 South Korea | 28 |
 | 🇵🇱 Poland | 17 |
 | 🇱🇻 Latvia | 10 |
-| 🇱🇹 Lithuania | 8 |
 | 🇲🇾 Malaysia | 8 |
 | 🇷🇴 Romania | 7 |
+| 🇱🇹 Lithuania | 5 |
 | 🇹🇷 Turkey | 4 |
-| 🇫🇮 Finland | 3 |
+| 🇫🇮 Finland | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇨🇱 Chile | 1 |
 | 🇮🇳 India | 1 |
+| 🇯🇲 Jamaica | 1 |
 | 🇷🇺 Russia | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · BNHF | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · T4GM | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · YMWA | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 96HJ | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 9RSD | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · JQN0 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · SX85 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 0WFN | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 47BT | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · D6RN | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

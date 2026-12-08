@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-08 00:44:42 UTC
+**最近完成檢測** · 2026-12-08 07:03:14 UTC
 
-**通過節點** · 2003
+**通過節點** · 2026
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,18 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VMess | 1529 |
-| VLESS | 256 |
-| Shadowsocks | 214 |
-| Hysteria2 | 2 |
-| AnyTLS | 1 |
-| Trojan | 1 |
+| VMess | 1562 |
+| VLESS | 250 |
+| Shadowsocks | 211 |
+| Hysteria2 | 3 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇨🇦 加拿大 · 6CBC | VLESS | 4 ms (🇫🇷 法國) | 23/23 |
-| 🇨🇦 加拿大 · CV2A | VLESS | 5 ms (🇫🇷 法國) | 26/26 |
-| 🇨🇦 加拿大 · 34EZ | VLESS | 7 ms (🇫🇷 法國) | 28/28 |
-| 🇨🇦 加拿大 · BHAN | VLESS | 7 ms (🇫🇷 法國) | 21/21 |
-| 🇨🇦 加拿大 · YZ0Y | VLESS | 7 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · T51F | VLESS | 5 ms (🇫🇷 法國) | 26/26 |
+| 🇨🇦 加拿大 · M5YK | VLESS | 6 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · 15DF | VLESS | 6 ms (🇫🇷 法國) | 28/28 |
+| 🇨🇦 加拿大 · 4GTV | VLESS | 7 ms (🇫🇷 法國) | 24/24 |
+| 🇨🇦 加拿大 · 9S46 | VLESS | 7 ms (🇫🇷 法國) | 26/26 |
 
