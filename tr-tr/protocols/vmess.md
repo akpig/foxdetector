@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-08 13:02:33 UTC
+**Son testin tamamlanma zamanı** · 2026-12-08 19:27:09 UTC
 
-**Testi geçen düğümler** · 19514
+**Testi geçen düğümler** · 19825
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,31 +15,32 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 11931 |
-| 🇨🇦 Kanada | 1608 |
-| 🇫🇷 Fransa | 876 |
-| 🇸🇬 Singapur | 803 |
-| 🇩🇪 Almanya | 676 |
-| 🇦🇹 Avusturya | 608 |
-| 🇯🇵 Japonya | 558 |
-| 🇧🇷 Brezilya | 444 |
-| 🇬🇧 Birleşik Krallık | 410 |
-| 🇸🇪 İsveç | 354 |
-| 🇭🇰 Çin Hong Kong ÖİB | 319 |
-| 🇮🇳 Hindistan | 271 |
-| 🇰🇷 Güney Kore | 255 |
-| 🇳🇱 Hollanda | 149 |
+| 🇺🇸 Amerika Birleşik Devletleri | 12025 |
+| 🇨🇦 Kanada | 1637 |
+| 🇸🇬 Singapur | 950 |
+| 🇫🇷 Fransa | 878 |
+| 🇩🇪 Almanya | 692 |
+| 🇦🇹 Avusturya | 626 |
+| 🇯🇵 Japonya | 551 |
+| 🇧🇷 Brezilya | 445 |
+| 🇬🇧 Birleşik Krallık | 415 |
+| 🇸🇪 İsveç | 358 |
+| 🇮🇳 Hindistan | 293 |
+| 🇭🇰 Çin Hong Kong ÖİB | 282 |
+| 🇰🇷 Güney Kore | 280 |
+| 🇳🇱 Hollanda | 150 |
 | 🇨🇭 İsviçre | 145 |
-| 🇲🇾 Malezya | 94 |
-| 🇨🇳 Çin | 13 |
+| 🇲🇾 Malezya | 85 |
+| 🇨🇳 Çin | 12 |
+| 🇵🇱 Polonya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
+| 🇫🇷 Fransa · F9K4 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · PTWN | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 4SEY | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 42KD | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 23/23 |
-| 🇫🇷 Fransa · NNFJ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · Z5QZ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 42KD | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
+| 🇫🇷 Fransa · 6FXY | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AFXD | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 25/25 |
 

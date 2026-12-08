@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-08 13:02:33 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-08 19:27:09 UTC
 
-**Nút đạt yêu cầu** · 6337
+**Nút đạt yêu cầu** · 6224
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,30 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 2057 |
-| 🇯🇵 Nhật Bản | 1893 |
-| 🇳🇱 Hà Lan | 495 |
-| 🇫🇷 Pháp | 329 |
-| 🇮🇹 Italy | 269 |
-| 🇩🇪 Đức | 239 |
+| 🇺🇸 Hoa Kỳ | 2043 |
+| 🇯🇵 Nhật Bản | 1834 |
+| 🇳🇱 Hà Lan | 486 |
+| 🇫🇷 Pháp | 307 |
+| 🇮🇹 Italy | 270 |
 | 🇬🇧 Vương quốc Anh | 238 |
-| 🇨🇦 Canada | 217 |
-| 🇨🇭 Thụy Sĩ | 176 |
+| 🇩🇪 Đức | 228 |
+| 🇨🇦 Canada | 206 |
+| 🇨🇭 Thụy Sĩ | 175 |
 | 🇸🇬 Singapore | 135 |
-| 🇦🇱 Albania | 54 |
-| 🇪🇸 Tây Ban Nha | 43 |
+| 🇦🇱 Albania | 58 |
+| 🇪🇸 Tây Ban Nha | 45 |
 | 🇦🇹 Áo | 42 |
-| 🇸🇪 Thụy Điển | 41 |
+| 🇸🇪 Thụy Điển | 42 |
+| 🇧🇬 Bulgaria | 32 |
 | 🇰🇷 Hàn Quốc | 31 |
-| 🇧🇬 Bulgaria | 28 |
-| 🇵🇱 Ba Lan | 18 |
-| 🇱🇻 Latvia | 10 |
-| 🇷🇴 Romania | 6 |
+| 🇵🇱 Ba Lan | 19 |
+| 🇱🇻 Latvia | 9 |
+| 🇷🇴 Romania | 7 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 5 |
 | 🇱🇹 Litva | 4 |
 | 🇫🇮 Phần Lan | 2 |
 | 🇿🇦 Nam Phi | 2 |
+| 🇧🇭 Bahrain | 1 |
 | 🇨🇱 Chile | 1 |
 | 🇮🇳 Ấn Độ | 1 |
 | 🇯🇲 Jamaica | 1 |
@@ -46,9 +47,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 7NHN | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · W9P1 | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · GKQG | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 5BYB | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · B84Q | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · WEGN | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · F1EE | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 471A | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · PJZ1 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · M5ZS | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 

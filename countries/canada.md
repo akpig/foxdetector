@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-08 13:02:33 UTC
+**Latest completed test** · 2026-12-08 19:27:09 UTC
 
-**Passed nodes** · 1904
+**Passed nodes** · 1921
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VMess | 1608 |
-| Shadowsocks | 217 |
-| VLESS | 74 |
+| VMess | 1637 |
+| Shadowsocks | 206 |
+| VLESS | 73 |
 | Hysteria2 | 5 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇨🇦 Canada · YZ0Y | VLESS | 4 ms (🇫🇷 France) | 28/28 |
-| 🇨🇦 Canada · 0MBC | VLESS | 6 ms (🇫🇷 France) | 26/26 |
-| 🇨🇦 Canada · 4GTV | VLESS | 6 ms (🇫🇷 France) | 25/25 |
-| 🇨🇦 Canada · 9S46 | VLESS | 6 ms (🇫🇷 France) | 27/27 |
-| 🇨🇦 Canada · M5YK | VLESS | 7 ms (🇫🇷 France) | 28/28 |
+| 🇨🇦 Canada · G12J | VLESS | 4 ms (🇫🇷 France) | 24/24 |
+| 🇨🇦 Canada · KFK0 | VLESS | 5 ms (🇫🇷 France) | 21/21 |
+| 🇨🇦 Canada · V48B | VLESS | 6 ms (🇫🇷 France) | 22/22 |
+| 🇨🇦 Canada · TCMZ | VLESS | 6 ms (🇫🇷 France) | 27/27 |
+| 🇨🇦 Canada · YZ8B | VLESS | 6 ms (🇫🇷 France) | 28/28 |
 
