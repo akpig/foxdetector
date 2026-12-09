@@ -5,7 +5,7 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-09 16:51:41 UTC
+**Latest completed test** · 2026-12-09 22:49:26 UTC
 
 **Passed nodes** · 503
 
@@ -15,41 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇩🇪 Germany | 92 |
-| 🇯🇵 Japan | 91 |
+| 🇯🇵 Japan | 93 |
+| 🇩🇪 Germany | 85 |
 | 🇺🇸 United States | 79 |
-| 🇳🇱 Netherlands | 73 |
+| 🇳🇱 Netherlands | 75 |
 | 🇮🇹 Italy | 24 |
-| 🇪🇸 Spain | 21 |
+| 🇪🇸 Spain | 20 |
 | 🇬🇧 United Kingdom | 17 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 12 |
+| 🇨🇦 Canada | 13 |
+| 🇫🇷 France | 11 |
 | 🇵🇱 Poland | 11 |
 | 🇱🇹 Lithuania | 10 |
 | 🇧🇬 Bulgaria | 9 |
-| 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇨🇭 Switzerland | 8 |
 | 🇰🇷 South Korea | 6 |
 | 🇦🇹 Austria | 3 |
 | 🇫🇮 Finland | 3 |
-| 🇭🇰 Hong Kong SAR China | 3 |
+| 🇦🇱 Albania | 2 |
+| 🇸🇪 Sweden | 2 |
 | 🇿🇦 South Africa | 2 |
-| 🇦🇱 Albania | 1 |
 | 🇧🇭 Bahrain | 1 |
 | 🇨🇱 Chile | 1 |
+| 🇭🇰 Hong Kong SAR China | 1 |
 | 🇮🇳 India | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇸🇪 Sweden | 1 |
+| 🇹🇯 Tajikistan | 1 |
 | 🇹🇷 Turkey | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 15 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · HW4B | 🇳🇱 Netherlands | 15 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · C84Q | 🇳🇱 Netherlands | 16 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · CRX0 | 🇩🇪 Germany | 16 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 6B9E | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 2D7F | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 2RGB | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
 

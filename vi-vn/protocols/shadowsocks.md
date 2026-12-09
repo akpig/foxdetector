@@ -5,7 +5,7 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-09 16:51:41 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-09 22:49:26 UTC
 
 **Nút đạt yêu cầu** · 503
 
@@ -15,41 +15,42 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇩🇪 Đức | 92 |
-| 🇯🇵 Nhật Bản | 91 |
+| 🇯🇵 Nhật Bản | 93 |
+| 🇩🇪 Đức | 85 |
 | 🇺🇸 Hoa Kỳ | 79 |
-| 🇳🇱 Hà Lan | 73 |
+| 🇳🇱 Hà Lan | 75 |
 | 🇮🇹 Italy | 24 |
-| 🇪🇸 Tây Ban Nha | 21 |
+| 🇪🇸 Tây Ban Nha | 20 |
 | 🇬🇧 Vương quốc Anh | 17 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 12 |
+| 🇨🇦 Canada | 13 |
+| 🇫🇷 Pháp | 11 |
 | 🇵🇱 Ba Lan | 11 |
 | 🇱🇹 Litva | 10 |
 | 🇧🇬 Bulgaria | 9 |
-| 🇫🇷 Pháp | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇨🇭 Thụy Sĩ | 8 |
 | 🇰🇷 Hàn Quốc | 6 |
 | 🇦🇹 Áo | 3 |
 | 🇫🇮 Phần Lan | 3 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 3 |
+| 🇦🇱 Albania | 2 |
+| 🇸🇪 Thụy Điển | 2 |
 | 🇿🇦 Nam Phi | 2 |
-| 🇦🇱 Albania | 1 |
 | 🇧🇭 Bahrain | 1 |
 | 🇨🇱 Chile | 1 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
 | 🇮🇳 Ấn Độ | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇸🇪 Thụy Điển | 1 |
+| 🇹🇯 Tajikistan | 1 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · HW4B | 🇳🇱 Hà Lan | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · C84Q | 🇳🇱 Hà Lan | 16 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · CRX0 | 🇩🇪 Đức | 16 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 6B9E | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 5R7H | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 2D7F | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 2RGB | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
 

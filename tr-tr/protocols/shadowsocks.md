@@ -5,7 +5,7 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-09 16:51:41 UTC
+**Son testin tamamlanma zamanı** · 2026-12-09 22:49:26 UTC
 
 **Testi geçen düğümler** · 503
 
@@ -15,41 +15,42 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇩🇪 Almanya | 92 |
-| 🇯🇵 Japonya | 91 |
+| 🇯🇵 Japonya | 93 |
+| 🇩🇪 Almanya | 85 |
 | 🇺🇸 Amerika Birleşik Devletleri | 79 |
-| 🇳🇱 Hollanda | 73 |
+| 🇳🇱 Hollanda | 75 |
 | 🇮🇹 İtalya | 24 |
-| 🇪🇸 İspanya | 21 |
+| 🇪🇸 İspanya | 20 |
 | 🇬🇧 Birleşik Krallık | 17 |
 | 🇸🇬 Singapur | 14 |
-| 🇨🇦 Kanada | 12 |
+| 🇨🇦 Kanada | 13 |
+| 🇫🇷 Fransa | 11 |
 | 🇵🇱 Polonya | 11 |
 | 🇱🇹 Litvanya | 10 |
 | 🇧🇬 Bulgaristan | 9 |
-| 🇫🇷 Fransa | 9 |
 | 🇱🇻 Letonya | 9 |
 | 🇨🇭 İsviçre | 8 |
 | 🇰🇷 Güney Kore | 6 |
 | 🇦🇹 Avusturya | 3 |
 | 🇫🇮 Finlandiya | 3 |
-| 🇭🇰 Çin Hong Kong ÖİB | 3 |
+| 🇦🇱 Arnavutluk | 2 |
+| 🇸🇪 İsveç | 2 |
 | 🇿🇦 Güney Afrika | 2 |
-| 🇦🇱 Arnavutluk | 1 |
 | 🇧🇭 Bahreyn | 1 |
 | 🇨🇱 Şili | 1 |
+| 🇭🇰 Çin Hong Kong ÖİB | 1 |
 | 🇮🇳 Hindistan | 1 |
 | 🇷🇴 Romanya | 1 |
-| 🇸🇪 İsveç | 1 |
+| 🇹🇯 Tacikistan | 1 |
 | 🇹🇷 Türkiye | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · 5SAV | 🇬🇧 Birleşik Krallık | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 15 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · HW4B | 🇳🇱 Hollanda | 15 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · C84Q | 🇳🇱 Hollanda | 16 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · CRX0 | 🇩🇪 Almanya | 16 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 6B9E | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 3951 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 5R7H | 🇳🇱 Hollanda | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 2D7F | 🇳🇱 Hollanda | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 2RGB | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
 

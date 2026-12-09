@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-09 16:51:41 UTC
+**Son testin tamamlanma zamanı** · 2026-12-09 22:49:26 UTC
 
-**Testi geçen düğümler** · 207
+**Testi geçen düğümler** · 203
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,14 +15,14 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 136 |
-| 🇩🇪 Almanya | 15 |
+| 🇺🇸 Amerika Birleşik Devletleri | 135 |
+| 🇩🇪 Almanya | 11 |
 | 🇫🇷 Fransa | 8 |
 | 🇸🇬 Singapur | 8 |
 | 🇨🇦 Kanada | 6 |
+| 🇭🇰 Çin Hong Kong ÖİB | 5 |
 | 🇰🇷 Güney Kore | 5 |
 | 🇬🇧 Birleşik Krallık | 4 |
-| 🇭🇰 Çin Hong Kong ÖİB | 4 |
 | 🇯🇵 Japonya | 4 |
 | 🇳🇱 Hollanda | 4 |
 | 🇧🇷 Brezilya | 2 |
@@ -31,17 +31,17 @@
 | 🇸🇪 İsveç | 2 |
 | 🇦🇹 Avusturya | 1 |
 | 🇨🇭 İsviçre | 1 |
+| 🇨🇱 Şili | 1 |
 | 🇮🇳 Hindistan | 1 |
 | 🇲🇾 Malezya | 1 |
-| 🇵🇱 Polonya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 6DWK | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · B2VS | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 2JQR | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · 83N0 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 4JA5 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · RNVE | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · WG8A | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZPN1 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 20/20 |
+| 🇫🇷 Fransa · K9ES | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 3FN2 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 
