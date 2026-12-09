@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-09 00:49:58 UTC
+**Son testin tamamlanma zamanı** · 2026-12-09 07:09:05 UTC
 
-**Testi geçen düğümler** · 6558
+**Testi geçen düğümler** · 503
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,44 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 2107 |
-| 🇯🇵 Japonya | 2018 |
-| 🇳🇱 Hollanda | 507 |
-| 🇫🇷 Fransa | 314 |
-| 🇮🇹 İtalya | 277 |
-| 🇬🇧 Birleşik Krallık | 237 |
-| 🇩🇪 Almanya | 234 |
-| 🇨🇦 Kanada | 210 |
-| 🇨🇭 İsviçre | 178 |
-| 🇸🇬 Singapur | 135 |
-| 🇦🇱 Arnavutluk | 84 |
-| 🇪🇸 İspanya | 47 |
-| 🇦🇹 Avusturya | 45 |
-| 🇸🇪 İsveç | 43 |
-| 🇰🇷 Güney Kore | 33 |
-| 🇧🇬 Bulgaristan | 32 |
-| 🇵🇱 Polonya | 20 |
-| 🇱🇻 Letonya | 10 |
-| 🇷🇴 Romanya | 7 |
-| 🇱🇹 Litvanya | 6 |
-| 🇹🇷 Türkiye | 4 |
+| 🇯🇵 Japonya | 93 |
+| 🇩🇪 Almanya | 87 |
+| 🇺🇸 Amerika Birleşik Devletleri | 78 |
+| 🇳🇱 Hollanda | 75 |
+| 🇮🇹 İtalya | 22 |
+| 🇪🇸 İspanya | 20 |
+| 🇬🇧 Birleşik Krallık | 17 |
+| 🇨🇦 Kanada | 15 |
+| 🇸🇬 Singapur | 13 |
+| 🇵🇱 Polonya | 12 |
+| 🇧🇬 Bulgaristan | 10 |
+| 🇫🇷 Fransa | 10 |
+| 🇱🇻 Letonya | 9 |
+| 🇱🇹 Litvanya | 8 |
+| 🇨🇭 İsviçre | 7 |
+| 🇰🇷 Güney Kore | 7 |
+| 🇦🇹 Avusturya | 3 |
+| 🇦🇱 Arnavutluk | 2 |
 | 🇫🇮 Finlandiya | 2 |
+| 🇸🇪 İsveç | 2 |
 | 🇿🇦 Güney Afrika | 2 |
 | 🇧🇭 Bahreyn | 1 |
 | 🇨🇱 Şili | 1 |
 | 🇭🇰 Çin Hong Kong ÖİB | 1 |
+| 🇮🇪 İrlanda | 1 |
 | 🇮🇳 Hindistan | 1 |
+| 🇷🇴 Romanya | 1 |
 | 🇷🇺 Rusya | 1 |
 | 🇹🇯 Tacikistan | 1 |
+| 🇹🇷 Türkiye | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · 44CS | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · WVGR | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · AAK3 | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 27/27 |
-| 🇳🇱 Hollanda · 4QAF | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 21/21 |
-| 🇳🇱 Hollanda · ZEW7 | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 1J96 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · KBMD | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 7QA2 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · CV73 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 2RJK | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 
