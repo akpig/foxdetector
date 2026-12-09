@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-09 10:47:46 UTC
+**Latest completed test** · 2026-12-09 16:51:41 UTC
 
-**Passed nodes** · 298
+**Passed nodes** · 277
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,10 +15,10 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 187 |
-| Shadowsocks | 81 |
-| VMess | 16 |
-| Hysteria2 | 9 |
+| VLESS | 158 |
+| Shadowsocks | 92 |
+| VMess | 15 |
+| Hysteria2 | 7 |
 | Trojan | 4 |
 | AnyTLS | 1 |
 
@@ -26,9 +26,9 @@
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇩🇪 Germany · GYMB | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · K10E | Shadowsocks | 15 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · S37J | VLESS | 15 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 3215 | VMess | 16 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · H67X | VMess | 16 ms (🇫🇷 France) | 27/27 |
+| 🇩🇪 Germany · WZ9E | VLESS | 14 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · Q0C4 | VLESS | 14 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 481Z | VLESS | 14 ms (🇫🇷 France) | 20/20 |
+| 🇩🇪 Germany · CRX0 | Shadowsocks | 16 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · J69Q | Shadowsocks | 17 ms (🇫🇷 France) | 28/28 |
 

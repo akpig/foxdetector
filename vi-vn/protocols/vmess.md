@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-09 10:47:46 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-09 16:51:41 UTC
 
-**Nút đạt yêu cầu** · 209
+**Nút đạt yêu cầu** · 207
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,14 +15,14 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 135 |
-| 🇩🇪 Đức | 16 |
+| 🇺🇸 Hoa Kỳ | 136 |
+| 🇩🇪 Đức | 15 |
 | 🇫🇷 Pháp | 8 |
 | 🇸🇬 Singapore | 8 |
 | 🇨🇦 Canada | 6 |
-| 🇰🇷 Hàn Quốc | 6 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 5 |
+| 🇰🇷 Hàn Quốc | 5 |
 | 🇬🇧 Vương quốc Anh | 4 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 4 |
 | 🇯🇵 Nhật Bản | 4 |
 | 🇳🇱 Hà Lan | 4 |
 | 🇧🇷 Brazil | 2 |
@@ -39,9 +39,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 91AZ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · WG8A | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 9M9C | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · R3Z1 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2TW4 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 6DWK | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · B2VS | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 2JQR | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 27/27 |
+| 🇫🇷 Pháp · 83N0 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4JA5 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
 
