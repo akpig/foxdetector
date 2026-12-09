@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-08 19:27:09 UTC
+**Latest completed test** · 2026-12-09 00:49:58 UTC
 
-**Passed nodes** · 19825
+**Passed nodes** · 20816
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 12025 |
-| 🇨🇦 Canada | 1637 |
-| 🇸🇬 Singapore | 950 |
-| 🇫🇷 France | 878 |
-| 🇩🇪 Germany | 692 |
-| 🇦🇹 Austria | 626 |
-| 🇯🇵 Japan | 551 |
-| 🇧🇷 Brazil | 445 |
-| 🇬🇧 United Kingdom | 415 |
-| 🇸🇪 Sweden | 358 |
-| 🇮🇳 India | 293 |
-| 🇭🇰 Hong Kong SAR China | 282 |
-| 🇰🇷 South Korea | 280 |
+| 🇺🇸 United States | 12669 |
+| 🇨🇦 Canada | 1669 |
+| 🇸🇬 Singapore | 975 |
+| 🇫🇷 France | 836 |
+| 🇩🇪 Germany | 770 |
+| 🇦🇹 Austria | 634 |
+| 🇯🇵 Japan | 565 |
+| 🇬🇧 United Kingdom | 465 |
+| 🇧🇷 Brazil | 455 |
+| 🇸🇪 Sweden | 370 |
+| 🇭🇰 Hong Kong SAR China | 358 |
+| 🇮🇳 India | 327 |
+| 🇰🇷 South Korea | 311 |
 | 🇳🇱 Netherlands | 150 |
 | 🇨🇭 Switzerland | 145 |
-| 🇲🇾 Malaysia | 85 |
-| 🇨🇳 China | 12 |
+| 🇲🇾 Malaysia | 105 |
+| 🇨🇳 China | 11 |
 | 🇵🇱 Poland | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · F9K4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · PTWN | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 42KD | 🇫🇷 France | 11 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · 6FXY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AFXD | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · A9A7 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0TMN | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · M7QH | 🇫🇷 France | 10 ms (🇫🇷 France) | 21/21 |
+| 🇫🇷 France · BDWV | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GY3Y | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
 

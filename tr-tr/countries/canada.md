@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-08 19:27:09 UTC
+**Son testin tamamlanma zamanı** · 2026-12-09 00:49:58 UTC
 
-**Testi geçen düğümler** · 1921
+**Testi geçen düğümler** · 2157
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/canada/?utm_campaign=repository&utm_content=location_canada_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VMess | 1637 |
-| Shadowsocks | 206 |
-| VLESS | 73 |
-| Hysteria2 | 5 |
+| VMess | 1669 |
+| VLESS | 276 |
+| Shadowsocks | 210 |
+| Hysteria2 | 2 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇨🇦 Kanada · G12J | VLESS | 4 ms (🇫🇷 Fransa) | 24/24 |
-| 🇨🇦 Kanada · KFK0 | VLESS | 5 ms (🇫🇷 Fransa) | 21/21 |
-| 🇨🇦 Kanada · V48B | VLESS | 6 ms (🇫🇷 Fransa) | 22/22 |
-| 🇨🇦 Kanada · TCMZ | VLESS | 6 ms (🇫🇷 Fransa) | 27/27 |
-| 🇨🇦 Kanada · YZ8B | VLESS | 6 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · M5YK | VLESS | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · T51F | VLESS | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇨🇦 Kanada · 11N3 | VLESS | 5 ms (🇫🇷 Fransa) | 21/21 |
+| 🇨🇦 Kanada · 13H9 | VLESS | 6 ms (🇫🇷 Fransa) | 25/25 |
+| 🇨🇦 Kanada · RMFF | VLESS | 6 ms (🇫🇷 Fransa) | 27/27 |
 

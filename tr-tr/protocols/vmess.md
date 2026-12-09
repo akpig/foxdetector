@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-08 19:27:09 UTC
+**Son testin tamamlanma zamanı** · 2026-12-09 00:49:58 UTC
 
-**Testi geçen düğümler** · 19825
+**Testi geçen düğümler** · 20816
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,32 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 12025 |
-| 🇨🇦 Kanada | 1637 |
-| 🇸🇬 Singapur | 950 |
-| 🇫🇷 Fransa | 878 |
-| 🇩🇪 Almanya | 692 |
-| 🇦🇹 Avusturya | 626 |
-| 🇯🇵 Japonya | 551 |
-| 🇧🇷 Brezilya | 445 |
-| 🇬🇧 Birleşik Krallık | 415 |
-| 🇸🇪 İsveç | 358 |
-| 🇮🇳 Hindistan | 293 |
-| 🇭🇰 Çin Hong Kong ÖİB | 282 |
-| 🇰🇷 Güney Kore | 280 |
+| 🇺🇸 Amerika Birleşik Devletleri | 12669 |
+| 🇨🇦 Kanada | 1669 |
+| 🇸🇬 Singapur | 975 |
+| 🇫🇷 Fransa | 836 |
+| 🇩🇪 Almanya | 770 |
+| 🇦🇹 Avusturya | 634 |
+| 🇯🇵 Japonya | 565 |
+| 🇬🇧 Birleşik Krallık | 465 |
+| 🇧🇷 Brezilya | 455 |
+| 🇸🇪 İsveç | 370 |
+| 🇭🇰 Çin Hong Kong ÖİB | 358 |
+| 🇮🇳 Hindistan | 327 |
+| 🇰🇷 Güney Kore | 311 |
 | 🇳🇱 Hollanda | 150 |
 | 🇨🇭 İsviçre | 145 |
-| 🇲🇾 Malezya | 85 |
-| 🇨🇳 Çin | 12 |
+| 🇲🇾 Malezya | 105 |
+| 🇨🇳 Çin | 11 |
 | 🇵🇱 Polonya | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · F9K4 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · PTWN | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 42KD | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
-| 🇫🇷 Fransa · 6FXY | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · AFXD | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 25/25 |
+| 🇫🇷 Fransa · A9A7 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0TMN | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · M7QH | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 21/21 |
+| 🇫🇷 Fransa · BDWV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · GY3Y | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
 
