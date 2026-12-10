@@ -13,10 +13,10 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 10:52:23 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 16:52:36 UTC
 
-**Nút đạt yêu cầu** · 2296  
-**Vị trí thoát** · 58  
+**Nút đạt yêu cầu** · 2106  
+**Vị trí thoát** · 56  
 **Giao thức** · 7  
 **Nút được đề xuất** · 500
 
@@ -24,11 +24,11 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 | Hạng | Nút | Vị trí thoát | Giao thức | Độ trễ và nơi đo | Số lần đạt liên tiếp | Kết quả gần đây |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇷 Pháp · 2TW4 | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 3 | 🇸🇪 Thụy Điển · 0KQC | 🇸🇪 Thụy Điển | Shadowsocks | 42 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 5 | 🇺🇸 Hoa Kỳ · Z1P8 | 🇺🇸 Hoa Kỳ | Shadowsocks | 85 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 7 | 🇨🇭 Thụy Sĩ · NY66 | 🇨🇭 Thụy Sĩ | Shadowsocks | 28 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 8 | 🇨🇭 Thụy Sĩ · SGH4 | 🇨🇭 Thụy Sĩ | Shadowsocks | 27 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 2 | 🇺🇸 Hoa Kỳ · Z1P8 | 🇺🇸 Hoa Kỳ | Shadowsocks | 84 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 5 | 🇦🇹 Áo · 1HW9 | 🇦🇹 Áo | Shadowsocks | 41 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 12 | 🇺🇸 Hoa Kỳ · MRPF | 🇺🇸 Hoa Kỳ | Shadowsocks | 84 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 15 | 🇮🇹 Italy · RFFS | 🇮🇹 Italy | Shadowsocks | 29 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 21 | 🇮🇹 Italy · GXJF | 🇮🇹 Italy | VLESS | 30 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 
