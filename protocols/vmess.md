@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-10 04:51:26 UTC
+**Latest completed test** · 2026-12-10 10:52:23 UTC
 
-**Passed nodes** · 213
+**Passed nodes** · 212
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 143 |
-| 🇩🇪 Germany | 12 |
-| 🇫🇷 France | 8 |
+| 🇺🇸 United States | 140 |
+| 🇩🇪 Germany | 13 |
+| 🇫🇷 France | 9 |
 | 🇸🇬 Singapore | 8 |
 | 🇨🇦 Canada | 6 |
 | 🇭🇰 Hong Kong SAR China | 5 |
@@ -40,9 +40,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · S51K | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · J11R | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · R3Q4 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0B4G | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6DWK | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · CCVC | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 9M9C | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZPN1 | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · 2TW4 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · R3Z1 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 
