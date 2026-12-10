@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 16:52:36 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 22:46:28 UTC
 
-**Nút đạt yêu cầu** · 649
+**Nút đạt yêu cầu** · 606
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,39 +15,42 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 133 |
+| 🇳🇱 Hà Lan | 135 |
 | 🇯🇵 Nhật Bản | 100 |
-| 🇩🇪 Đức | 97 |
-| 🇺🇸 Hoa Kỳ | 91 |
+| 🇺🇸 Hoa Kỳ | 92 |
 | 🇮🇹 Italy | 71 |
+| 🇩🇪 Đức | 49 |
 | 🇬🇧 Vương quốc Anh | 26 |
-| 🇪🇸 Tây Ban Nha | 20 |
+| 🇪🇸 Tây Ban Nha | 19 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 12 |
+| 🇨🇦 Canada | 13 |
 | 🇫🇷 Pháp | 12 |
-| 🇧🇬 Bulgaria | 11 |
 | 🇨🇭 Thụy Sĩ | 11 |
-| 🇱🇹 Litva | 10 |
-| 🇵🇱 Ba Lan | 10 |
+| 🇵🇱 Ba Lan | 11 |
+| 🇧🇬 Bulgaria | 10 |
+| 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇰🇷 Hàn Quốc | 5 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 4 |
 | 🇦🇹 Áo | 3 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 3 |
+| 🇦🇱 Albania | 2 |
 | 🇫🇮 Phần Lan | 2 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
+| 🇸🇪 Thụy Điển | 2 |
 | 🇿🇦 Nam Phi | 2 |
-| 🇦🇱 Albania | 1 |
 | 🇧🇭 Bahrain | 1 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
+| 🇮🇳 Ấn Độ | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇸🇪 Thụy Điển | 1 |
+| 🇷🇺 Nga | 1 |
+| 🇹🇯 Tajikistan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · W8D6 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 3R12 | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · ZSB1 | 🇳🇱 Hà Lan | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 5R7H | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 6T73 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · R0YT | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · GYMB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 67JY | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 

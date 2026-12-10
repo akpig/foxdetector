@@ -5,7 +5,7 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-10 16:52:36 UTC
+**Son testin tamamlanma zamanı** · 2026-12-10 22:46:28 UTC
 
 **Testi geçen düğümler** · 209
 
@@ -16,17 +16,17 @@
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
 | 🇺🇸 Amerika Birleşik Devletleri | 139 |
-| 🇩🇪 Almanya | 10 |
+| 🇩🇪 Almanya | 11 |
 | 🇫🇷 Fransa | 9 |
-| 🇸🇬 Singapur | 8 |
+| 🇸🇬 Singapur | 9 |
 | 🇰🇷 Güney Kore | 7 |
 | 🇨🇦 Kanada | 6 |
-| 🇭🇰 Çin Hong Kong ÖİB | 6 |
 | 🇬🇧 Birleşik Krallık | 4 |
 | 🇯🇵 Japonya | 4 |
 | 🇳🇱 Hollanda | 4 |
+| 🇫🇮 Finlandiya | 3 |
+| 🇭🇰 Çin Hong Kong ÖİB | 3 |
 | 🇧🇷 Brezilya | 2 |
-| 🇫🇮 Finlandiya | 2 |
 | 🇰🇿 Kazakistan | 2 |
 | 🇸🇪 İsveç | 2 |
 | 🇦🇹 Avusturya | 1 |
@@ -38,9 +38,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · J11R | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · V5HJ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
-| 🇫🇷 Fransa · 4M34 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · NYJW | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · H515 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YF2D | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 22/22 |
+| 🇫🇷 Fransa · 995T | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 77HB | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · TX4W | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 24/24 |
+| 🇫🇷 Fransa · 8QCC | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 

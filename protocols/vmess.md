@@ -5,7 +5,7 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-10 16:52:36 UTC
+**Latest completed test** · 2026-12-10 22:46:28 UTC
 
 **Passed nodes** · 209
 
@@ -16,17 +16,17 @@
 | Exit location | Passed nodes |
 | --- | --- |
 | 🇺🇸 United States | 139 |
-| 🇩🇪 Germany | 10 |
+| 🇩🇪 Germany | 11 |
 | 🇫🇷 France | 9 |
-| 🇸🇬 Singapore | 8 |
+| 🇸🇬 Singapore | 9 |
 | 🇰🇷 South Korea | 7 |
 | 🇨🇦 Canada | 6 |
-| 🇭🇰 Hong Kong SAR China | 6 |
 | 🇬🇧 United Kingdom | 4 |
 | 🇯🇵 Japan | 4 |
 | 🇳🇱 Netherlands | 4 |
+| 🇫🇮 Finland | 3 |
+| 🇭🇰 Hong Kong SAR China | 3 |
 | 🇧🇷 Brazil | 2 |
-| 🇫🇮 Finland | 2 |
 | 🇰🇿 Kazakhstan | 2 |
 | 🇸🇪 Sweden | 2 |
 | 🇦🇹 Austria | 1 |
@@ -38,9 +38,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · J11R | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · V5HJ | 🇫🇷 France | 11 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · 4M34 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · NYJW | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · H515 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · YF2D | 🇫🇷 France | 10 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · 995T | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 77HB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · TX4W | 🇫🇷 France | 11 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · 8QCC | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

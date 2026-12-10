@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-10 16:52:36 UTC
+**Latest completed test** · 2026-12-10 22:46:28 UTC
 
-**Passed nodes** · 649
+**Passed nodes** · 606
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,39 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 133 |
+| 🇳🇱 Netherlands | 135 |
 | 🇯🇵 Japan | 100 |
-| 🇩🇪 Germany | 97 |
-| 🇺🇸 United States | 91 |
+| 🇺🇸 United States | 92 |
 | 🇮🇹 Italy | 71 |
+| 🇩🇪 Germany | 49 |
 | 🇬🇧 United Kingdom | 26 |
-| 🇪🇸 Spain | 20 |
+| 🇪🇸 Spain | 19 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 12 |
+| 🇨🇦 Canada | 13 |
 | 🇫🇷 France | 12 |
-| 🇧🇬 Bulgaria | 11 |
 | 🇨🇭 Switzerland | 11 |
-| 🇱🇹 Lithuania | 10 |
-| 🇵🇱 Poland | 10 |
+| 🇵🇱 Poland | 11 |
+| 🇧🇬 Bulgaria | 10 |
+| 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇰🇷 South Korea | 5 |
-| 🇹🇷 Turkey | 4 |
 | 🇦🇹 Austria | 3 |
+| 🇹🇷 Turkey | 3 |
+| 🇦🇱 Albania | 2 |
 | 🇫🇮 Finland | 2 |
-| 🇭🇰 Hong Kong SAR China | 2 |
+| 🇸🇪 Sweden | 2 |
 | 🇿🇦 South Africa | 2 |
-| 🇦🇱 Albania | 1 |
 | 🇧🇭 Bahrain | 1 |
+| 🇭🇰 Hong Kong SAR China | 1 |
+| 🇮🇳 India | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇸🇪 Sweden | 1 |
+| 🇷🇺 Russia | 1 |
+| 🇹🇯 Tajikistan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · W8D6 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 3R12 | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · ZSB1 | 🇳🇱 Netherlands | 15 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 15 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 15 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 6T73 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · R0YT | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 67JY | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 
