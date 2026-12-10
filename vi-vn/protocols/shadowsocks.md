@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-09 22:49:26 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 04:51:26 UTC
 
-**Nút đạt yêu cầu** · 503
+**Nút đạt yêu cầu** · 695
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,41 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇯🇵 Nhật Bản | 93 |
-| 🇩🇪 Đức | 85 |
-| 🇺🇸 Hoa Kỳ | 79 |
-| 🇳🇱 Hà Lan | 75 |
-| 🇮🇹 Italy | 24 |
-| 🇪🇸 Tây Ban Nha | 20 |
-| 🇬🇧 Vương quốc Anh | 17 |
+| 🇩🇪 Đức | 153 |
+| 🇳🇱 Hà Lan | 129 |
+| 🇯🇵 Nhật Bản | 103 |
+| 🇺🇸 Hoa Kỳ | 90 |
+| 🇮🇹 Italy | 61 |
+| 🇬🇧 Vương quốc Anh | 22 |
+| 🇪🇸 Tây Ban Nha | 21 |
 | 🇸🇬 Singapore | 14 |
 | 🇨🇦 Canada | 13 |
+| 🇨🇭 Thụy Sĩ | 12 |
 | 🇫🇷 Pháp | 11 |
 | 🇵🇱 Ba Lan | 11 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Litva | 10 |
-| 🇧🇬 Bulgaria | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇨🇭 Thụy Sĩ | 8 |
-| 🇰🇷 Hàn Quốc | 6 |
+| 🇫🇮 Phần Lan | 4 |
+| 🇰🇷 Hàn Quốc | 4 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 4 |
 | 🇦🇹 Áo | 3 |
-| 🇫🇮 Phần Lan | 3 |
 | 🇦🇱 Albania | 2 |
 | 🇸🇪 Thụy Điển | 2 |
 | 🇿🇦 Nam Phi | 2 |
 | 🇧🇭 Bahrain | 1 |
-| 🇨🇱 Chile | 1 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 1 |
 | 🇮🇳 Ấn Độ | 1 |
 | 🇷🇴 Romania | 1 |
 | 🇹🇯 Tajikistan | 1 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 6B9E | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 5R7H | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 2D7F | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 2RGB | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · XE55 | 🇩🇪 Đức | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 6B9E | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · C84Q | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · 8HXP | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 4MFQ | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 26/26 |
 
