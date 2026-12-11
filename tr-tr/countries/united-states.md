@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-11 16:55:35 UTC
+**Son testin tamamlanma zamanı** · 2026-12-11 22:48:00 UTC
 
-**Testi geçen düğümler** · 475
+**Testi geçen düğümler** · 562
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VLESS | 175 |
-| VMess | 175 |
-| Shadowsocks | 92 |
-| Hysteria2 | 20 |
+| VLESS | 268 |
+| VMess | 178 |
+| Shadowsocks | 93 |
+| Hysteria2 | 11 |
 | AnyTLS | 6 |
 | TUIC | 4 |
-| Trojan | 3 |
+| Trojan | 2 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri · M4YD | VLESS | 22 ms (🇫🇷 Fransa) | 28/28 |
-| 🇺🇸 Amerika Birleşik Devletleri · 618Z | VLESS | 30 ms (🇫🇷 Fransa) | 28/28 |
-| 🇺🇸 Amerika Birleşik Devletleri · P3NJ | VLESS | 41 ms (🇫🇷 Fransa) | 28/28 |
-| 🇺🇸 Amerika Birleşik Devletleri · YM0J | VLESS | 77 ms (🇫🇷 Fransa) | 24/24 |
-| 🇺🇸 Amerika Birleşik Devletleri · 4B45 | VLESS | 77 ms (🇫🇷 Fransa) | 22/22 |
+| 🇺🇸 Amerika Birleşik Devletleri · 0VNG | Shadowsocks | 22 ms (🇫🇷 Fransa) | 25/25 |
+| 🇺🇸 Amerika Birleşik Devletleri · M4YD | VLESS | 23 ms (🇫🇷 Fransa) | 28/28 |
+| 🇺🇸 Amerika Birleşik Devletleri · KYG8 | VLESS | 25 ms (🇫🇷 Fransa) | 28/28 |
+| 🇺🇸 Amerika Birleşik Devletleri · SXT7 | Hysteria2 | 26 ms (🇫🇷 Fransa) | 28/28 |
+| 🇺🇸 Amerika Birleşik Devletleri · 618Z | VLESS | 29 ms (🇫🇷 Fransa) | 28/28 |
 

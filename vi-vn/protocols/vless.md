@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-11 16:55:35 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-11 22:48:00 UTC
 
-**Nút đạt yêu cầu** · 966
+**Nút đạt yêu cầu** · 999
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,49 +15,44 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 175 |
-| 🇳🇱 Hà Lan | 136 |
-| 🇩🇪 Đức | 116 |
-| 🇯🇵 Nhật Bản | 114 |
-| 🇫🇷 Pháp | 40 |
-| 🇱🇰 Sri Lanka | 39 |
+| 🇺🇸 Hoa Kỳ | 268 |
+| 🇳🇱 Hà Lan | 124 |
+| 🇯🇵 Nhật Bản | 117 |
+| 🇩🇪 Đức | 97 |
+| 🇫🇷 Pháp | 42 |
 | 🇵🇱 Ba Lan | 38 |
-| 🇬🇧 Vương quốc Anh | 30 |
-| 🇫🇮 Phần Lan | 29 |
-| 🇸🇬 Singapore | 24 |
-| 🇨🇿 Séc | 22 |
-| 🇸🇪 Thụy Điển | 22 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 13 |
-| 🇨🇭 Thụy Sĩ | 12 |
-| 🇪🇪 Estonia | 11 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 11 |
+| 🇱🇰 Sri Lanka | 36 |
+| 🇬🇧 Vương quốc Anh | 29 |
+| 🇫🇮 Phần Lan | 25 |
+| 🇸🇬 Singapore | 22 |
+| 🇨🇿 Séc | 21 |
+| 🇸🇪 Thụy Điển | 17 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 15 |
+| 🇨🇭 Thụy Sĩ | 13 |
 | 🇹🇭 Thái Lan | 11 |
-| 🇷🇺 Nga | 10 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 10 |
 | 🇨🇦 Canada | 9 |
-| 🇧🇬 Bulgaria | 8 |
+| 🇪🇪 Estonia | 8 |
 | 🇰🇷 Hàn Quốc | 8 |
 | 🇦🇪 Các Tiểu Vương quốc Ả Rập Thống nhất | 7 |
-| 🇮🇱 Israel | 7 |
-| 🇳🇬 Nigeria | 7 |
-| 🇰🇿 Kazakhstan | 6 |
-| 🇪🇸 Tây Ban Nha | 5 |
+| 🇰🇿 Kazakhstan | 7 |
+| 🇧🇬 Bulgaria | 6 |
+| 🇮🇱 Israel | 6 |
+| 🇳🇬 Nigeria | 6 |
+| 🇷🇸 Serbia | 6 |
+| 🇷🇺 Nga | 6 |
 | 🇮🇷 Iran | 5 |
-| 🇷🇸 Serbia | 5 |
+| 🇱🇹 Litva | 5 |
 | 🇻🇳 Việt Nam | 5 |
+| 🇪🇸 Tây Ban Nha | 4 |
 | 🇭🇷 Croatia | 4 |
-| 🇮🇹 Italy | 4 |
-| 🇱🇹 Litva | 4 |
-| 🇱🇻 Latvia | 4 |
-| 🇲🇩 Moldova | 4 |
-| 🇧🇾 Belarus | 3 |
+| 🇷🇴 Romania | 4 |
 | 🇬🇷 Hy Lạp | 3 |
-| 🇳🇴 Na Uy | 3 |
+| 🇮🇹 Italy | 3 |
+| 🇱🇻 Latvia | 3 |
 | 🇦🇺 Australia | 2 |
-| 🇷🇴 Romania | 2 |
-| 🇦🇿 Azerbaijan | 1 |
-| 🇧🇷 Brazil | 1 |
+| 🇲🇩 Moldova | 2 |
 | 🇨🇱 Chile | 1 |
-| 🇩🇰 Đan Mạch | 1 |
 | 🇵🇦 Panama | 1 |
 | 🇸🇦 Ả Rập Xê-út | 1 |
 | 🇹🇼 Đài Loan | 1 |
@@ -67,9 +62,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 7PWG | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · MVND | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · AHGH | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 3QS6 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0WKA | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · QY5K | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · Q8MQ | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · V5DD | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · G8KH | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4EXN | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
 

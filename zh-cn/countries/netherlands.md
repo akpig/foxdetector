@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-11 16:55:35 UTC
+**最近检测完成** · 2026-12-11 22:48:00 UTC
 
-**通过节点** · 287
+**通过节点** · 271
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| Shadowsocks | 136 |
-| VLESS | 136 |
+| Shadowsocks | 133 |
+| VLESS | 124 |
 | Hysteria2 | 10 |
-| VMess | 5 |
+| VMess | 4 |
 
 ## 通过检测的节点示例
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇳🇱 荷兰 · 91MW | VMess | 12 ms (🇫🇷 法国) | 28/28 |
-| 🇳🇱 荷兰 · 6T73 | Shadowsocks | 12 ms (🇫🇷 法国) | 28/28 |
-| 🇳🇱 荷兰 · XE2Z | VMess | 13 ms (🇫🇷 法国) | 28/28 |
-| 🇳🇱 荷兰 · A3NC | Hysteria2 | 13 ms (🇫🇷 法国) | 28/28 |
-| 🇳🇱 荷兰 · S1S3 | Hysteria2 | 14 ms (🇫🇷 法国) | 28/28 |
+| 🇳🇱 荷兰 · H515 | VMess | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇳🇱 荷兰 · WM1E | VMess | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇳🇱 荷兰 · STYN | VLESS | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇳🇱 荷兰 · C9ZB | Shadowsocks | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇳🇱 荷兰 · ZSB1 | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
 

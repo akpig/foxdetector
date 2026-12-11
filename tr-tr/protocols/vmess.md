@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-11 16:55:35 UTC
+**Son testin tamamlanma zamanı** · 2026-12-11 22:48:00 UTC
 
-**Testi geçen düğümler** · 277
+**Testi geçen düğümler** · 283
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,22 +15,22 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 175 |
-| 🇩🇪 Almanya | 13 |
-| 🇫🇷 Fransa | 12 |
+| 🇺🇸 Amerika Birleşik Devletleri | 178 |
+| 🇩🇪 Almanya | 17 |
+| 🇫🇷 Fransa | 11 |
 | 🇸🇬 Singapur | 11 |
+| 🇬🇧 Birleşik Krallık | 10 |
 | 🇰🇷 Güney Kore | 10 |
-| 🇨🇦 Kanada | 9 |
-| 🇬🇧 Birleşik Krallık | 9 |
+| 🇨🇦 Kanada | 8 |
 | 🇭🇰 Çin Hong Kong ÖİB | 8 |
 | 🇯🇵 Japonya | 7 |
-| 🇳🇱 Hollanda | 5 |
+| 🇳🇱 Hollanda | 4 |
 | 🇸🇪 İsveç | 4 |
 | 🇦🇹 Avusturya | 3 |
 | 🇧🇷 Brezilya | 3 |
+| 🇰🇿 Kazakistan | 3 |
 | 🇫🇮 Finlandiya | 2 |
 | 🇮🇳 Hindistan | 2 |
-| 🇰🇿 Kazakistan | 2 |
 | 🇨🇱 Şili | 1 |
 | 🇲🇾 Malezya | 1 |
 
@@ -39,8 +39,8 @@
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
 | 🇫🇷 Fransa · CCVC | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · S51K | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 995T | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 8QCC | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 91MW | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 2FPX | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · JVV6 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 9M9C | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 3FN2 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 
