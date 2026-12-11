@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-10 22:46:28 UTC
+**Latest completed test** · 2026-12-11 04:48:07 UTC
 
-**Passed nodes** · 606
+**Passed nodes** · 597
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,39 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 135 |
+| 🇳🇱 Netherlands | 134 |
 | 🇯🇵 Japan | 100 |
 | 🇺🇸 United States | 92 |
 | 🇮🇹 Italy | 71 |
-| 🇩🇪 Germany | 49 |
+| 🇩🇪 Germany | 46 |
 | 🇬🇧 United Kingdom | 26 |
-| 🇪🇸 Spain | 19 |
+| 🇪🇸 Spain | 20 |
+| 🇨🇦 Canada | 14 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 13 |
-| 🇫🇷 France | 12 |
 | 🇨🇭 Switzerland | 11 |
-| 🇵🇱 Poland | 11 |
 | 🇧🇬 Bulgaria | 10 |
+| 🇫🇷 France | 10 |
+| 🇵🇱 Poland | 10 |
 | 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇰🇷 South Korea | 5 |
 | 🇦🇹 Austria | 3 |
 | 🇹🇷 Turkey | 3 |
-| 🇦🇱 Albania | 2 |
 | 🇫🇮 Finland | 2 |
-| 🇸🇪 Sweden | 2 |
+| 🇭🇰 Hong Kong SAR China | 2 |
 | 🇿🇦 South Africa | 2 |
-| 🇧🇭 Bahrain | 1 |
-| 🇭🇰 Hong Kong SAR China | 1 |
+| 🇦🇱 Albania | 1 |
 | 🇮🇳 India | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇷🇺 Russia | 1 |
-| 🇹🇯 Tajikistan | 1 |
+| 🇸🇪 Sweden | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 6T73 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · R0YT | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 67JY | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · ZSB1 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · CR9V | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · D81P | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · GC0Z | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-10 22:46:28 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-11 04:48:07 UTC
 
-**Nút đạt yêu cầu** · 606
+**Nút đạt yêu cầu** · 597
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,39 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 135 |
+| 🇳🇱 Hà Lan | 134 |
 | 🇯🇵 Nhật Bản | 100 |
 | 🇺🇸 Hoa Kỳ | 92 |
 | 🇮🇹 Italy | 71 |
-| 🇩🇪 Đức | 49 |
+| 🇩🇪 Đức | 46 |
 | 🇬🇧 Vương quốc Anh | 26 |
-| 🇪🇸 Tây Ban Nha | 19 |
+| 🇪🇸 Tây Ban Nha | 20 |
+| 🇨🇦 Canada | 14 |
 | 🇸🇬 Singapore | 14 |
-| 🇨🇦 Canada | 13 |
-| 🇫🇷 Pháp | 12 |
 | 🇨🇭 Thụy Sĩ | 11 |
-| 🇵🇱 Ba Lan | 11 |
 | 🇧🇬 Bulgaria | 10 |
+| 🇫🇷 Pháp | 10 |
+| 🇵🇱 Ba Lan | 10 |
 | 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇰🇷 Hàn Quốc | 5 |
 | 🇦🇹 Áo | 3 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 3 |
-| 🇦🇱 Albania | 2 |
 | 🇫🇮 Phần Lan | 2 |
-| 🇸🇪 Thụy Điển | 2 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
 | 🇿🇦 Nam Phi | 2 |
-| 🇧🇭 Bahrain | 1 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
+| 🇦🇱 Albania | 1 |
 | 🇮🇳 Ấn Độ | 1 |
 | 🇷🇴 Romania | 1 |
-| 🇷🇺 Nga | 1 |
-| 🇹🇯 Tajikistan | 1 |
+| 🇸🇪 Thụy Điển | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 5R7H | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 6T73 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · R0YT | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · GYMB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 67JY | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · ZSB1 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · CR9V | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · D81P | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · GC0Z | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
 
