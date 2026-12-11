@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-11 13:36:12 UTC
+**Son testin tamamlanma zamanı** · 2026-12-11 16:55:35 UTC
 
-**Testi geçen düğümler** · 245
+**Testi geçen düğümler** · 233
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VLESS | 134 |
-| Shadowsocks | 101 |
-| VMess | 5 |
-| Hysteria2 | 4 |
+| VLESS | 114 |
+| Shadowsocks | 103 |
+| Hysteria2 | 8 |
+| VMess | 7 |
 | Trojan | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇯🇵 Japonya · BGAW | VMess | 219 ms (🇫🇷 Fransa) | 24/24 |
-| 🇯🇵 Japonya · B810 | VLESS | 228 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · AC8J | VLESS | 230 ms (🇫🇷 Fransa) | 20/20 |
-| 🇯🇵 Japonya · 08DV | VLESS | 231 ms (🇫🇷 Fransa) | 28/28 |
-| 🇯🇵 Japonya · 4G56 | VLESS | 232 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · B810 | VLESS | 217 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · NPY9 | VMess | 220 ms (🇫🇷 Fransa) | 21/21 |
+| 🇯🇵 Japonya · 628Z | VLESS | 229 ms (🇫🇷 Fransa) | 22/22 |
+| 🇯🇵 Japonya · A9Z4 | VLESS | 232 ms (🇫🇷 Fransa) | 28/28 |
+| 🇯🇵 Japonya · S2NT | VLESS | 237 ms (🇫🇷 Fransa) | 28/28 |
 

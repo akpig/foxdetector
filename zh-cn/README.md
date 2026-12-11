@@ -13,9 +13,9 @@
 
 ## 最新检测快照
 
-**最近检测完成** · 2026-12-11 13:36:12 UTC
+**最近检测完成** · 2026-12-11 16:55:35 UTC
 
-**通过节点** · 2015  
+**通过节点** · 2021  
 **出口位置** · 51  
 **协议** · 7  
 **推荐节点** · 500
@@ -25,10 +25,10 @@
 | 排名 | 节点 | 出口位置 | 协议 | 观察点延时 | 连续通过 | 近期通过记录 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🇺🇸 美国 · Z1P8 | 🇺🇸 美国 | Shadowsocks | 84 ms (🇫🇷 法国) | 20 | 28/28 |
-| 3 | 🇨🇭 瑞士 · NY66 | 🇨🇭 瑞士 | Shadowsocks | 24 ms (🇫🇷 法国) | 20 | 28/28 |
-| 5 | 🇺🇸 美国 · 4YA1 | 🇺🇸 美国 | Shadowsocks | 115 ms (🇫🇷 法国) | 20 | 28/28 |
-| 9 | 🇺🇸 美国 · MRPF | 🇺🇸 美国 | Shadowsocks | 84 ms (🇫🇷 法国) | 20 | 28/28 |
-| 16 | 🇮🇹 意大利 · RFFS | 🇮🇹 意大利 | Shadowsocks | 30 ms (🇫🇷 法国) | 20 | 28/28 |
+| 3 | 🇨🇭 瑞士 · NY66 | 🇨🇭 瑞士 | Shadowsocks | 25 ms (🇫🇷 法国) | 20 | 28/28 |
+| 7 | 🇰🇷 韩国 · 2WCQ | 🇰🇷 韩国 | VMess | 206 ms (🇫🇷 法国) | 20 | 28/28 |
+| 9 | 🇺🇸 美国 · MRPF | 🇺🇸 美国 | Shadowsocks | 83 ms (🇫🇷 法国) | 20 | 28/28 |
+| 13 | 🇮🇹 意大利 · RFFS | 🇮🇹 意大利 | Shadowsocks | 27 ms (🇫🇷 法国) | 20 | 28/28 |
 
 [查看完整榜单和导入方式](https://www.foxdetector.com/zh-cn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [浏览榜单预览](top500.md)
 

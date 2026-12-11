@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-11 13:36:12 UTC
+**Latest completed test** · 2026-12-11 16:55:35 UTC
 
-**Passed nodes** · 1002
+**Passed nodes** · 966
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,39 +15,39 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 181 |
-| 🇳🇱 Netherlands | 135 |
-| 🇯🇵 Japan | 134 |
-| 🇩🇪 Germany | 130 |
-| 🇫🇷 France | 44 |
-| 🇱🇰 Sri Lanka | 38 |
-| 🇵🇱 Poland | 34 |
-| 🇬🇧 United Kingdom | 32 |
-| 🇫🇮 Finland | 30 |
-| 🇸🇬 Singapore | 27 |
-| 🇨🇿 Czechia | 21 |
-| 🇸🇪 Sweden | 18 |
-| 🇹🇷 Turkey | 16 |
-| 🇨🇭 Switzerland | 13 |
-| 🇷🇺 Russia | 12 |
-| 🇰🇷 South Korea | 10 |
-| 🇹🇭 Thailand | 10 |
+| 🇺🇸 United States | 175 |
+| 🇳🇱 Netherlands | 136 |
+| 🇩🇪 Germany | 116 |
+| 🇯🇵 Japan | 114 |
+| 🇫🇷 France | 40 |
+| 🇱🇰 Sri Lanka | 39 |
+| 🇵🇱 Poland | 38 |
+| 🇬🇧 United Kingdom | 30 |
+| 🇫🇮 Finland | 29 |
+| 🇸🇬 Singapore | 24 |
+| 🇨🇿 Czechia | 22 |
+| 🇸🇪 Sweden | 22 |
+| 🇹🇷 Turkey | 13 |
+| 🇨🇭 Switzerland | 12 |
+| 🇪🇪 Estonia | 11 |
+| 🇭🇰 Hong Kong SAR China | 11 |
+| 🇹🇭 Thailand | 11 |
+| 🇷🇺 Russia | 10 |
 | 🇨🇦 Canada | 9 |
-| 🇭🇰 Hong Kong SAR China | 9 |
-| 🇧🇬 Bulgaria | 7 |
-| 🇪🇪 Estonia | 7 |
-| 🇪🇸 Spain | 7 |
-| 🇳🇬 Nigeria | 6 |
-| 🇷🇸 Serbia | 6 |
-| 🇦🇪 United Arab Emirates | 5 |
+| 🇧🇬 Bulgaria | 8 |
+| 🇰🇷 South Korea | 8 |
+| 🇦🇪 United Arab Emirates | 7 |
+| 🇮🇱 Israel | 7 |
+| 🇳🇬 Nigeria | 7 |
+| 🇰🇿 Kazakhstan | 6 |
+| 🇪🇸 Spain | 5 |
 | 🇮🇷 Iran | 5 |
-| 🇰🇿 Kazakhstan | 5 |
-| 🇱🇹 Lithuania | 5 |
-| 🇱🇻 Latvia | 5 |
+| 🇷🇸 Serbia | 5 |
 | 🇻🇳 Vietnam | 5 |
 | 🇭🇷 Croatia | 4 |
-| 🇮🇱 Israel | 4 |
 | 🇮🇹 Italy | 4 |
+| 🇱🇹 Lithuania | 4 |
+| 🇱🇻 Latvia | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇧🇾 Belarus | 3 |
 | 🇬🇷 Greece | 3 |
@@ -57,18 +57,19 @@
 | 🇦🇿 Azerbaijan | 1 |
 | 🇧🇷 Brazil | 1 |
 | 🇨🇱 Chile | 1 |
-| 🇨🇾 Cyprus | 1 |
+| 🇩🇰 Denmark | 1 |
 | 🇵🇦 Panama | 1 |
 | 🇸🇦 Saudi Arabia | 1 |
 | 🇹🇼 Taiwan | 1 |
+| 🇿🇦 South Africa | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
 | 🇫🇷 France · 7PWG | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · TWX7 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · BZA9 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · EGS7 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · BPJD | 🇫🇷 France | 5 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · MVND | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AHGH | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 3QS6 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0WKA | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
 

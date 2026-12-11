@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-11 13:36:12 UTC
+**Son testin tamamlanma zamanı** · 2026-12-11 16:55:35 UTC
 
-**Testi geçen düğümler** · 599
+**Testi geçen düğümler** · 607
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 135 |
-| 🇯🇵 Japonya | 101 |
-| 🇺🇸 Amerika Birleşik Devletleri | 93 |
+| 🇳🇱 Hollanda | 136 |
+| 🇯🇵 Japonya | 103 |
+| 🇺🇸 Amerika Birleşik Devletleri | 92 |
 | 🇮🇹 İtalya | 81 |
-| 🇩🇪 Almanya | 37 |
-| 🇬🇧 Birleşik Krallık | 25 |
-| 🇪🇸 İspanya | 18 |
-| 🇨🇦 Kanada | 14 |
+| 🇩🇪 Almanya | 40 |
+| 🇬🇧 Birleşik Krallık | 26 |
+| 🇪🇸 İspanya | 21 |
 | 🇸🇬 Singapur | 14 |
+| 🇨🇦 Kanada | 13 |
 | 🇨🇭 İsviçre | 11 |
 | 🇧🇬 Bulgaristan | 10 |
 | 🇫🇷 Fransa | 10 |
 | 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
 | 🇱🇻 Letonya | 9 |
-| 🇰🇷 Güney Kore | 5 |
+| 🇰🇷 Güney Kore | 4 |
+| 🇹🇷 Türkiye | 4 |
 | 🇦🇹 Avusturya | 3 |
-| 🇹🇷 Türkiye | 3 |
 | 🇫🇮 Finlandiya | 2 |
 | 🇭🇰 Çin Hong Kong ÖİB | 2 |
 | 🇿🇦 Güney Afrika | 2 |
@@ -45,9 +45,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · XE55 | 🇩🇪 Almanya | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · D81P | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · YFJK | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · 5SAV | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 6T73 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · 5SAV | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · XE55 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 06PQ | 🇳🇱 Hollanda | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · NJRS | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
 

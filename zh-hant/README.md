@@ -13,9 +13,9 @@
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2026-12-11 13:36:12 UTC
+**最近完成檢測** · 2026-12-11 16:55:35 UTC
 
-**通過節點** · 2015  
+**通過節點** · 2021  
 **出口位置** · 51  
 **通訊協定** · 7  
 **推薦節點** · 500
@@ -25,10 +25,10 @@
 | 排名 | 節點 | 出口位置 | 通訊協定 | 觀測點延遲 | 連續通過 | 近期通過紀錄 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 84 ms (🇫🇷 法國) | 20 | 28/28 |
-| 3 | 🇨🇭 瑞士 · NY66 | 🇨🇭 瑞士 | Shadowsocks | 24 ms (🇫🇷 法國) | 20 | 28/28 |
-| 5 | 🇺🇸 美國 · 4YA1 | 🇺🇸 美國 | Shadowsocks | 115 ms (🇫🇷 法國) | 20 | 28/28 |
-| 9 | 🇺🇸 美國 · MRPF | 🇺🇸 美國 | Shadowsocks | 84 ms (🇫🇷 法國) | 20 | 28/28 |
-| 16 | 🇮🇹 義大利 · RFFS | 🇮🇹 義大利 | Shadowsocks | 30 ms (🇫🇷 法國) | 20 | 28/28 |
+| 3 | 🇨🇭 瑞士 · NY66 | 🇨🇭 瑞士 | Shadowsocks | 25 ms (🇫🇷 法國) | 20 | 28/28 |
+| 7 | 🇰🇷 南韓 · 2WCQ | 🇰🇷 南韓 | VMess | 206 ms (🇫🇷 法國) | 20 | 28/28 |
+| 9 | 🇺🇸 美國 · MRPF | 🇺🇸 美國 | Shadowsocks | 83 ms (🇫🇷 法國) | 20 | 28/28 |
+| 13 | 🇮🇹 義大利 · RFFS | 🇮🇹 義大利 | Shadowsocks | 27 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 
