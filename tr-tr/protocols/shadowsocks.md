@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-11 22:48:00 UTC
+**Son testin tamamlanma zamanı** · 2026-12-12 04:49:38 UTC
 
-**Testi geçen düğümler** · 590
+**Testi geçen düğümler** · 613
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,16 +15,16 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 133 |
-| 🇯🇵 Japonya | 105 |
-| 🇺🇸 Amerika Birleşik Devletleri | 93 |
+| 🇳🇱 Hollanda | 142 |
+| 🇯🇵 Japonya | 108 |
+| 🇺🇸 Amerika Birleşik Devletleri | 96 |
 | 🇮🇹 İtalya | 76 |
-| 🇩🇪 Almanya | 34 |
-| 🇬🇧 Birleşik Krallık | 25 |
+| 🇩🇪 Almanya | 40 |
+| 🇬🇧 Birleşik Krallık | 26 |
 | 🇪🇸 İspanya | 19 |
+| 🇸🇬 Singapur | 15 |
 | 🇨🇦 Kanada | 14 |
-| 🇸🇬 Singapur | 14 |
-| 🇧🇬 Bulgaristan | 11 |
+| 🇧🇬 Bulgaristan | 10 |
 | 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
 | 🇨🇭 İsviçre | 9 |
@@ -40,14 +40,15 @@
 | 🇮🇳 Hindistan | 1 |
 | 🇷🇴 Romanya | 1 |
 | 🇸🇪 İsveç | 1 |
+| 🇺🇦 Ukrayna | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · C9ZB | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · ZSB1 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 7QA2 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · W8D6 | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · C84Q | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 06PQ | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · PN9Q | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-11 22:48:00 UTC
+**Latest completed test** · 2026-12-12 04:49:38 UTC
 
-**Passed nodes** · 590
+**Passed nodes** · 613
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,16 +15,16 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 133 |
-| 🇯🇵 Japan | 105 |
-| 🇺🇸 United States | 93 |
+| 🇳🇱 Netherlands | 142 |
+| 🇯🇵 Japan | 108 |
+| 🇺🇸 United States | 96 |
 | 🇮🇹 Italy | 76 |
-| 🇩🇪 Germany | 34 |
-| 🇬🇧 United Kingdom | 25 |
+| 🇩🇪 Germany | 40 |
+| 🇬🇧 United Kingdom | 26 |
 | 🇪🇸 Spain | 19 |
+| 🇸🇬 Singapore | 15 |
 | 🇨🇦 Canada | 14 |
-| 🇸🇬 Singapore | 14 |
-| 🇧🇬 Bulgaria | 11 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
 | 🇨🇭 Switzerland | 9 |
@@ -40,14 +40,15 @@
 | 🇮🇳 India | 1 |
 | 🇷🇴 Romania | 1 |
 | 🇸🇪 Sweden | 1 |
+| 🇺🇦 Ukraine | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · C9ZB | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · ZSB1 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 7QA2 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · W8D6 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · C84Q | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 06PQ | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · PN9Q | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
 

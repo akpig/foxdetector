@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-11 22:48:00 UTC
+**最近检测完成** · 2026-12-12 04:49:38 UTC
 
-**通过节点** · 234
+**通过节点** · 358
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VLESS | 117 |
-| Shadowsocks | 105 |
-| VMess | 7 |
+| VLESS | 237 |
+| Shadowsocks | 108 |
+| VMess | 8 |
 | Hysteria2 | 4 |
 | Trojan | 1 |
 
@@ -25,9 +25,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇯🇵 日本 · 8BVN | VLESS | 216 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · F27Z | VMess | 222 ms (🇫🇷 法国) | 22/22 |
-| 🇯🇵 日本 · KD2D | VLESS | 225 ms (🇫🇷 法国) | 28/28 |
-| 🇯🇵 日本 · F442 | VLESS | 227 ms (🇫🇷 法国) | 23/23 |
-| 🇯🇵 日本 · S2NT | VLESS | 229 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · RYW6 | VLESS | 218 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · NPY9 | VMess | 220 ms (🇫🇷 法国) | 23/23 |
+| 🇯🇵 日本 · 628Z | VLESS | 227 ms (🇫🇷 法国) | 24/24 |
+| 🇯🇵 日本 · Y59G | VLESS | 229 ms (🇫🇷 法国) | 28/28 |
+| 🇯🇵 日本 · KD2D | VLESS | 235 ms (🇫🇷 法国) | 28/28 |
 
