@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-12 16:53:25 UTC
+**Latest completed test** · 2026-12-12 22:50:35 UTC
 
-**Passed nodes** · 637
+**Passed nodes** · 664
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,28 +15,29 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 142 |
-| 🇯🇵 Japan | 108 |
-| 🇺🇸 United States | 101 |
+| 🇳🇱 Netherlands | 154 |
+| 🇯🇵 Japan | 112 |
+| 🇺🇸 United States | 102 |
 | 🇮🇹 Italy | 82 |
-| 🇩🇪 Germany | 42 |
+| 🇩🇪 Germany | 52 |
 | 🇬🇧 United Kingdom | 28 |
-| 🇪🇸 Spain | 21 |
+| 🇪🇸 Spain | 22 |
 | 🇸🇬 Singapore | 18 |
 | 🇨🇦 Canada | 14 |
 | 🇨🇭 Switzerland | 13 |
-| 🇧🇬 Bulgaria | 11 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
 | 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇰🇷 South Korea | 4 |
 | 🇹🇷 Turkey | 4 |
 | 🇦🇹 Austria | 3 |
+| 🇰🇷 South Korea | 3 |
 | 🇭🇰 Hong Kong SAR China | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Finland | 1 |
+| 🇮🇳 India | 1 |
 | 🇸🇪 Sweden | 1 |
 | 🇺🇦 Ukraine | 1 |
 
@@ -44,9 +45,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · C84Q | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 6B9E | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 06PQ | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · W80B | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 1ZZV | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · R0YT | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 9ZTQ | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 

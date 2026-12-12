@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-12 16:53:25 UTC
+**直近の検証完了時刻** · 2026-12-12 22:50:35 UTC
 
-**検証に合格したノード** · 292
+**検証に合格したノード** · 305
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| Shadowsocks | 142 |
-| VLESS | 134 |
-| Hysteria2 | 12 |
-| VMess | 4 |
+| Shadowsocks | 154 |
+| VLESS | 135 |
+| Hysteria2 | 11 |
+| VMess | 5 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇳🇱 オランダ · WSMG | VMess | 13 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · 06WW | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · HY69 | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · RHSP | Hysteria2 | 13 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · C84Q | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · 5R7H | Shadowsocks | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · QP5F | Hysteria2 | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · SSMF | VLESS | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · AKMJ | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · VS2T | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
 
