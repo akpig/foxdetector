@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-12 10:53:05 UTC
+**最近完成檢測** · 2026-12-12 16:53:25 UTC
 
-**通過節點** · 294
+**通過節點** · 292
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,8 +15,8 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| Shadowsocks | 143 |
-| VLESS | 135 |
+| Shadowsocks | 142 |
+| VLESS | 134 |
 | Hysteria2 | 12 |
 | VMess | 4 |
 
@@ -24,9 +24,9 @@
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇳🇱 荷蘭 · JTXP | VMess | 12 ms (🇫🇷 法國) | 28/28 |
-| 🇳🇱 荷蘭 · SE10 | Shadowsocks | 12 ms (🇫🇷 法國) | 28/28 |
-| 🇳🇱 荷蘭 · BN8A | VLESS | 12 ms (🇫🇷 法國) | 28/28 |
-| 🇳🇱 荷蘭 · 8AXN | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇳🇱 荷蘭 · 2D7F | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇳🇱 荷蘭 · WSMG | VMess | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇳🇱 荷蘭 · 06WW | VLESS | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇳🇱 荷蘭 · HY69 | VLESS | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇳🇱 荷蘭 · RHSP | Hysteria2 | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇳🇱 荷蘭 · C84Q | Shadowsocks | 14 ms (🇫🇷 法國) | 28/28 |
 

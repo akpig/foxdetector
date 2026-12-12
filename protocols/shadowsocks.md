@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-12 10:53:05 UTC
+**Latest completed test** · 2026-12-12 16:53:25 UTC
 
-**Passed nodes** · 649
+**Passed nodes** · 637
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,14 +15,14 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 143 |
-| 🇯🇵 Japan | 109 |
-| 🇺🇸 United States | 99 |
+| 🇳🇱 Netherlands | 142 |
+| 🇯🇵 Japan | 108 |
+| 🇺🇸 United States | 101 |
 | 🇮🇹 Italy | 82 |
-| 🇩🇪 Germany | 48 |
+| 🇩🇪 Germany | 42 |
 | 🇬🇧 United Kingdom | 28 |
-| 🇪🇸 Spain | 22 |
-| 🇸🇬 Singapore | 17 |
+| 🇪🇸 Spain | 21 |
+| 🇸🇬 Singapore | 18 |
 | 🇨🇦 Canada | 14 |
 | 🇨🇭 Switzerland | 13 |
 | 🇧🇬 Bulgaria | 11 |
@@ -30,16 +30,13 @@
 | 🇵🇱 Poland | 10 |
 | 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇹🇷 Turkey | 7 |
-| 🇰🇷 South Korea | 5 |
+| 🇰🇷 South Korea | 4 |
+| 🇹🇷 Turkey | 4 |
 | 🇦🇹 Austria | 3 |
+| 🇭🇰 Hong Kong SAR China | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Finland | 1 |
-| 🇭🇰 Hong Kong SAR China | 1 |
-| 🇭🇳 Honduras | 1 |
-| 🇮🇳 India | 1 |
-| 🇷🇴 Romania | 1 |
 | 🇸🇪 Sweden | 1 |
 | 🇺🇦 Ukraine | 1 |
 
@@ -47,9 +44,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · SE10 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 8AXN | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 2D7F | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · C84Q | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 6B9E | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 06PQ | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · W80B | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 28/28 |
 
