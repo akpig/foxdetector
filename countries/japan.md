@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-12 04:49:38 UTC
+**Latest completed test** · 2026-12-12 10:53:05 UTC
 
-**Passed nodes** · 358
+**Passed nodes** · 234
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 237 |
-| Shadowsocks | 108 |
-| VMess | 8 |
-| Hysteria2 | 4 |
+| VLESS | 110 |
+| Shadowsocks | 109 |
+| VMess | 9 |
+| Hysteria2 | 5 |
 | Trojan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇯🇵 Japan · RYW6 | VLESS | 218 ms (🇫🇷 France) | 28/28 |
-| 🇯🇵 Japan · NPY9 | VMess | 220 ms (🇫🇷 France) | 23/23 |
-| 🇯🇵 Japan · 628Z | VLESS | 227 ms (🇫🇷 France) | 24/24 |
-| 🇯🇵 Japan · Y59G | VLESS | 229 ms (🇫🇷 France) | 28/28 |
-| 🇯🇵 Japan · KD2D | VLESS | 235 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · AC8J | VLESS | 228 ms (🇫🇷 France) | 24/24 |
+| 🇯🇵 Japan · SGDE | VLESS | 236 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · XGBS | VLESS | 236 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · ENYD | VMess | 237 ms (🇫🇷 France) | 28/28 |
+| 🇯🇵 Japan · YN5Z | VLESS | 237 ms (🇫🇷 France) | 28/28 |
 
