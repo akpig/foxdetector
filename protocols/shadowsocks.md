@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-12 22:50:35 UTC
+**Latest completed test** · 2026-12-13 04:49:55 UTC
 
-**Passed nodes** · 664
+**Passed nodes** · 659
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,39 +15,38 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 154 |
-| 🇯🇵 Japan | 112 |
-| 🇺🇸 United States | 102 |
+| 🇳🇱 Netherlands | 155 |
+| 🇯🇵 Japan | 113 |
+| 🇺🇸 United States | 101 |
 | 🇮🇹 Italy | 82 |
-| 🇩🇪 Germany | 52 |
+| 🇩🇪 Germany | 50 |
 | 🇬🇧 United Kingdom | 28 |
-| 🇪🇸 Spain | 22 |
-| 🇸🇬 Singapore | 18 |
+| 🇪🇸 Spain | 21 |
+| 🇸🇬 Singapore | 17 |
 | 🇨🇦 Canada | 14 |
 | 🇨🇭 Switzerland | 13 |
-| 🇧🇬 Bulgaria | 10 |
+| 🇧🇬 Bulgaria | 11 |
 | 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
 | 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇹🇷 Turkey | 4 |
 | 🇦🇹 Austria | 3 |
 | 🇰🇷 South Korea | 3 |
+| 🇫🇮 Finland | 2 |
 | 🇭🇰 Hong Kong SAR China | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇫🇮 Finland | 1 |
+| 🇭🇳 Honduras | 1 |
 | 🇮🇳 India | 1 |
 | 🇸🇪 Sweden | 1 |
-| 🇺🇦 Ukraine | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 1ZZV | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · R0YT | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · C84Q | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · V693 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 22/22 |
+| 🇳🇱 Netherlands · 7QA2 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 | 🇳🇱 Netherlands · 9ZTQ | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-12 22:50:35 UTC
+**直近の検証完了時刻** · 2026-12-13 04:49:55 UTC
 
-**検証に合格したノード** · 243
+**検証に合格したノード** · 486
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| Shadowsocks | 112 |
-| VLESS | 112 |
-| VMess | 9 |
+| VLESS | 352 |
+| Shadowsocks | 113 |
+| VMess | 11 |
 | Hysteria2 | 6 |
 | Trojan | 4 |
 
@@ -25,9 +25,9 @@
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇯🇵 日本 · P5F3 | VLESS | 217 ms (🇫🇷 フランス) | 28/28 |
-| 🇯🇵 日本 · NPY9 | VMess | 221 ms (🇫🇷 フランス) | 26/26 |
-| 🇯🇵 日本 · CFRF | VLESS | 226 ms (🇫🇷 フランス) | 28/28 |
-| 🇯🇵 日本 · 7T81 | VLESS | 227 ms (🇫🇷 フランス) | 27/27 |
-| 🇯🇵 日本 · CBQK | VLESS | 228 ms (🇫🇷 フランス) | 28/28 |
+| 🇯🇵 日本 · NVDE | VLESS | 224 ms (🇫🇷 フランス) | 28/28 |
+| 🇯🇵 日本 · 5G46 | VLESS | 228 ms (🇫🇷 フランス) | 20/20 |
+| 🇯🇵 日本 · MXM0 | VLESS | 228 ms (🇫🇷 フランス) | 28/28 |
+| 🇯🇵 日本 · CKNP | VLESS | 228 ms (🇫🇷 フランス) | 28/28 |
+| 🇯🇵 日本 · BNN8 | VLESS | 229 ms (🇫🇷 フランス) | 28/28 |
 

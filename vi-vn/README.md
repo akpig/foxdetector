@@ -13,10 +13,10 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-12 22:50:35 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-13 04:49:55 UTC
 
-**Nút đạt yêu cầu** · 2273  
-**Vị trí thoát** · 52  
+**Nút đạt yêu cầu** · 3213  
+**Vị trí thoát** · 56  
 **Giao thức** · 7  
 **Nút được đề xuất** · 500
 
@@ -24,11 +24,11 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 | Hạng | Nút | Vị trí thoát | Giao thức | Độ trễ và nơi đo | Số lần đạt liên tiếp | Kết quả gần đây |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2 | 🇫🇷 Pháp · 2TW4 | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 3 | 🇺🇸 Hoa Kỳ · 4YA1 | 🇺🇸 Hoa Kỳ | Shadowsocks | 114 ms (🇫🇷 Pháp) | 20 | 28/28 |
 | 5 | 🇫🇷 Pháp · 7PWG | 🇫🇷 Pháp | VLESS | 4 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 9 | 🇿🇦 Nam Phi · TCCB | 🇿🇦 Nam Phi | Shadowsocks | 158 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 12 | 🇨🇭 Thụy Sĩ · NY66 | 🇨🇭 Thụy Sĩ | Shadowsocks | 24 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 13 | 🇺🇸 Hoa Kỳ · MRPF | 🇺🇸 Hoa Kỳ | Shadowsocks | 82 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 16 | 🇬🇧 Vương quốc Anh · 8XEY | 🇬🇧 Vương quốc Anh | VLESS | 13 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 10 | 🇿🇦 Nam Phi · TCCB | 🇿🇦 Nam Phi | Shadowsocks | 157 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 13 | 🇺🇸 Hoa Kỳ · MRPF | 🇺🇸 Hoa Kỳ | Shadowsocks | 87 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 
