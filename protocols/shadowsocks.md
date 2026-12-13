@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-13 10:53:57 UTC
+**Latest completed test** · 2026-12-13 16:54:04 UTC
 
-**Passed nodes** · 662
+**Passed nodes** · 651
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,28 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 156 |
-| 🇯🇵 Japan | 109 |
+| 🇳🇱 Netherlands | 154 |
+| 🇯🇵 Japan | 111 |
 | 🇺🇸 United States | 102 |
 | 🇮🇹 Italy | 82 |
-| 🇩🇪 Germany | 55 |
+| 🇩🇪 Germany | 47 |
 | 🇬🇧 United Kingdom | 28 |
-| 🇪🇸 Spain | 18 |
+| 🇪🇸 Spain | 19 |
 | 🇸🇬 Singapore | 17 |
-| 🇨🇦 Canada | 14 |
 | 🇨🇭 Switzerland | 13 |
+| 🇨🇦 Canada | 12 |
 | 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
 | 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇰🇷 South Korea | 5 |
 | 🇦🇹 Austria | 3 |
+| 🇰🇷 South Korea | 3 |
+| 🇹🇷 Turkey | 3 |
 | 🇫🇮 Finland | 2 |
 | 🇭🇰 Hong Kong SAR China | 2 |
-| 🇹🇷 Turkey | 2 |
 | 🇿🇦 South Africa | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇳 India | 1 |
 | 🇸🇪 Sweden | 1 |
 
@@ -45,9 +44,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · CV73 | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · MHH4 | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 41JY | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · KXNR | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · PN9Q | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 4K79 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 28/28 |
 
