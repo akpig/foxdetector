@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 04:51:28 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 10:54:29 UTC
 
-**Nút đạt yêu cầu** · 2194
+**Nút đạt yêu cầu** · 1164
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,53 +15,50 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇯🇵 Nhật Bản | 378 |
-| 🇺🇸 Hoa Kỳ | 371 |
-| 🇩🇪 Đức | 310 |
-| 🇨🇦 Canada | 255 |
-| 🇳🇱 Hà Lan | 156 |
-| 🇮🇶 Iraq | 96 |
-| 🇮🇪 Ireland | 85 |
-| 🇫🇷 Pháp | 64 |
-| 🇬🇧 Vương quốc Anh | 63 |
-| 🇵🇱 Ba Lan | 51 |
-| 🇫🇮 Phần Lan | 40 |
-| 🇱🇰 Sri Lanka | 38 |
-| 🇸🇬 Singapore | 32 |
-| 🇨🇿 Séc | 24 |
+| 🇺🇸 Hoa Kỳ | 277 |
+| 🇯🇵 Nhật Bản | 144 |
+| 🇳🇱 Hà Lan | 138 |
+| 🇩🇪 Đức | 130 |
+| 🇨🇿 Séc | 45 |
+| 🇵🇱 Ba Lan | 45 |
+| 🇱🇰 Sri Lanka | 36 |
+| 🇫🇷 Pháp | 34 |
+| 🇫🇮 Phần Lan | 32 |
+| 🇬🇧 Vương quốc Anh | 31 |
+| 🇨🇦 Canada | 30 |
+| 🇸🇬 Singapore | 26 |
 | 🇪🇪 Estonia | 22 |
-| 🇸🇪 Thụy Điển | 20 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 18 |
-| 🇷🇺 Nga | 17 |
-| 🇰🇷 Hàn Quốc | 16 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 17 |
+| 🇸🇪 Thụy Điển | 16 |
+| 🇰🇷 Hàn Quốc | 14 |
 | 🇨🇭 Thụy Sĩ | 13 |
 | 🇹🇭 Thái Lan | 13 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 11 |
-| 🇦🇪 Các Tiểu Vương quốc Ả Rập Thống nhất | 10 |
+| 🇦🇪 Các Tiểu Vương quốc Ả Rập Thống nhất | 9 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 9 |
 | 🇮🇱 Israel | 9 |
 | 🇱🇻 Latvia | 8 |
 | 🇱🇾 Libya | 7 |
-| 🇦🇿 Azerbaijan | 5 |
-| 🇷🇴 Romania | 5 |
+| 🇪🇸 Tây Ban Nha | 5 |
 | 🇻🇳 Việt Nam | 5 |
-| 🇦🇷 Argentina | 4 |
-| 🇦🇹 Áo | 4 |
-| 🇪🇸 Tây Ban Nha | 4 |
 | 🇬🇷 Hy Lạp | 4 |
+| 🇮🇶 Iraq | 4 |
 | 🇮🇹 Italy | 4 |
 | 🇰🇿 Kazakhstan | 4 |
 | 🇱🇹 Litva | 4 |
-| 🇮🇩 Indonesia | 3 |
-| 🇮🇷 Iran | 3 |
+| 🇷🇺 Nga | 4 |
+| 🇮🇪 Ireland | 3 |
+| 🇦🇹 Áo | 2 |
 | 🇦🇺 Australia | 2 |
 | 🇧🇬 Bulgaria | 2 |
-| 🇬🇱 Greenland | 2 |
-| 🇭🇺 Hungary | 2 |
+| 🇮🇷 Iran | 2 |
 | 🇳🇬 Nigeria | 2 |
+| 🇷🇴 Romania | 2 |
+| 🇦🇷 Argentina | 1 |
 | 🇧🇪 Bỉ | 1 |
 | 🇧🇷 Brazil | 1 |
 | 🇨🇱 Chile | 1 |
-| 🇬🇪 Gruzia | 1 |
+| 🇮🇩 Indonesia | 1 |
+| 🇰🇬 Kyrgyzstan | 1 |
 | 🇵🇦 Panama | 1 |
 | 🇸🇦 Ả Rập Xê-út | 1 |
 | 🇹🇼 Đài Loan | 1 |
@@ -71,9 +68,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · D6M5 | 🇫🇷 Pháp | 3 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 5PYZ | 🇫🇷 Pháp | 3 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 7PWG | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · APP6 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 3QS6 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · EGS7 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 90K9 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · NSX1 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · EM1N | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · YCF3 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
 

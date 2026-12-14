@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-14 04:51:28 UTC
+**Son testin tamamlanma zamanı** · 2026-12-14 10:54:29 UTC
 
-**Testi geçen düğümler** · 676
+**Testi geçen düğümler** · 736
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,30 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 170 |
+| 🇳🇱 Hollanda | 212 |
 | 🇯🇵 Japonya | 112 |
-| 🇺🇸 Amerika Birleşik Devletleri | 105 |
-| 🇮🇹 İtalya | 82 |
+| 🇺🇸 Amerika Birleşik Devletleri | 110 |
+| 🇮🇹 İtalya | 88 |
 | 🇩🇪 Almanya | 57 |
-| 🇬🇧 Birleşik Krallık | 29 |
+| 🇬🇧 Birleşik Krallık | 33 |
 | 🇪🇸 İspanya | 19 |
+| 🇨🇦 Kanada | 15 |
 | 🇸🇬 Singapur | 15 |
-| 🇨🇦 Kanada | 14 |
-| 🇱🇹 Litvanya | 10 |
+| 🇨🇭 İsviçre | 10 |
 | 🇵🇱 Polonya | 10 |
 | 🇧🇬 Bulgaristan | 9 |
-| 🇨🇭 İsviçre | 9 |
+| 🇱🇹 Litvanya | 9 |
 | 🇱🇻 Letonya | 9 |
 | 🇫🇷 Fransa | 8 |
-| 🇰🇷 Güney Kore | 6 |
+| 🇰🇷 Güney Kore | 5 |
+| 🇿🇦 Güney Afrika | 3 |
 | 🇦🇹 Avusturya | 2 |
+| 🇭🇰 Çin Hong Kong ÖİB | 2 |
 | 🇹🇷 Türkiye | 2 |
-| 🇿🇦 Güney Afrika | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇫🇮 Finlandiya | 1 |
-| 🇭🇰 Çin Hong Kong ÖİB | 1 |
 | 🇭🇳 Honduras | 1 |
+| 🇮🇳 Hindistan | 1 |
 | 🇲🇾 Malezya | 1 |
 | 🇸🇪 İsveç | 1 |
 
@@ -45,9 +46,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · C8WA | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 3R12 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 | 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · DMVA | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 2D7F | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 5R7H | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · T4A9 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 3951 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · CY48 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 

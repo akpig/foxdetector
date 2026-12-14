@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 04:51:28 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 10:54:29 UTC
 
-**Nút đạt yêu cầu** · 512
+**Nút đạt yêu cầu** · 280
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VLESS | 378 |
+| VLESS | 144 |
 | Shadowsocks | 112 |
-| VMess | 12 |
+| VMess | 15 |
 | Hysteria2 | 6 |
-| Trojan | 4 |
+| Trojan | 3 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇯🇵 Nhật Bản · 2EQN | VMess | 220 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · 5EM7 | VLESS | 231 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · 8VT7 | VLESS | 231 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · 54XF | VLESS | 232 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · BNN8 | VLESS | 232 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · PCF6 | VMess | 223 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · 526K | VLESS | 231 ms (🇫🇷 Pháp) | 22/22 |
+| 🇯🇵 Nhật Bản · KEYP | VLESS | 231 ms (🇫🇷 Pháp) | 20/20 |
+| 🇯🇵 Nhật Bản · SGDE | VLESS | 235 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · AM6N | VMess | 238 ms (🇫🇷 Pháp) | 28/28 |
 

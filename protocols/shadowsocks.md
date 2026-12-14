@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-14 04:51:28 UTC
+**Latest completed test** · 2026-12-14 10:54:29 UTC
 
-**Passed nodes** · 676
+**Passed nodes** · 736
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,30 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 170 |
+| 🇳🇱 Netherlands | 212 |
 | 🇯🇵 Japan | 112 |
-| 🇺🇸 United States | 105 |
-| 🇮🇹 Italy | 82 |
+| 🇺🇸 United States | 110 |
+| 🇮🇹 Italy | 88 |
 | 🇩🇪 Germany | 57 |
-| 🇬🇧 United Kingdom | 29 |
+| 🇬🇧 United Kingdom | 33 |
 | 🇪🇸 Spain | 19 |
+| 🇨🇦 Canada | 15 |
 | 🇸🇬 Singapore | 15 |
-| 🇨🇦 Canada | 14 |
-| 🇱🇹 Lithuania | 10 |
+| 🇨🇭 Switzerland | 10 |
 | 🇵🇱 Poland | 10 |
 | 🇧🇬 Bulgaria | 9 |
-| 🇨🇭 Switzerland | 9 |
+| 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇫🇷 France | 8 |
-| 🇰🇷 South Korea | 6 |
+| 🇰🇷 South Korea | 5 |
+| 🇿🇦 South Africa | 3 |
 | 🇦🇹 Austria | 2 |
+| 🇭🇰 Hong Kong SAR China | 2 |
 | 🇹🇷 Turkey | 2 |
-| 🇿🇦 South Africa | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Finland | 1 |
-| 🇭🇰 Hong Kong SAR China | 1 |
 | 🇭🇳 Honduras | 1 |
+| 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇸🇪 Sweden | 1 |
 
@@ -45,9 +46,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · C8WA | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 3R12 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 | 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · DMVA | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 2D7F | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · T4A9 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · CY48 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 

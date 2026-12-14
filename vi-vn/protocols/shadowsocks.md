@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 04:51:28 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 10:54:29 UTC
 
-**Nút đạt yêu cầu** · 676
+**Nút đạt yêu cầu** · 736
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,30 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 170 |
+| 🇳🇱 Hà Lan | 212 |
 | 🇯🇵 Nhật Bản | 112 |
-| 🇺🇸 Hoa Kỳ | 105 |
-| 🇮🇹 Italy | 82 |
+| 🇺🇸 Hoa Kỳ | 110 |
+| 🇮🇹 Italy | 88 |
 | 🇩🇪 Đức | 57 |
-| 🇬🇧 Vương quốc Anh | 29 |
+| 🇬🇧 Vương quốc Anh | 33 |
 | 🇪🇸 Tây Ban Nha | 19 |
+| 🇨🇦 Canada | 15 |
 | 🇸🇬 Singapore | 15 |
-| 🇨🇦 Canada | 14 |
-| 🇱🇹 Litva | 10 |
+| 🇨🇭 Thụy Sĩ | 10 |
 | 🇵🇱 Ba Lan | 10 |
 | 🇧🇬 Bulgaria | 9 |
-| 🇨🇭 Thụy Sĩ | 9 |
+| 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇫🇷 Pháp | 8 |
-| 🇰🇷 Hàn Quốc | 6 |
+| 🇰🇷 Hàn Quốc | 5 |
+| 🇿🇦 Nam Phi | 3 |
 | 🇦🇹 Áo | 2 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
-| 🇿🇦 Nam Phi | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Phần Lan | 1 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 1 |
 | 🇭🇳 Honduras | 1 |
+| 🇮🇳 Ấn Độ | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇸🇪 Thụy Điển | 1 |
 
@@ -45,9 +46,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · C8WA | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 3R12 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 | 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · DMVA | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 2D7F | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 5R7H | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · T4A9 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · CY48 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 

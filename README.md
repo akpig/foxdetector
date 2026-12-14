@@ -13,10 +13,10 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 ## Latest snapshot
 
-**Latest completed test** · 2026-12-14 04:51:28 UTC
+**Latest completed test** · 2026-12-14 10:54:29 UTC
 
-**Passed nodes** · 3428  
-**Exit locations** · 55  
+**Passed nodes** · 2435  
+**Exit locations** · 52  
 **Protocols** · 7  
 **Recommended nodes** · 500
 
@@ -24,11 +24,11 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 | Rank | Node | Exit location | Protocol | Observed latency | Pass streak | Recent passes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇺🇸 United States · ZPTY | 🇺🇸 United States | Shadowsocks | 136 ms (🇫🇷 France) | 20 | 28/28 |
-| 5 | 🇫🇷 France · DRS0 | 🇫🇷 France | VMess | 12 ms (🇫🇷 France) | 20 | 28/28 |
-| 7 | 🇫🇷 France · DP3E | 🇫🇷 France | VMess | 12 ms (🇫🇷 France) | 20 | 28/28 |
-| 10 | 🇫🇷 France · D6M5 | 🇫🇷 France | VLESS | 3 ms (🇫🇷 France) | 20 | 28/28 |
-| 15 | 🇰🇷 South Korea · 2WCQ | 🇰🇷 South Korea | VMess | 206 ms (🇫🇷 France) | 20 | 28/28 |
+| 1 | 🇺🇸 United States · ZPTY | 🇺🇸 United States | Shadowsocks | 138 ms (🇫🇷 France) | 20 | 28/28 |
+| 5 | 🇰🇷 South Korea · 2WCQ | 🇰🇷 South Korea | VMess | 207 ms (🇫🇷 France) | 20 | 28/28 |
+| 23 | 🇺🇸 United States · 4YA1 | 🇺🇸 United States | Shadowsocks | 114 ms (🇫🇷 France) | 20 | 28/28 |
+| 26 | 🇫🇷 France · 2G0W | 🇫🇷 France | VMess | 12 ms (🇫🇷 France) | 20 | 28/28 |
+| 30 | 🇺🇸 United States · HTQB | 🇺🇸 United States | VMess | 109 ms (🇫🇷 France) | 20 | 28/28 |
 
 [See the full ranking and import options](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Browse the ranking preview](top500.md)
 
