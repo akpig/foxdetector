@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-13 22:49:58 UTC
+**Son testin tamamlanma zamanı** · 2026-12-14 04:51:28 UTC
 
-**Testi geçen düğümler** · 650
+**Testi geçen düğümler** · 676
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 155 |
+| 🇳🇱 Hollanda | 170 |
 | 🇯🇵 Japonya | 112 |
-| 🇺🇸 Amerika Birleşik Devletleri | 103 |
-| 🇮🇹 İtalya | 81 |
-| 🇩🇪 Almanya | 50 |
-| 🇬🇧 Birleşik Krallık | 26 |
-| 🇪🇸 İspanya | 20 |
+| 🇺🇸 Amerika Birleşik Devletleri | 105 |
+| 🇮🇹 İtalya | 82 |
+| 🇩🇪 Almanya | 57 |
+| 🇬🇧 Birleşik Krallık | 29 |
+| 🇪🇸 İspanya | 19 |
 | 🇸🇬 Singapur | 15 |
 | 🇨🇦 Kanada | 14 |
-| 🇧🇬 Bulgaristan | 11 |
 | 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
+| 🇧🇬 Bulgaristan | 9 |
 | 🇨🇭 İsviçre | 9 |
 | 🇱🇻 Letonya | 9 |
 | 🇫🇷 Fransa | 8 |
@@ -37,16 +37,17 @@
 | 🇦🇱 Arnavutluk | 1 |
 | 🇫🇮 Finlandiya | 1 |
 | 🇭🇰 Çin Hong Kong ÖİB | 1 |
-| 🇮🇳 Hindistan | 1 |
+| 🇭🇳 Honduras | 1 |
+| 🇲🇾 Malezya | 1 |
 | 🇸🇪 İsveç | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · R0YT | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · 8HXP | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · C84Q | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · ES9V | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · CJDF | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · C8WA | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · DMVA | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 2D7F | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 5R7H | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 
