@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-14 10:54:29 UTC
+**Son testin tamamlanma zamanı** · 2026-12-14 16:54:48 UTC
 
-**Testi geçen düğümler** · 736
+**Testi geçen düğümler** · 746
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,26 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 212 |
-| 🇯🇵 Japonya | 112 |
-| 🇺🇸 Amerika Birleşik Devletleri | 110 |
+| 🇳🇱 Hollanda | 218 |
+| 🇺🇸 Amerika Birleşik Devletleri | 112 |
+| 🇯🇵 Japonya | 100 |
 | 🇮🇹 İtalya | 88 |
-| 🇩🇪 Almanya | 57 |
-| 🇬🇧 Birleşik Krallık | 33 |
-| 🇪🇸 İspanya | 19 |
-| 🇨🇦 Kanada | 15 |
-| 🇸🇬 Singapur | 15 |
-| 🇨🇭 İsviçre | 10 |
+| 🇩🇪 Almanya | 60 |
+| 🇬🇧 Birleşik Krallık | 38 |
+| 🇪🇸 İspanya | 18 |
+| 🇨🇦 Kanada | 13 |
+| 🇸🇬 Singapur | 13 |
+| 🇧🇬 Bulgaristan | 11 |
+| 🇨🇭 İsviçre | 11 |
+| 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
-| 🇧🇬 Bulgaristan | 9 |
-| 🇱🇹 Litvanya | 9 |
+| 🇫🇷 Fransa | 9 |
 | 🇱🇻 Letonya | 9 |
-| 🇫🇷 Fransa | 8 |
-| 🇰🇷 Güney Kore | 5 |
+| 🇰🇷 Güney Kore | 8 |
 | 🇿🇦 Güney Afrika | 3 |
 | 🇦🇹 Avusturya | 2 |
 | 🇭🇰 Çin Hong Kong ÖİB | 2 |
+| 🇯🇲 Jamaika | 2 |
 | 🇹🇷 Türkiye | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇫🇮 Finlandiya | 1 |
@@ -41,14 +42,15 @@
 | 🇮🇳 Hindistan | 1 |
 | 🇲🇾 Malezya | 1 |
 | 🇸🇪 İsveç | 1 |
+| 🇺🇦 Ukrayna | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · 3R12 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · T4A9 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · 3951 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · CY48 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · VZER | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 22/22 |
+| 🇳🇱 Hollanda · 2B1G | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · XE55 | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · E7XY | 🇳🇱 Hollanda | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · R0YT | 🇳🇱 Hollanda | 15 ms (🇫🇷 Fransa) | 28/28 |
 

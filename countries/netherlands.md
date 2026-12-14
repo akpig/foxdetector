@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-14 10:54:29 UTC
+**Latest completed test** · 2026-12-14 16:54:48 UTC
 
-**Passed nodes** · 365
+**Passed nodes** · 369
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,8 +15,8 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| Shadowsocks | 212 |
-| VLESS | 138 |
+| Shadowsocks | 218 |
+| VLESS | 136 |
 | Hysteria2 | 11 |
 | VMess | 4 |
 
@@ -24,9 +24,9 @@
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · 3R12 | Shadowsocks | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · WXGC | VLESS | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · T0NR | VMess | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · T4A9 | Shadowsocks | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · NJKD | VLESS | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · PCW0 | Hysteria2 | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · H80Z | VMess | 13 ms (🇫🇷 France) | 28/28 |
 | 🇳🇱 Netherlands · 8AHH | VLESS | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · NDY3 | VLESS | 13 ms (🇫🇷 France) | 28/28 |
 

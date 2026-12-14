@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 10:54:29 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 16:54:48 UTC
 
-**Nút đạt yêu cầu** · 736
+**Nút đạt yêu cầu** · 746
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,26 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 212 |
-| 🇯🇵 Nhật Bản | 112 |
-| 🇺🇸 Hoa Kỳ | 110 |
+| 🇳🇱 Hà Lan | 218 |
+| 🇺🇸 Hoa Kỳ | 112 |
+| 🇯🇵 Nhật Bản | 100 |
 | 🇮🇹 Italy | 88 |
-| 🇩🇪 Đức | 57 |
-| 🇬🇧 Vương quốc Anh | 33 |
-| 🇪🇸 Tây Ban Nha | 19 |
-| 🇨🇦 Canada | 15 |
-| 🇸🇬 Singapore | 15 |
-| 🇨🇭 Thụy Sĩ | 10 |
+| 🇩🇪 Đức | 60 |
+| 🇬🇧 Vương quốc Anh | 38 |
+| 🇪🇸 Tây Ban Nha | 18 |
+| 🇨🇦 Canada | 13 |
+| 🇸🇬 Singapore | 13 |
+| 🇧🇬 Bulgaria | 11 |
+| 🇨🇭 Thụy Sĩ | 11 |
+| 🇱🇹 Litva | 10 |
 | 🇵🇱 Ba Lan | 10 |
-| 🇧🇬 Bulgaria | 9 |
-| 🇱🇹 Litva | 9 |
+| 🇫🇷 Pháp | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇫🇷 Pháp | 8 |
-| 🇰🇷 Hàn Quốc | 5 |
+| 🇰🇷 Hàn Quốc | 8 |
 | 🇿🇦 Nam Phi | 3 |
 | 🇦🇹 Áo | 2 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 2 |
+| 🇯🇲 Jamaica | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Phần Lan | 1 |
@@ -41,14 +42,15 @@
 | 🇮🇳 Ấn Độ | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇸🇪 Thụy Điển | 1 |
+| 🇺🇦 Ukraina | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 3R12 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · T4A9 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · CY48 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · VZER | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 22/22 |
+| 🇳🇱 Hà Lan · 2B1G | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · XE55 | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · E7XY | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · R0YT | 🇳🇱 Hà Lan | 15 ms (🇫🇷 Pháp) | 28/28 |
 

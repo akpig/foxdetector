@@ -13,10 +13,10 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 10:54:29 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-14 16:54:48 UTC
 
-**Nút đạt yêu cầu** · 2435  
-**Vị trí thoát** · 52  
+**Nút đạt yêu cầu** · 2373  
+**Vị trí thoát** · 53  
 **Giao thức** · 7  
 **Nút được đề xuất** · 500
 
@@ -24,11 +24,11 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 | Hạng | Nút | Vị trí thoát | Giao thức | Độ trễ và nơi đo | Số lần đạt liên tiếp | Kết quả gần đây |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇺🇸 Hoa Kỳ · ZPTY | 🇺🇸 Hoa Kỳ | Shadowsocks | 138 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 5 | 🇰🇷 Hàn Quốc · 2WCQ | 🇰🇷 Hàn Quốc | VMess | 207 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 23 | 🇺🇸 Hoa Kỳ · 4YA1 | 🇺🇸 Hoa Kỳ | Shadowsocks | 114 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 26 | 🇫🇷 Pháp · 2G0W | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 30 | 🇺🇸 Hoa Kỳ · HTQB | 🇺🇸 Hoa Kỳ | VMess | 109 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 1 | 🇺🇸 Hoa Kỳ · ZPTY | 🇺🇸 Hoa Kỳ | Shadowsocks | 136 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 2 | 🇰🇷 Hàn Quốc · 2WCQ | 🇰🇷 Hàn Quốc | VMess | 206 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 22 | 🇫🇷 Pháp · FTCX | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 24 | 🇫🇷 Pháp · Z85F | 🇫🇷 Pháp | VMess | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 40 | 🇺🇸 Hoa Kỳ · Q9AC | 🇺🇸 Hoa Kỳ | Shadowsocks | 81 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 

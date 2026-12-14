@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-14 10:54:29 UTC
+**Latest completed test** · 2026-12-14 16:54:48 UTC
 
-**Passed nodes** · 736
+**Passed nodes** · 746
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,26 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 212 |
-| 🇯🇵 Japan | 112 |
-| 🇺🇸 United States | 110 |
+| 🇳🇱 Netherlands | 218 |
+| 🇺🇸 United States | 112 |
+| 🇯🇵 Japan | 100 |
 | 🇮🇹 Italy | 88 |
-| 🇩🇪 Germany | 57 |
-| 🇬🇧 United Kingdom | 33 |
-| 🇪🇸 Spain | 19 |
-| 🇨🇦 Canada | 15 |
-| 🇸🇬 Singapore | 15 |
-| 🇨🇭 Switzerland | 10 |
+| 🇩🇪 Germany | 60 |
+| 🇬🇧 United Kingdom | 38 |
+| 🇪🇸 Spain | 18 |
+| 🇨🇦 Canada | 13 |
+| 🇸🇬 Singapore | 13 |
+| 🇧🇬 Bulgaria | 11 |
+| 🇨🇭 Switzerland | 11 |
+| 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
-| 🇧🇬 Bulgaria | 9 |
-| 🇱🇹 Lithuania | 9 |
+| 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇫🇷 France | 8 |
-| 🇰🇷 South Korea | 5 |
+| 🇰🇷 South Korea | 8 |
 | 🇿🇦 South Africa | 3 |
 | 🇦🇹 Austria | 2 |
 | 🇭🇰 Hong Kong SAR China | 2 |
+| 🇯🇲 Jamaica | 2 |
 | 🇹🇷 Turkey | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇫🇮 Finland | 1 |
@@ -41,14 +42,15 @@
 | 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇸🇪 Sweden | 1 |
+| 🇺🇦 Ukraine | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · 3R12 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · T4A9 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · CY48 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VZER | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 22/22 |
+| 🇳🇱 Netherlands · 2B1G | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · XE55 | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · E7XY | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · R0YT | 🇳🇱 Netherlands | 15 ms (🇫🇷 France) | 28/28 |
 
