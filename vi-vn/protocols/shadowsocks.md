@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-15 10:54:14 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-15 16:56:11 UTC
 
-**Nút đạt yêu cầu** · 756
+**Nút đạt yêu cầu** · 779
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,40 +15,47 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 217 |
-| 🇺🇸 Hoa Kỳ | 115 |
-| 🇯🇵 Nhật Bản | 107 |
-| 🇮🇹 Italy | 102 |
-| 🇩🇪 Đức | 50 |
-| 🇬🇧 Vương quốc Anh | 37 |
+| 🇳🇱 Hà Lan | 225 |
+| 🇺🇸 Hoa Kỳ | 121 |
+| 🇮🇹 Italy | 103 |
+| 🇯🇵 Nhật Bản | 100 |
+| 🇩🇪 Đức | 56 |
+| 🇬🇧 Vương quốc Anh | 39 |
 | 🇪🇸 Tây Ban Nha | 19 |
-| 🇨🇦 Canada | 13 |
+| 🇨🇦 Canada | 14 |
 | 🇸🇬 Singapore | 13 |
-| 🇧🇬 Bulgaria | 11 |
 | 🇨🇭 Thụy Sĩ | 11 |
+| 🇵🇱 Ba Lan | 11 |
 | 🇱🇹 Litva | 10 |
-| 🇵🇱 Ba Lan | 10 |
+| 🇧🇬 Bulgaria | 9 |
 | 🇫🇷 Pháp | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇰🇷 Hàn Quốc | 6 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 3 |
+| 🇦🇹 Áo | 3 |
+| 🇰🇷 Hàn Quốc | 3 |
 | 🇿🇦 Nam Phi | 3 |
-| 🇦🇹 Áo | 2 |
 | 🇫🇮 Phần Lan | 2 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 2 |
+| 🇲🇾 Malaysia | 2 |
+| 🇵🇰 Pakistan | 2 |
+| 🇸🇪 Thụy Điển | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇮🇳 Ấn Độ | 1 |
-| 🇲🇾 Malaysia | 1 |
-| 🇸🇪 Thụy Điển | 1 |
+| 🇦🇷 Argentina | 1 |
+| 🇦🇺 Australia | 1 |
+| 🇨🇿 Séc | 1 |
+| 🇭🇷 Croatia | 1 |
+| 🇲🇩 Moldova | 1 |
+| 🇹🇼 Đài Loan | 1 |
 | 🇺🇦 Ukraina | 1 |
+| 🇻🇳 Việt Nam | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · TEFN | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 3YZS | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · Z0ZG | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 21/21 |
-| 🇬🇧 Vương quốc Anh · KSGY | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · KSGY | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · Z0ZG | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 22/22 |
+| 🇳🇱 Hà Lan · C24D | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 2B1G | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 06PQ | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 

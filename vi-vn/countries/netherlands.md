@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-15 10:54:14 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-15 16:56:11 UTC
 
-**Nút đạt yêu cầu** · 363
+**Nút đạt yêu cầu** · 390
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| Shadowsocks | 217 |
-| VLESS | 129 |
+| Shadowsocks | 225 |
+| VLESS | 146 |
 | Hysteria2 | 11 |
-| VMess | 6 |
+| VMess | 8 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · TEFN | Shadowsocks | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · W68Q | VLESS | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 3YZS | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · Z0ZG | Shadowsocks | 13 ms (🇫🇷 Pháp) | 21/21 |
-| 🇳🇱 Hà Lan · AGHN | VLESS | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 06WW | VLESS | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · Z0ZG | Shadowsocks | 12 ms (🇫🇷 Pháp) | 22/22 |
+| 🇳🇱 Hà Lan · C24D | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · J39P | VLESS | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 2B1G | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
 

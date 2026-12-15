@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-12-15 10:54:14 UTC
+**Son testin tamamlanma zamanı** · 2026-12-15 16:56:11 UTC
 
-**Testi geçen düğümler** · 2508  
-**Çıkış konumları** · 54  
+**Testi geçen düğümler** · 2595  
+**Çıkış konumları** · 60  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇺🇸 Amerika Birleşik Devletleri · ZPTY | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 135 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 3 | 🇰🇷 Güney Kore · 2WCQ | 🇰🇷 Güney Kore | VMess | 206 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 4 | 🇫🇷 Fransa · WBTN | 🇫🇷 Fransa | VMess | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 5 | 🇫🇷 Fransa · D6M5 | 🇫🇷 Fransa | VLESS | 4 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 6 | 🇨🇦 Kanada · RQ1C | 🇨🇦 Kanada | VLESS | 93 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 2 | 🇺🇸 Amerika Birleşik Devletleri · ZPTY | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 136 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 4 | 🇰🇷 Güney Kore · 2WCQ | 🇰🇷 Güney Kore | VMess | 207 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 5 | 🇫🇷 Fransa · 3QS6 | 🇫🇷 Fransa | VLESS | 4 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 8 | 🇫🇷 Fransa · B1GK | 🇫🇷 Fransa | VLESS | 5 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 12 | 🇸🇪 İsveç · 8G9K | 🇸🇪 İsveç | VMess | 33 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 
