@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-15 16:56:11 UTC
+**Son testin tamamlanma zamanı** · 2026-12-15 22:49:55 UTC
 
-**Testi geçen düğümler** · 779
+**Testi geçen düğümler** · 768
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,24 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 225 |
-| 🇺🇸 Amerika Birleşik Devletleri | 121 |
-| 🇮🇹 İtalya | 103 |
-| 🇯🇵 Japonya | 100 |
+| 🇳🇱 Hollanda | 221 |
+| 🇺🇸 Amerika Birleşik Devletleri | 119 |
+| 🇮🇹 İtalya | 101 |
+| 🇯🇵 Japonya | 101 |
 | 🇩🇪 Almanya | 56 |
 | 🇬🇧 Birleşik Krallık | 39 |
 | 🇪🇸 İspanya | 19 |
 | 🇨🇦 Kanada | 14 |
 | 🇸🇬 Singapur | 13 |
-| 🇨🇭 İsviçre | 11 |
 | 🇵🇱 Polonya | 11 |
+| 🇧🇬 Bulgaristan | 10 |
 | 🇱🇹 Litvanya | 10 |
-| 🇧🇬 Bulgaristan | 9 |
-| 🇫🇷 Fransa | 9 |
+| 🇨🇭 İsviçre | 9 |
 | 🇱🇻 Letonya | 9 |
-| 🇦🇹 Avusturya | 3 |
+| 🇫🇷 Fransa | 8 |
 | 🇰🇷 Güney Kore | 3 |
 | 🇿🇦 Güney Afrika | 3 |
-| 🇫🇮 Finlandiya | 2 |
+| 🇦🇹 Avusturya | 2 |
 | 🇭🇰 Çin Hong Kong ÖİB | 2 |
 | 🇲🇾 Malezya | 2 |
 | 🇵🇰 Pakistan | 2 |
@@ -43,6 +42,7 @@
 | 🇦🇷 Arjantin | 1 |
 | 🇦🇺 Avustralya | 1 |
 | 🇨🇿 Çekya | 1 |
+| 🇫🇮 Finlandiya | 1 |
 | 🇭🇷 Hırvatistan | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇹🇼 Tayvan | 1 |
@@ -53,9 +53,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · KSGY | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · Z0ZG | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 22/22 |
-| 🇳🇱 Hollanda · C24D | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 2B1G | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 06PQ | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · ZSB1 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · 8HXP | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 8F54 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 23/23 |
+| 🇩🇪 Almanya · NJRS | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · ES9V | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 

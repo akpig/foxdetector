@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-15 16:56:11 UTC
+**Latest completed test** · 2026-12-15 22:49:55 UTC
 
-**Passed nodes** · 779
+**Passed nodes** · 768
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,24 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 225 |
-| 🇺🇸 United States | 121 |
-| 🇮🇹 Italy | 103 |
-| 🇯🇵 Japan | 100 |
+| 🇳🇱 Netherlands | 221 |
+| 🇺🇸 United States | 119 |
+| 🇮🇹 Italy | 101 |
+| 🇯🇵 Japan | 101 |
 | 🇩🇪 Germany | 56 |
 | 🇬🇧 United Kingdom | 39 |
 | 🇪🇸 Spain | 19 |
 | 🇨🇦 Canada | 14 |
 | 🇸🇬 Singapore | 13 |
-| 🇨🇭 Switzerland | 11 |
 | 🇵🇱 Poland | 11 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇧🇬 Bulgaria | 9 |
-| 🇫🇷 France | 9 |
+| 🇨🇭 Switzerland | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇦🇹 Austria | 3 |
+| 🇫🇷 France | 8 |
 | 🇰🇷 South Korea | 3 |
 | 🇿🇦 South Africa | 3 |
-| 🇫🇮 Finland | 2 |
+| 🇦🇹 Austria | 2 |
 | 🇭🇰 Hong Kong SAR China | 2 |
 | 🇲🇾 Malaysia | 2 |
 | 🇵🇰 Pakistan | 2 |
@@ -43,6 +42,7 @@
 | 🇦🇷 Argentina | 1 |
 | 🇦🇺 Australia | 1 |
 | 🇨🇿 Czechia | 1 |
+| 🇫🇮 Finland | 1 |
 | 🇭🇷 Croatia | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇹🇼 Taiwan | 1 |
@@ -53,9 +53,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · KSGY | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · Z0ZG | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 22/22 |
-| 🇳🇱 Netherlands · C24D | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 2B1G | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 06PQ | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · ZSB1 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 8F54 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 23/23 |
+| 🇩🇪 Germany · NJRS | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · ES9V | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 
