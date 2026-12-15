@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-14 22:50:55 UTC
+**Son testin tamamlanma zamanı** · 2026-12-15 04:50:51 UTC
 
-**Testi geçen düğümler** · 750
+**Testi geçen düğümler** · 740
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,22 +15,22 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 218 |
+| 🇳🇱 Hollanda | 219 |
 | 🇺🇸 Amerika Birleşik Devletleri | 113 |
-| 🇯🇵 Japonya | 110 |
+| 🇯🇵 Japonya | 108 |
 | 🇮🇹 İtalya | 91 |
-| 🇩🇪 Almanya | 53 |
+| 🇩🇪 Almanya | 47 |
 | 🇬🇧 Birleşik Krallık | 37 |
 | 🇪🇸 İspanya | 19 |
 | 🇨🇦 Kanada | 14 |
 | 🇸🇬 Singapur | 13 |
-| 🇧🇬 Bulgaristan | 11 |
 | 🇨🇭 İsviçre | 11 |
 | 🇱🇹 Litvanya | 10 |
 | 🇵🇱 Polonya | 10 |
+| 🇧🇬 Bulgaristan | 9 |
 | 🇫🇷 Fransa | 9 |
 | 🇱🇻 Letonya | 9 |
-| 🇰🇷 Güney Kore | 6 |
+| 🇰🇷 Güney Kore | 5 |
 | 🇿🇦 Güney Afrika | 3 |
 | 🇦🇹 Avusturya | 2 |
 | 🇭🇰 Çin Hong Kong ÖİB | 2 |
@@ -47,9 +47,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
+| 🇬🇧 Birleşik Krallık · 5SAV | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · W574 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 20/20 |
+| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
 | 🇩🇪 Almanya · 3951 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · KSGY | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · V84F | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 20/20 |
-| 🇳🇱 Hollanda · C24D | 🇳🇱 Hollanda | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · W80B | 🇬🇧 Birleşik Krallık | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · W4GF | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 20/20 |
 
