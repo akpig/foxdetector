@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-15 04:50:51 UTC
+**Latest completed test** · 2026-12-15 10:54:14 UTC
 
-**Passed nodes** · 740
+**Passed nodes** · 756
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,28 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 219 |
-| 🇺🇸 United States | 113 |
-| 🇯🇵 Japan | 108 |
-| 🇮🇹 Italy | 91 |
-| 🇩🇪 Germany | 47 |
+| 🇳🇱 Netherlands | 217 |
+| 🇺🇸 United States | 115 |
+| 🇯🇵 Japan | 107 |
+| 🇮🇹 Italy | 102 |
+| 🇩🇪 Germany | 50 |
 | 🇬🇧 United Kingdom | 37 |
 | 🇪🇸 Spain | 19 |
-| 🇨🇦 Canada | 14 |
+| 🇨🇦 Canada | 13 |
 | 🇸🇬 Singapore | 13 |
+| 🇧🇬 Bulgaria | 11 |
 | 🇨🇭 Switzerland | 11 |
 | 🇱🇹 Lithuania | 10 |
 | 🇵🇱 Poland | 10 |
-| 🇧🇬 Bulgaria | 9 |
 | 🇫🇷 France | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇰🇷 South Korea | 5 |
+| 🇰🇷 South Korea | 6 |
+| 🇭🇰 Hong Kong SAR China | 3 |
 | 🇿🇦 South Africa | 3 |
 | 🇦🇹 Austria | 2 |
-| 🇭🇰 Hong Kong SAR China | 2 |
+| 🇫🇮 Finland | 2 |
 | 🇹🇷 Turkey | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇫🇮 Finland | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇳 India | 1 |
 | 🇲🇾 Malaysia | 1 |
 | 🇸🇪 Sweden | 1 |
@@ -47,9 +46,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · W574 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 20/20 |
-| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · W4GF | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 20/20 |
+| 🇳🇱 Netherlands · TEFN | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 3YZS | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · Z0ZG | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 21/21 |
+| 🇬🇧 United Kingdom · KSGY | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
 
