@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-16 10:55:56 UTC
+**直近の検証完了時刻** · 2026-12-16 16:58:12 UTC
 
-**検証に合格したノード** · 305
+**検証に合格したノード** · 257
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VLESS | 170 |
-| Shadowsocks | 72 |
-| VMess | 46 |
-| Hysteria2 | 13 |
+| VLESS | 139 |
+| Shadowsocks | 64 |
+| VMess | 39 |
+| Hysteria2 | 11 |
 | Trojan | 4 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇩🇪 ドイツ · W4GF | Shadowsocks | 13 ms (🇫🇷 フランス) | 25/25 |
 | 🇩🇪 ドイツ · 3951 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · KCDM | Shadowsocks | 14 ms (🇫🇷 フランス) | 23/23 |
-| 🇩🇪 ドイツ · 7YQD | VLESS | 15 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · TQS8 | Shadowsocks | 15 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · KCDM | Shadowsocks | 15 ms (🇫🇷 フランス) | 24/24 |
+| 🇩🇪 ドイツ · 2FAA | VLESS | 15 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · 47ZD | VMess | 16 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · R21B | VLESS | 16 ms (🇫🇷 フランス) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-16 10:55:56 UTC
+**Latest completed test** · 2026-12-16 16:58:12 UTC
 
-**Passed nodes** · 831
+**Passed nodes** · 853
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,52 +15,53 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 222 |
-| 🇺🇸 United States | 129 |
-| 🇮🇹 Italy | 115 |
-| 🇯🇵 Japan | 103 |
-| 🇩🇪 Germany | 72 |
-| 🇬🇧 United Kingdom | 40 |
-| 🇪🇸 Spain | 20 |
-| 🇸🇬 Singapore | 17 |
-| 🇨🇦 Canada | 12 |
+| 🇳🇱 Netherlands | 214 |
+| 🇺🇸 United States | 162 |
+| 🇮🇹 Italy | 117 |
+| 🇯🇵 Japan | 99 |
+| 🇩🇪 Germany | 64 |
+| 🇬🇧 United Kingdom | 41 |
+| 🇪🇸 Spain | 19 |
+| 🇸🇬 Singapore | 18 |
+| 🇨🇭 Switzerland | 15 |
 | 🇧🇬 Bulgaria | 11 |
+| 🇨🇦 Canada | 11 |
 | 🇵🇱 Poland | 11 |
-| 🇨🇭 Switzerland | 10 |
-| 🇱🇹 Lithuania | 10 |
+| 🇫🇷 France | 9 |
+| 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇫🇷 France | 8 |
 | 🇭🇰 Hong Kong SAR China | 5 |
-| 🇰🇷 South Korea | 3 |
+| 🇰🇷 South Korea | 4 |
 | 🇲🇾 Malaysia | 3 |
-| 🇵🇰 Pakistan | 3 |
 | 🇸🇪 Sweden | 3 |
+| 🇹🇷 Turkey | 3 |
 | 🇿🇦 South Africa | 3 |
+| 🇦🇷 Argentina | 2 |
 | 🇦🇹 Austria | 2 |
-| 🇫🇮 Finland | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇹🇼 Taiwan | 2 |
 | 🇺🇦 Ukraine | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇦🇷 Argentina | 1 |
 | 🇦🇺 Australia | 1 |
+| 🇧🇪 Belgium | 1 |
 | 🇨🇿 Czechia | 1 |
+| 🇫🇮 Finland | 1 |
 | 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
 | 🇮🇳 India | 1 |
 | 🇮🇸 Iceland | 1 |
 | 🇲🇩 Moldova | 1 |
-| 🇹🇷 Turkey | 1 |
+| 🇵🇰 Pakistan | 1 |
 | 🇻🇳 Vietnam | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · W4GF | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 25/25 |
-| 🇬🇧 United Kingdom · WJGS | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 21/21 |
-| 🇳🇱 Netherlands · 952A | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · BJGX | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 5SQ4 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · WJGS | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 22/22 |
+| 🇩🇪 Germany · KCDM | 🇩🇪 Germany | 15 ms (🇫🇷 France) | 24/24 |
 

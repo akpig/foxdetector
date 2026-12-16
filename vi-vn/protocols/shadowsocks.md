@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 10:55:56 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 16:58:12 UTC
 
-**Nút đạt yêu cầu** · 831
+**Nút đạt yêu cầu** · 853
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,52 +15,53 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 222 |
-| 🇺🇸 Hoa Kỳ | 129 |
-| 🇮🇹 Italy | 115 |
-| 🇯🇵 Nhật Bản | 103 |
-| 🇩🇪 Đức | 72 |
-| 🇬🇧 Vương quốc Anh | 40 |
-| 🇪🇸 Tây Ban Nha | 20 |
-| 🇸🇬 Singapore | 17 |
-| 🇨🇦 Canada | 12 |
+| 🇳🇱 Hà Lan | 214 |
+| 🇺🇸 Hoa Kỳ | 162 |
+| 🇮🇹 Italy | 117 |
+| 🇯🇵 Nhật Bản | 99 |
+| 🇩🇪 Đức | 64 |
+| 🇬🇧 Vương quốc Anh | 41 |
+| 🇪🇸 Tây Ban Nha | 19 |
+| 🇸🇬 Singapore | 18 |
+| 🇨🇭 Thụy Sĩ | 15 |
 | 🇧🇬 Bulgaria | 11 |
+| 🇨🇦 Canada | 11 |
 | 🇵🇱 Ba Lan | 11 |
-| 🇨🇭 Thụy Sĩ | 10 |
-| 🇱🇹 Litva | 10 |
+| 🇫🇷 Pháp | 9 |
+| 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇫🇷 Pháp | 8 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 5 |
-| 🇰🇷 Hàn Quốc | 3 |
+| 🇰🇷 Hàn Quốc | 4 |
 | 🇲🇾 Malaysia | 3 |
-| 🇵🇰 Pakistan | 3 |
 | 🇸🇪 Thụy Điển | 3 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 3 |
 | 🇿🇦 Nam Phi | 3 |
+| 🇦🇷 Argentina | 2 |
 | 🇦🇹 Áo | 2 |
-| 🇫🇮 Phần Lan | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇹🇼 Đài Loan | 2 |
 | 🇺🇦 Ukraina | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇦🇷 Argentina | 1 |
 | 🇦🇺 Australia | 1 |
+| 🇧🇪 Bỉ | 1 |
 | 🇨🇿 Séc | 1 |
+| 🇫🇮 Phần Lan | 1 |
 | 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
 | 🇮🇳 Ấn Độ | 1 |
 | 🇮🇸 Iceland | 1 |
 | 🇲🇩 Moldova | 1 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 1 |
+| 🇵🇰 Pakistan | 1 |
 | 🇻🇳 Việt Nam | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · W4GF | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 25/25 |
-| 🇬🇧 Vương quốc Anh · WJGS | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 21/21 |
-| 🇳🇱 Hà Lan · 952A | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · BJGX | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 5SQ4 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · WJGS | 🇬🇧 Vương quốc Anh | 14 ms (🇫🇷 Pháp) | 22/22 |
+| 🇩🇪 Đức · KCDM | 🇩🇪 Đức | 15 ms (🇫🇷 Pháp) | 24/24 |
 
