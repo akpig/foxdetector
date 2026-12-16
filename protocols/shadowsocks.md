@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-15 22:49:55 UTC
+**Latest completed test** · 2026-12-16 04:52:20 UTC
 
-**Passed nodes** · 768
+**Passed nodes** · 790
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,47 +15,49 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 221 |
-| 🇺🇸 United States | 119 |
-| 🇮🇹 Italy | 101 |
-| 🇯🇵 Japan | 101 |
-| 🇩🇪 Germany | 56 |
-| 🇬🇧 United Kingdom | 39 |
-| 🇪🇸 Spain | 19 |
+| 🇳🇱 Netherlands | 222 |
+| 🇺🇸 United States | 123 |
+| 🇮🇹 Italy | 106 |
+| 🇯🇵 Japan | 104 |
+| 🇩🇪 Germany | 55 |
+| 🇬🇧 United Kingdom | 40 |
+| 🇪🇸 Spain | 20 |
 | 🇨🇦 Canada | 14 |
 | 🇸🇬 Singapore | 13 |
+| 🇧🇬 Bulgaria | 11 |
 | 🇵🇱 Poland | 11 |
-| 🇧🇬 Bulgaria | 10 |
+| 🇨🇭 Switzerland | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇨🇭 Switzerland | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇫🇷 France | 8 |
+| 🇭🇰 Hong Kong SAR China | 3 |
 | 🇰🇷 South Korea | 3 |
+| 🇲🇾 Malaysia | 3 |
 | 🇿🇦 South Africa | 3 |
 | 🇦🇹 Austria | 2 |
-| 🇭🇰 Hong Kong SAR China | 2 |
-| 🇲🇾 Malaysia | 2 |
+| 🇫🇮 Finland | 2 |
+| 🇭🇷 Croatia | 2 |
 | 🇵🇰 Pakistan | 2 |
 | 🇸🇪 Sweden | 2 |
-| 🇹🇷 Turkey | 2 |
+| 🇺🇦 Ukraine | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇦🇷 Argentina | 1 |
 | 🇦🇺 Australia | 1 |
 | 🇨🇿 Czechia | 1 |
-| 🇫🇮 Finland | 1 |
-| 🇭🇷 Croatia | 1 |
+| 🇭🇳 Honduras | 1 |
+| 🇮🇳 India | 1 |
 | 🇲🇩 Moldova | 1 |
+| 🇹🇷 Turkey | 1 |
 | 🇹🇼 Taiwan | 1 |
-| 🇺🇦 Ukraine | 1 |
 | 🇻🇳 Vietnam | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · ZSB1 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · DWDQ | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 24/24 |
+| 🇳🇱 Netherlands · 6B9E | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 | 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 8F54 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 23/23 |
-| 🇩🇪 Germany · NJRS | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · ES9V | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 03NK | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · KBMD | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-15 22:49:55 UTC
+**Son testin tamamlanma zamanı** · 2026-12-16 04:52:20 UTC
 
-**Testi geçen düğümler** · 513
+**Testi geçen düğümler** · 564
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 265 |
-| 🇩🇪 Almanya | 41 |
-| 🇸🇬 Singapur | 28 |
-| 🇯🇵 Japonya | 25 |
-| 🇨🇦 Kanada | 24 |
-| 🇬🇧 Birleşik Krallık | 17 |
-| 🇭🇰 Çin Hong Kong ÖİB | 17 |
-| 🇰🇷 Güney Kore | 15 |
+| 🇺🇸 Amerika Birleşik Devletleri | 283 |
+| 🇸🇬 Singapur | 46 |
+| 🇨🇦 Kanada | 38 |
+| 🇩🇪 Almanya | 35 |
+| 🇯🇵 Japonya | 23 |
+| 🇬🇧 Birleşik Krallık | 16 |
+| 🇭🇰 Çin Hong Kong ÖİB | 16 |
+| 🇰🇷 Güney Kore | 16 |
 | 🇫🇷 Fransa | 13 |
-| 🇸🇪 İsveç | 12 |
+| 🇸🇪 İsveç | 13 |
 | 🇰🇿 Kazakistan | 10 |
 | 🇹🇷 Türkiye | 10 |
-| 🇳🇱 Hollanda | 8 |
+| 🇳🇱 Hollanda | 9 |
 | 🇧🇪 Belçika | 6 |
 | 🇦🇹 Avusturya | 4 |
 | 🇧🇷 Brezilya | 4 |
@@ -36,17 +36,25 @@
 | 🇨🇳 Çin | 2 |
 | 🇫🇮 Finlandiya | 2 |
 | 🇧🇬 Bulgaristan | 1 |
+| 🇬🇷 Yunanistan | 1 |
+| 🇭🇷 Hırvatistan | 1 |
+| 🇭🇺 Macaristan | 1 |
+| 🇮🇹 İtalya | 1 |
+| 🇲🇩 Moldova | 1 |
+| 🇲🇲 Myanmar (Burma) | 1 |
 | 🇲🇾 Malezya | 1 |
+| 🇳🇴 Norveç | 1 |
 | 🇵🇭 Filipinler | 1 |
-| 🇹🇭 Tayland | 1 |
+| 🇵🇹 Portekiz | 1 |
+| 🇹🇼 Tayvan | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 824E | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZPN1 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · K05J | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · Y481 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · Z85F | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · CJEN | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 3RAS | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · R3Z1 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 4VR6 | 🇳🇱 Hollanda | 11 ms (🇫🇷 Fransa) | 28/28 |
 
