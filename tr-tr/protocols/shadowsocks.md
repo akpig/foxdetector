@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-16 16:58:12 UTC
+**Son testin tamamlanma zamanı** · 2026-12-16 22:54:01 UTC
 
-**Testi geçen düğümler** · 853
+**Testi geçen düğümler** · 878
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇳🇱 Hollanda | 214 |
+| 🇳🇱 Hollanda | 226 |
 | 🇺🇸 Amerika Birleşik Devletleri | 162 |
 | 🇮🇹 İtalya | 117 |
-| 🇯🇵 Japonya | 99 |
-| 🇩🇪 Almanya | 64 |
+| 🇯🇵 Japonya | 106 |
+| 🇩🇪 Almanya | 66 |
 | 🇬🇧 Birleşik Krallık | 41 |
-| 🇪🇸 İspanya | 19 |
-| 🇸🇬 Singapur | 18 |
+| 🇪🇸 İspanya | 21 |
+| 🇸🇬 Singapur | 17 |
 | 🇨🇭 İsviçre | 15 |
+| 🇨🇦 Kanada | 12 |
 | 🇧🇬 Bulgaristan | 11 |
-| 🇨🇦 Kanada | 11 |
 | 🇵🇱 Polonya | 11 |
 | 🇫🇷 Fransa | 9 |
 | 🇱🇹 Litvanya | 9 |
 | 🇱🇻 Letonya | 9 |
+| 🇰🇷 Güney Kore | 6 |
 | 🇭🇰 Çin Hong Kong ÖİB | 5 |
-| 🇰🇷 Güney Kore | 4 |
-| 🇲🇾 Malezya | 3 |
+| 🇲🇾 Malezya | 4 |
 | 🇸🇪 İsveç | 3 |
 | 🇹🇷 Türkiye | 3 |
 | 🇿🇦 Güney Afrika | 3 |
@@ -46,7 +46,6 @@
 | 🇧🇪 Belçika | 1 |
 | 🇨🇿 Çekya | 1 |
 | 🇫🇮 Finlandiya | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 İrlanda | 1 |
 | 🇮🇱 İsrail | 1 |
 | 🇮🇳 Hindistan | 1 |
@@ -59,9 +58,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · 5SQ4 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · 5SAV | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · 3951 | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · WJGS | 🇬🇧 Birleşik Krallık | 14 ms (🇫🇷 Fransa) | 22/22 |
-| 🇩🇪 Almanya · KCDM | 🇩🇪 Almanya | 15 ms (🇫🇷 Fransa) | 24/24 |
+| 🇬🇧 Birleşik Krallık · KSGY | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · T5AB | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · W4GF | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 27/27 |
+| 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · CHHT | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 

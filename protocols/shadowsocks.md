@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-16 16:58:12 UTC
+**Latest completed test** · 2026-12-16 22:54:01 UTC
 
-**Passed nodes** · 853
+**Passed nodes** · 878
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇳🇱 Netherlands | 214 |
+| 🇳🇱 Netherlands | 226 |
 | 🇺🇸 United States | 162 |
 | 🇮🇹 Italy | 117 |
-| 🇯🇵 Japan | 99 |
-| 🇩🇪 Germany | 64 |
+| 🇯🇵 Japan | 106 |
+| 🇩🇪 Germany | 66 |
 | 🇬🇧 United Kingdom | 41 |
-| 🇪🇸 Spain | 19 |
-| 🇸🇬 Singapore | 18 |
+| 🇪🇸 Spain | 21 |
+| 🇸🇬 Singapore | 17 |
 | 🇨🇭 Switzerland | 15 |
+| 🇨🇦 Canada | 12 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇨🇦 Canada | 11 |
 | 🇵🇱 Poland | 11 |
 | 🇫🇷 France | 9 |
 | 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
+| 🇰🇷 South Korea | 6 |
 | 🇭🇰 Hong Kong SAR China | 5 |
-| 🇰🇷 South Korea | 4 |
-| 🇲🇾 Malaysia | 3 |
+| 🇲🇾 Malaysia | 4 |
 | 🇸🇪 Sweden | 3 |
 | 🇹🇷 Turkey | 3 |
 | 🇿🇦 South Africa | 3 |
@@ -46,7 +46,6 @@
 | 🇧🇪 Belgium | 1 |
 | 🇨🇿 Czechia | 1 |
 | 🇫🇮 Finland | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
 | 🇮🇳 India | 1 |
@@ -59,9 +58,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · 5SQ4 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 3951 | 🇩🇪 Germany | 14 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · WJGS | 🇬🇧 United Kingdom | 14 ms (🇫🇷 France) | 22/22 |
-| 🇩🇪 Germany · KCDM | 🇩🇪 Germany | 15 ms (🇫🇷 France) | 24/24 |
+| 🇬🇧 United Kingdom · KSGY | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · T5AB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · W4GF | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 27/27 |
+| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · CHHT | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
 

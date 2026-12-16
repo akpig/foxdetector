@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-16 16:58:12 UTC
+**Son testin tamamlanma zamanı** · 2026-12-16 22:54:01 UTC
 
-**Testi geçen düğümler** · 1106
+**Testi geçen düğümler** · 1182
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,52 +15,50 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 209 |
-| 🇳🇱 Hollanda | 140 |
-| 🇩🇪 Almanya | 139 |
-| 🇯🇵 Japonya | 118 |
-| 🇵🇱 Polonya | 45 |
-| 🇨🇿 Çekya | 44 |
-| 🇬🇧 Birleşik Krallık | 40 |
+| 🇺🇸 Amerika Birleşik Devletleri | 296 |
+| 🇳🇱 Hollanda | 137 |
+| 🇩🇪 Almanya | 134 |
+| 🇯🇵 Japonya | 122 |
+| 🇨🇿 Çekya | 58 |
+| 🇵🇱 Polonya | 41 |
 | 🇱🇰 Sri Lanka | 40 |
-| 🇫🇷 Fransa | 39 |
-| 🇫🇮 Finlandiya | 31 |
+| 🇫🇷 Fransa | 36 |
+| 🇬🇧 Birleşik Krallık | 33 |
+| 🇫🇮 Finlandiya | 25 |
+| 🇨🇦 Kanada | 21 |
 | 🇸🇬 Singapur | 21 |
-| 🇨🇦 Kanada | 19 |
+| 🇷🇺 Rusya | 19 |
 | 🇹🇷 Türkiye | 18 |
 | 🇨🇭 İsviçre | 14 |
-| 🇸🇪 İsveç | 14 |
 | 🇹🇭 Tayland | 14 |
 | 🇭🇰 Çin Hong Kong ÖİB | 13 |
+| 🇸🇪 İsveç | 13 |
+| 🇮🇩 Endonezya | 11 |
 | 🇦🇪 Birleşik Arap Emirlikleri | 10 |
-| 🇱🇹 Litvanya | 10 |
-| 🇷🇺 Rusya | 10 |
-| 🇮🇩 Endonezya | 9 |
-| 🇮🇱 İsrail | 9 |
+| 🇱🇹 Litvanya | 9 |
+| 🇮🇱 İsrail | 8 |
 | 🇰🇷 Güney Kore | 8 |
-| 🇮🇷 İran | 7 |
 | 🇱🇾 Libya | 7 |
 | 🇪🇸 İspanya | 6 |
-| 🇭🇳 Honduras | 6 |
+| 🇮🇷 İran | 6 |
 | 🇮🇹 İtalya | 6 |
 | 🇱🇻 Letonya | 6 |
-| 🇧🇬 Bulgaristan | 5 |
 | 🇻🇳 Vietnam | 5 |
 | 🇪🇪 Estonya | 4 |
 | 🇬🇷 Yunanistan | 4 |
-| 🇰🇿 Kazakistan | 4 |
-| 🇦🇱 Arnavutluk | 3 |
+| 🇭🇳 Honduras | 4 |
+| 🇧🇬 Bulgaristan | 3 |
+| 🇰🇿 Kazakistan | 3 |
 | 🇱🇺 Lüksemburg | 3 |
-| 🇦🇹 Avusturya | 2 |
 | 🇦🇺 Avustralya | 2 |
 | 🇧🇪 Belçika | 2 |
-| 🇧🇷 Brezilya | 2 |
 | 🇬🇪 Gürcistan | 2 |
 | 🇭🇷 Hırvatistan | 2 |
 | 🇳🇬 Nijerya | 2 |
 | 🇷🇴 Romanya | 2 |
+| 🇦🇱 Arnavutluk | 1 |
+| 🇦🇹 Avusturya | 1 |
 | 🇨🇱 Şili | 1 |
-| 🇩🇰 Danimarka | 1 |
 | 🇮🇪 İrlanda | 1 |
 | 🇮🇳 Hindistan | 1 |
 | 🇱🇷 Liberya | 1 |
@@ -68,15 +66,16 @@
 | 🇳🇴 Norveç | 1 |
 | 🇵🇦 Panama | 1 |
 | 🇸🇦 Suudi Arabistan | 1 |
+| 🇸🇰 Slovakya | 1 |
 | 🇹🇼 Tayvan | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 6H62 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · BE98 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0TVX | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 1TFQ | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 7PWG | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AQJN | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · 3QS6 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 4EXN | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · APP6 | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
 

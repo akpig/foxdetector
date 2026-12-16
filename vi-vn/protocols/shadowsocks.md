@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 16:58:12 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 22:54:01 UTC
 
-**Nút đạt yêu cầu** · 853
+**Nút đạt yêu cầu** · 878
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇳🇱 Hà Lan | 214 |
+| 🇳🇱 Hà Lan | 226 |
 | 🇺🇸 Hoa Kỳ | 162 |
 | 🇮🇹 Italy | 117 |
-| 🇯🇵 Nhật Bản | 99 |
-| 🇩🇪 Đức | 64 |
+| 🇯🇵 Nhật Bản | 106 |
+| 🇩🇪 Đức | 66 |
 | 🇬🇧 Vương quốc Anh | 41 |
-| 🇪🇸 Tây Ban Nha | 19 |
-| 🇸🇬 Singapore | 18 |
+| 🇪🇸 Tây Ban Nha | 21 |
+| 🇸🇬 Singapore | 17 |
 | 🇨🇭 Thụy Sĩ | 15 |
+| 🇨🇦 Canada | 12 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇨🇦 Canada | 11 |
 | 🇵🇱 Ba Lan | 11 |
 | 🇫🇷 Pháp | 9 |
 | 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
+| 🇰🇷 Hàn Quốc | 6 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 5 |
-| 🇰🇷 Hàn Quốc | 4 |
-| 🇲🇾 Malaysia | 3 |
+| 🇲🇾 Malaysia | 4 |
 | 🇸🇪 Thụy Điển | 3 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 3 |
 | 🇿🇦 Nam Phi | 3 |
@@ -46,7 +46,6 @@
 | 🇧🇪 Bỉ | 1 |
 | 🇨🇿 Séc | 1 |
 | 🇫🇮 Phần Lan | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
 | 🇮🇳 Ấn Độ | 1 |
@@ -59,9 +58,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 5SQ4 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 3951 | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · WJGS | 🇬🇧 Vương quốc Anh | 14 ms (🇫🇷 Pháp) | 22/22 |
-| 🇩🇪 Đức · KCDM | 🇩🇪 Đức | 15 ms (🇫🇷 Pháp) | 24/24 |
+| 🇬🇧 Vương quốc Anh · KSGY | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · T5AB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · W4GF | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 27/27 |
+| 🇩🇪 Đức · GYMB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · CHHT | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 
