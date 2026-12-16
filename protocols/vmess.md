@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-16 04:52:20 UTC
+**Latest completed test** · 2026-12-16 10:55:56 UTC
 
-**Passed nodes** · 564
+**Passed nodes** · 622
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,46 +15,54 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 283 |
-| 🇸🇬 Singapore | 46 |
-| 🇨🇦 Canada | 38 |
-| 🇩🇪 Germany | 35 |
-| 🇯🇵 Japan | 23 |
-| 🇬🇧 United Kingdom | 16 |
-| 🇭🇰 Hong Kong SAR China | 16 |
-| 🇰🇷 South Korea | 16 |
-| 🇫🇷 France | 13 |
+| 🇺🇸 United States | 294 |
+| 🇸🇬 Singapore | 54 |
+| 🇩🇪 Germany | 46 |
+| 🇨🇦 Canada | 40 |
+| 🇯🇵 Japan | 28 |
+| 🇬🇧 United Kingdom | 21 |
+| 🇭🇰 Hong Kong SAR China | 19 |
+| 🇫🇷 France | 14 |
+| 🇰🇷 South Korea | 13 |
 | 🇸🇪 Sweden | 13 |
+| 🇹🇷 Turkey | 12 |
 | 🇰🇿 Kazakhstan | 10 |
-| 🇹🇷 Turkey | 10 |
-| 🇳🇱 Netherlands | 9 |
-| 🇧🇪 Belgium | 6 |
+| 🇳🇱 Netherlands | 10 |
+| 🇧🇪 Belgium | 9 |
 | 🇦🇹 Austria | 4 |
 | 🇧🇷 Brazil | 4 |
 | 🇮🇳 India | 3 |
 | 🇵🇱 Poland | 3 |
 | 🇨🇳 China | 2 |
 | 🇫🇮 Finland | 2 |
+| 🇳🇴 Norway | 2 |
 | 🇧🇬 Bulgaria | 1 |
+| 🇨🇭 Switzerland | 1 |
+| 🇨🇴 Colombia | 1 |
+| 🇪🇸 Spain | 1 |
 | 🇬🇷 Greece | 1 |
 | 🇭🇷 Croatia | 1 |
 | 🇭🇺 Hungary | 1 |
+| 🇮🇪 Ireland | 1 |
 | 🇮🇹 Italy | 1 |
+| 🇱🇺 Luxembourg | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇲🇲 Myanmar (Burma) | 1 |
 | 🇲🇾 Malaysia | 1 |
-| 🇳🇴 Norway | 1 |
+| 🇳🇿 New Zealand | 1 |
 | 🇵🇭 Philippines | 1 |
+| 🇵🇰 Pakistan | 1 |
 | 🇵🇹 Portugal | 1 |
+| 🇹🇭 Thailand | 1 |
 | 🇹🇼 Taiwan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · ZPN1 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · K05J | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · Y481 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · R3Z1 | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 4VR6 | 🇳🇱 Netherlands | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · BC4R | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 5A9F | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · XJ20 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · S2ZY | 🇫🇷 France | 11 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · CEHN | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

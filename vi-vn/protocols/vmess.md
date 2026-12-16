@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 04:52:20 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 10:55:56 UTC
 
-**Nút đạt yêu cầu** · 564
+**Nút đạt yêu cầu** · 622
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,46 +15,54 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 283 |
-| 🇸🇬 Singapore | 46 |
-| 🇨🇦 Canada | 38 |
-| 🇩🇪 Đức | 35 |
-| 🇯🇵 Nhật Bản | 23 |
-| 🇬🇧 Vương quốc Anh | 16 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 16 |
-| 🇰🇷 Hàn Quốc | 16 |
-| 🇫🇷 Pháp | 13 |
+| 🇺🇸 Hoa Kỳ | 294 |
+| 🇸🇬 Singapore | 54 |
+| 🇩🇪 Đức | 46 |
+| 🇨🇦 Canada | 40 |
+| 🇯🇵 Nhật Bản | 28 |
+| 🇬🇧 Vương quốc Anh | 21 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 19 |
+| 🇫🇷 Pháp | 14 |
+| 🇰🇷 Hàn Quốc | 13 |
 | 🇸🇪 Thụy Điển | 13 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 12 |
 | 🇰🇿 Kazakhstan | 10 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 10 |
-| 🇳🇱 Hà Lan | 9 |
-| 🇧🇪 Bỉ | 6 |
+| 🇳🇱 Hà Lan | 10 |
+| 🇧🇪 Bỉ | 9 |
 | 🇦🇹 Áo | 4 |
 | 🇧🇷 Brazil | 4 |
 | 🇮🇳 Ấn Độ | 3 |
 | 🇵🇱 Ba Lan | 3 |
 | 🇨🇳 Trung Quốc | 2 |
 | 🇫🇮 Phần Lan | 2 |
+| 🇳🇴 Na Uy | 2 |
 | 🇧🇬 Bulgaria | 1 |
+| 🇨🇭 Thụy Sĩ | 1 |
+| 🇨🇴 Colombia | 1 |
+| 🇪🇸 Tây Ban Nha | 1 |
 | 🇬🇷 Hy Lạp | 1 |
 | 🇭🇷 Croatia | 1 |
 | 🇭🇺 Hungary | 1 |
+| 🇮🇪 Ireland | 1 |
 | 🇮🇹 Italy | 1 |
+| 🇱🇺 Luxembourg | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇲🇲 Myanmar (Miến Điện) | 1 |
 | 🇲🇾 Malaysia | 1 |
-| 🇳🇴 Na Uy | 1 |
+| 🇳🇿 New Zealand | 1 |
 | 🇵🇭 Philippines | 1 |
+| 🇵🇰 Pakistan | 1 |
 | 🇵🇹 Bồ Đào Nha | 1 |
+| 🇹🇭 Thái Lan | 1 |
 | 🇹🇼 Đài Loan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · ZPN1 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · K05J | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · Y481 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · R3Z1 | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 4VR6 | 🇳🇱 Hà Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · BC4R | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 5A9F | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · XJ20 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · S2ZY | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 20/20 |
+| 🇫🇷 Pháp · CEHN | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
 
