@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-17 17:00:03 UTC
+**最近完成檢測** · 2026-12-17 22:54:42 UTC
 
-**通過節點** · 1265
+**通過節點** · 1379
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| Shadowsocks | 654 |
-| VMess | 381 |
-| VLESS | 206 |
-| Hysteria2 | 10 |
-| Trojan | 6 |
-| AnyTLS | 4 |
-| TUIC | 4 |
+| Shadowsocks | 669 |
+| VMess | 406 |
+| VLESS | 275 |
+| Hysteria2 | 11 |
+| Trojan | 7 |
+| AnyTLS | 6 |
+| TUIC | 5 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇺🇸 美國 · 059R | VLESS | 22 ms (🇫🇷 法國) | 23/23 |
-| 🇺🇸 美國 · DC3Q | VLESS | 77 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · DFSP | Shadowsocks | 79 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · SEBW | VMess | 80 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · ZPFW | VMess | 80 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · 9JF2 | VLESS | 20 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · ARF7 | VLESS | 78 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · CWY3 | VLESS | 78 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · VY7M | VMess | 81 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · SEKK | VMess | 81 ms (🇫🇷 法國) | 28/28 |
 

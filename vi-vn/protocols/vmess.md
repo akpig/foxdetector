@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 17:00:03 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 22:54:42 UTC
 
-**Nút đạt yêu cầu** · 843
+**Nút đạt yêu cầu** · 885
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,35 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 381 |
-| 🇸🇬 Singapore | 76 |
-| 🇩🇪 Đức | 51 |
+| 🇺🇸 Hoa Kỳ | 406 |
+| 🇸🇬 Singapore | 67 |
+| 🇩🇪 Đức | 52 |
+| 🇬🇧 Vương quốc Anh | 46 |
 | 🇨🇦 Canada | 45 |
-| 🇬🇧 Vương quốc Anh | 42 |
-| 🇯🇵 Nhật Bản | 38 |
-| 🇫🇷 Pháp | 26 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 26 |
+| 🇯🇵 Nhật Bản | 42 |
+| 🇫🇷 Pháp | 29 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 27 |
 | 🇰🇷 Hàn Quốc | 22 |
-| 🇰🇿 Kazakhstan | 15 |
+| 🇰🇿 Kazakhstan | 16 |
+| 🇳🇱 Hà Lan | 16 |
+| 🇧🇪 Bỉ | 15 |
 | 🇸🇪 Thụy Điển | 14 |
-| 🇧🇪 Bỉ | 13 |
-| 🇳🇱 Hà Lan | 11 |
-| 🇦🇹 Áo | 7 |
-| 🇮🇳 Ấn Độ | 7 |
-| 🇵🇱 Ba Lan | 7 |
+| 🇦🇹 Áo | 8 |
+| 🇮🇳 Ấn Độ | 8 |
+| 🇮🇹 Italy | 6 |
+| 🇳🇴 Na Uy | 6 |
+| 🇵🇱 Ba Lan | 5 |
 | 🇧🇷 Brazil | 4 |
 | 🇨🇭 Thụy Sĩ | 4 |
-| 🇮🇹 Italy | 4 |
+| 🇨🇳 Trung Quốc | 4 |
 | 🇱🇺 Luxembourg | 4 |
-| 🇳🇴 Na Uy | 4 |
-| 🇹🇼 Đài Loan | 4 |
-| 🇨🇳 Trung Quốc | 3 |
 | 🇪🇪 Estonia | 3 |
+| 🇪🇸 Tây Ban Nha | 3 |
 | 🇫🇮 Phần Lan | 3 |
 | 🇵🇹 Bồ Đào Nha | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 3 |
-| 🇪🇸 Tây Ban Nha | 2 |
+| 🇹🇼 Đài Loan | 3 |
 | 🇮🇪 Ireland | 2 |
 | 🇦🇺 Australia | 1 |
 | 🇧🇬 Bulgaria | 1 |
@@ -66,9 +66,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · ZPN1 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · WRDY | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · BZRD | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 6PPJ | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · T1RT | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 26/26 |
+| 🇫🇷 Pháp · Z85F | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · WTRM | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 23/23 |
+| 🇫🇷 Pháp · 6TH5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MSV7 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · KH0E | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
 

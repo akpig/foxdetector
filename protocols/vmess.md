@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-17 17:00:03 UTC
+**Latest completed test** · 2026-12-17 22:54:42 UTC
 
-**Passed nodes** · 843
+**Passed nodes** · 885
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,35 +15,35 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 381 |
-| 🇸🇬 Singapore | 76 |
-| 🇩🇪 Germany | 51 |
+| 🇺🇸 United States | 406 |
+| 🇸🇬 Singapore | 67 |
+| 🇩🇪 Germany | 52 |
+| 🇬🇧 United Kingdom | 46 |
 | 🇨🇦 Canada | 45 |
-| 🇬🇧 United Kingdom | 42 |
-| 🇯🇵 Japan | 38 |
-| 🇫🇷 France | 26 |
-| 🇭🇰 Hong Kong SAR China | 26 |
+| 🇯🇵 Japan | 42 |
+| 🇫🇷 France | 29 |
+| 🇭🇰 Hong Kong SAR China | 27 |
 | 🇰🇷 South Korea | 22 |
-| 🇰🇿 Kazakhstan | 15 |
+| 🇰🇿 Kazakhstan | 16 |
+| 🇳🇱 Netherlands | 16 |
+| 🇧🇪 Belgium | 15 |
 | 🇸🇪 Sweden | 14 |
-| 🇧🇪 Belgium | 13 |
-| 🇳🇱 Netherlands | 11 |
-| 🇦🇹 Austria | 7 |
-| 🇮🇳 India | 7 |
-| 🇵🇱 Poland | 7 |
+| 🇦🇹 Austria | 8 |
+| 🇮🇳 India | 8 |
+| 🇮🇹 Italy | 6 |
+| 🇳🇴 Norway | 6 |
+| 🇵🇱 Poland | 5 |
 | 🇧🇷 Brazil | 4 |
 | 🇨🇭 Switzerland | 4 |
-| 🇮🇹 Italy | 4 |
+| 🇨🇳 China | 4 |
 | 🇱🇺 Luxembourg | 4 |
-| 🇳🇴 Norway | 4 |
-| 🇹🇼 Taiwan | 4 |
-| 🇨🇳 China | 3 |
 | 🇪🇪 Estonia | 3 |
+| 🇪🇸 Spain | 3 |
 | 🇫🇮 Finland | 3 |
 | 🇵🇹 Portugal | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇹🇷 Turkey | 3 |
-| 🇪🇸 Spain | 2 |
+| 🇹🇼 Taiwan | 3 |
 | 🇮🇪 Ireland | 2 |
 | 🇦🇺 Australia | 1 |
 | 🇧🇬 Bulgaria | 1 |
@@ -66,9 +66,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · ZPN1 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WRDY | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · BZRD | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 6PPJ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · T1RT | 🇫🇷 France | 12 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · Z85F | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WTRM | 🇫🇷 France | 11 ms (🇫🇷 France) | 23/23 |
+| 🇫🇷 France · 6TH5 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · MSV7 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · KH0E | 🇫🇷 France | 11 ms (🇫🇷 France) | 22/22 |
 
