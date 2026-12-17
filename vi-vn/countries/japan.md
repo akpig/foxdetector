@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-16 22:54:01 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 04:54:48 UTC
 
-**Nút đạt yêu cầu** · 269
+**Nút đạt yêu cầu** · 572
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/japan/?utm_campaign=repository&utm_content=location_japan_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VLESS | 122 |
-| Shadowsocks | 106 |
-| VMess | 30 |
+| VLESS | 425 |
+| Shadowsocks | 103 |
+| VMess | 33 |
 | Hysteria2 | 7 |
 | Trojan | 3 |
 | AnyTLS | 1 |
@@ -26,9 +26,9 @@
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇯🇵 Nhật Bản · S4HJ | VMess | 219 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · B810 | VLESS | 225 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · 579K | VLESS | 237 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · HS51 | VMess | 238 ms (🇫🇷 Pháp) | 28/28 |
-| 🇯🇵 Nhật Bản · JBN8 | VLESS | 238 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · B810 | VLESS | 223 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · F27Z | VMess | 227 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · W7BM | VLESS | 228 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · 3CJ8 | VLESS | 231 ms (🇫🇷 Pháp) | 28/28 |
+| 🇯🇵 Nhật Bản · CFRF | VLESS | 231 ms (🇫🇷 Pháp) | 28/28 |
 
