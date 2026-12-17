@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 10:57:54 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 17:00:03 UTC
 
-**Nút đạt yêu cầu** · 1481
+**Nút đạt yêu cầu** · 1542
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,45 +15,46 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 607 |
-| 🇳🇱 Hà Lan | 239 |
-| 🇮🇹 Italy | 126 |
-| 🇯🇵 Nhật Bản | 101 |
-| 🇩🇪 Đức | 78 |
-| 🇨🇭 Thụy Sĩ | 49 |
-| 🇬🇧 Vương quốc Anh | 48 |
-| 🇫🇷 Pháp | 31 |
+| 🇺🇸 Hoa Kỳ | 654 |
+| 🇳🇱 Hà Lan | 240 |
+| 🇮🇹 Italy | 127 |
+| 🇯🇵 Nhật Bản | 103 |
+| 🇩🇪 Đức | 74 |
+| 🇨🇭 Thụy Sĩ | 52 |
+| 🇬🇧 Vương quốc Anh | 50 |
+| 🇫🇷 Pháp | 34 |
 | 🇸🇬 Singapore | 28 |
+| 🇪🇸 Tây Ban Nha | 27 |
 | 🇧🇪 Bỉ | 25 |
-| 🇪🇸 Tây Ban Nha | 25 |
-| 🇨🇦 Canada | 19 |
+| 🇨🇦 Canada | 18 |
 | 🇵🇱 Ba Lan | 12 |
-| 🇱🇹 Litva | 10 |
+| 🇰🇷 Hàn Quốc | 10 |
+| 🇧🇬 Bulgaria | 9 |
+| 🇱🇹 Litva | 9 |
 | 🇱🇻 Latvia | 9 |
-| 🇧🇬 Bulgaria | 8 |
-| 🇰🇷 Hàn Quốc | 8 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 6 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 8 |
 | 🇲🇾 Malaysia | 5 |
 | 🇸🇪 Thụy Điển | 5 |
 | 🇦🇹 Áo | 4 |
 | 🇹🇼 Đài Loan | 4 |
-| 🇮🇳 Ấn Độ | 3 |
 | 🇵🇹 Bồ Đào Nha | 3 |
 | 🇿🇦 Nam Phi | 3 |
 | 🇦🇷 Argentina | 2 |
 | 🇪🇪 Estonia | 2 |
 | 🇫🇮 Phần Lan | 2 |
 | 🇭🇷 Croatia | 2 |
+| 🇮🇳 Ấn Độ | 2 |
 | 🇮🇸 Iceland | 2 |
+| 🇲🇩 Moldova | 2 |
 | 🇳🇴 Na Uy | 2 |
 | 🇸🇰 Slovakia | 2 |
 | 🇺🇦 Ukraina | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇦🇺 Australia | 1 |
+| 🇧🇷 Brazil | 1 |
 | 🇨🇿 Séc | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
-| 🇲🇩 Moldova | 1 |
 | 🇵🇰 Pakistan | 1 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 1 |
 | 🇻🇳 Việt Nam | 1 |
@@ -62,9 +63,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · 92JK | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · W4GF | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · GYMB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · 8HXP | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · BDWF | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 3R12 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 | 🇳🇱 Hà Lan · VHEV | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · PBT3 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
 

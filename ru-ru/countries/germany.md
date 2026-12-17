@@ -5,9 +5,9 @@
 
 [Места выхода](README.md) · [FoxDetector](../README.md) · [Топ-500](../top500.md)
 
-**Завершение последней проверки** · 2026-12-17 10:57:54 UTC
+**Завершение последней проверки** · 2026-12-17 17:00:03 UTC
 
-**Узлы, прошедшие проверку** · 318
+**Узлы, прошедшие проверку** · 290
 
 [Посмотреть все прошедшие проверку узлы и способы импорта](https://www.foxdetector.com/ru-ru/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Протокол | Узлы, прошедшие проверку |
 | --- | --- |
-| VLESS | 179 |
-| Shadowsocks | 78 |
-| VMess | 43 |
+| VLESS | 147 |
+| Shadowsocks | 74 |
+| VMess | 51 |
 | Hysteria2 | 14 |
 | Trojan | 4 |
 
@@ -25,9 +25,9 @@
 
 | Узел | Протокол | Задержка и место проверки | Недавние проверки |
 | --- | --- | --- | --- |
-| 🇩🇪 Германия · W4GF | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
-| 🇩🇪 Германия · GYMB | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
-| 🇩🇪 Германия · KCDM | Shadowsocks | 13 ms (🇫🇷 Франция) | 27/27 |
-| 🇩🇪 Германия · YB1Y | Shadowsocks | 14 ms (🇫🇷 Франция) | 25/25 |
-| 🇩🇪 Германия · VS5E | VLESS | 14 ms (🇫🇷 Франция) | 28/28 |
+| 🇩🇪 Германия · YB1Y | Shadowsocks | 13 ms (🇫🇷 Франция) | 26/26 |
+| 🇩🇪 Германия · 3951 | Shadowsocks | 14 ms (🇫🇷 Франция) | 28/28 |
+| 🇩🇪 Германия · 1R5B | Shadowsocks | 14 ms (🇫🇷 Франция) | 28/28 |
+| 🇩🇪 Германия · GG2F | Shadowsocks | 14 ms (🇫🇷 Франция) | 28/28 |
+| 🇩🇪 Германия · 5AKK | VLESS | 14 ms (🇫🇷 Франция) | 28/28 |
 
