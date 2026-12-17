@@ -5,17 +5,17 @@
 
 [FoxDetector](../README.md) · [Топ-500](../top500.md)
 
-**Завершение последней проверки** · 2026-12-17 04:54:48 UTC
+**Завершение последней проверки** · 2026-12-17 10:57:54 UTC
 
 [Протоколы · Открыть FoxDetector](https://www.foxdetector.com/ru-ru/protocol/?utm_campaign=repository&utm_content=protocols&utm_medium=referral&utm_source=github)
 
 | Протокол | Узлы, прошедшие проверку | Места выхода | Пример проверки |
 | --- | --- | --- | --- |
-| [VLESS](https://www.foxdetector.com/ru-ru/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 2207 | 56 | [Пример проверки](vless.md) |
-| [Shadowsocks](https://www.foxdetector.com/ru-ru/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 913 | 39 | [Пример проверки](shadowsocks.md) |
-| [VMess](https://www.foxdetector.com/ru-ru/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 748 | 44 | [Пример проверки](vmess.md) |
-| [Hysteria2](https://www.foxdetector.com/ru-ru/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 107 | 19 | — |
-| [Trojan](https://www.foxdetector.com/ru-ru/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 78 | 15 | — |
-| [AnyTLS](https://www.foxdetector.com/ru-ru/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 16 | 6 | — |
-| [TUIC](https://www.foxdetector.com/ru-ru/protocol/tuic/?utm_campaign=repository&utm_content=protocol_tuic&utm_medium=referral&utm_source=github) | 5 | 1 | — |
+| [Shadowsocks](https://www.foxdetector.com/ru-ru/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 1481 | 42 | [Пример проверки](shadowsocks.md) |
+| [VLESS](https://www.foxdetector.com/ru-ru/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 1277 | 57 | [Пример проверки](vless.md) |
+| [VMess](https://www.foxdetector.com/ru-ru/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 786 | 44 | [Пример проверки](vmess.md) |
+| [Hysteria2](https://www.foxdetector.com/ru-ru/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 108 | 19 | — |
+| [Trojan](https://www.foxdetector.com/ru-ru/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 37 | 12 | — |
+| [AnyTLS](https://www.foxdetector.com/ru-ru/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 10 | 3 | — |
+| [TUIC](https://www.foxdetector.com/ru-ru/protocol/tuic/?utm_campaign=repository&utm_content=protocol_tuic&utm_medium=referral&utm_source=github) | 4 | 1 | — |
 

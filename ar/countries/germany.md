@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-17 04:54:48 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-17 10:57:54 UTC
 
-**العُقد التي اجتازت الاختبار** · 531
+**العُقد التي اجتازت الاختبار** · 318
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| VLESS | 382 |
-| Shadowsocks | 72 |
-| VMess | 44 |
-| Trojan | 20 |
-| Hysteria2 | 13 |
+| VLESS | 179 |
+| Shadowsocks | 78 |
+| VMess | 43 |
+| Hysteria2 | 14 |
+| Trojan | 4 |
 
 ## عينة من العقد التي نجحت في الاختبار
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇩🇪 ألمانيا · GG2F | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · XE55 | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · TJG0 | VLESS | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · NJRS | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · 9S30 | VLESS | 14 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · W4GF | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · GYMB | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · KCDM | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 27/27 |
+| 🇩🇪 ألمانيا · YB1Y | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 25/25 |
+| 🇩🇪 ألمانيا · VS5E | VLESS | 14 ms (🇫🇷 فرنسا) | 28/28 |
 
