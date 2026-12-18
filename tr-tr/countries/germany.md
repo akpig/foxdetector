@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-18 11:01:03 UTC
+**Son testin tamamlanma zamanı** · 2026-12-18 17:06:17 UTC
 
-**Testi geçen düğümler** · 346
+**Testi geçen düğümler** · 327
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VLESS | 151 |
-| Shadowsocks | 106 |
-| VMess | 72 |
-| Hysteria2 | 11 |
-| Trojan | 6 |
+| VLESS | 136 |
+| Shadowsocks | 111 |
+| VMess | 69 |
+| Hysteria2 | 7 |
+| Trojan | 4 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇩🇪 Almanya · 1R5B | Shadowsocks | 13 ms (🇫🇷 Fransa) | 28/28 |
 | 🇩🇪 Almanya · GYMB | Shadowsocks | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 21H3 | Shadowsocks | 14 ms (🇫🇷 Fransa) | 22/22 |
 | 🇩🇪 Almanya · KCDM | Shadowsocks | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · 9G35 | VLESS | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · 21H3 | Shadowsocks | 15 ms (🇫🇷 Fransa) | 21/21 |
+| 🇩🇪 Almanya · GG2F | Shadowsocks | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 918W | VLESS | 14 ms (🇫🇷 Fransa) | 28/28 |
 

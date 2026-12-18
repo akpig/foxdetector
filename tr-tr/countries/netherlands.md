@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-18 11:01:03 UTC
+**Son testin tamamlanma zamanı** · 2026-12-18 17:06:17 UTC
 
-**Testi geçen düğümler** · 431
+**Testi geçen düğümler** · 419
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,18 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| Shadowsocks | 262 |
-| VLESS | 132 |
-| VMess | 24 |
+| Shadowsocks | 268 |
+| VLESS | 110 |
+| VMess | 30 |
 | Hysteria2 | 11 |
-| Trojan | 2 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · SKXR | VLESS | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 2E92 | Shadowsocks | 12 ms (🇫🇷 Fransa) | 21/21 |
-| 🇳🇱 Hollanda · ZSB1 | Shadowsocks | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · GQQF | VMess | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · CHHT | Shadowsocks | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · H515 | VMess | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · N9XZ | VLESS | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 8HBT | VMess | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · SKF6 | Shadowsocks | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · VHEV | Shadowsocks | 14 ms (🇫🇷 Fransa) | 28/28 |
 

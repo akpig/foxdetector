@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-18 11:01:03 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-18 17:06:17 UTC
 
-**Nút đạt yêu cầu** · 431
+**Nút đạt yêu cầu** · 419
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| Shadowsocks | 262 |
-| VLESS | 132 |
-| VMess | 24 |
+| Shadowsocks | 268 |
+| VLESS | 110 |
+| VMess | 30 |
 | Hysteria2 | 11 |
-| Trojan | 2 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · SKXR | VLESS | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 2E92 | Shadowsocks | 12 ms (🇫🇷 Pháp) | 21/21 |
-| 🇳🇱 Hà Lan · ZSB1 | Shadowsocks | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · GQQF | VMess | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · CHHT | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · H515 | VMess | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · N9XZ | VLESS | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 8HBT | VMess | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · SKF6 | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · VHEV | Shadowsocks | 14 ms (🇫🇷 Pháp) | 28/28 |
 

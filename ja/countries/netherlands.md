@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-18 11:01:03 UTC
+**直近の検証完了時刻** · 2026-12-18 17:06:17 UTC
 
-**検証に合格したノード** · 431
+**検証に合格したノード** · 419
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,18 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| Shadowsocks | 262 |
-| VLESS | 132 |
-| VMess | 24 |
+| Shadowsocks | 268 |
+| VLESS | 110 |
+| VMess | 30 |
 | Hysteria2 | 11 |
-| Trojan | 2 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇳🇱 オランダ · SKXR | VLESS | 12 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · 2E92 | Shadowsocks | 12 ms (🇫🇷 フランス) | 21/21 |
-| 🇳🇱 オランダ · ZSB1 | Shadowsocks | 12 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · GQQF | VMess | 12 ms (🇫🇷 フランス) | 28/28 |
-| 🇳🇱 オランダ · CHHT | Shadowsocks | 13 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · H515 | VMess | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · N9XZ | VLESS | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · 8HBT | VMess | 13 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · SKF6 | Shadowsocks | 13 ms (🇫🇷 フランス) | 28/28 |
+| 🇳🇱 オランダ · VHEV | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
 
