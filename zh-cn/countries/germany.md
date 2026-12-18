@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-18 17:06:17 UTC
+**最近检测完成** · 2026-12-18 23:03:11 UTC
 
-**通过节点** · 327
+**通过节点** · 362
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VLESS | 136 |
-| Shadowsocks | 111 |
-| VMess | 69 |
-| Hysteria2 | 7 |
+| VLESS | 147 |
+| Shadowsocks | 130 |
+| VMess | 72 |
+| Hysteria2 | 9 |
 | Trojan | 4 |
 
 ## 通过检测的节点示例
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇩🇪 德国 · GYMB | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
-| 🇩🇪 德国 · 21H3 | Shadowsocks | 14 ms (🇫🇷 法国) | 22/22 |
-| 🇩🇪 德国 · KCDM | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
+| 🇩🇪 德国 · 21H3 | Shadowsocks | 13 ms (🇫🇷 法国) | 23/23 |
+| 🇩🇪 德国 · TS9D | Shadowsocks | 13 ms (🇫🇷 法国) | 20/20 |
+| 🇩🇪 德国 · 1R5B | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
 | 🇩🇪 德国 · GG2F | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
-| 🇩🇪 德国 · 918W | VLESS | 14 ms (🇫🇷 法国) | 28/28 |
+| 🇩🇪 德国 · 14M5 | VLESS | 14 ms (🇫🇷 法国) | 28/28 |
 
