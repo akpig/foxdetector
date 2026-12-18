@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 22:54:42 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-18 04:57:41 UTC
 
-**Nút đạt yêu cầu** · 885
+**Nút đạt yêu cầu** · 969
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,30 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 406 |
-| 🇸🇬 Singapore | 67 |
-| 🇩🇪 Đức | 52 |
-| 🇬🇧 Vương quốc Anh | 46 |
-| 🇨🇦 Canada | 45 |
-| 🇯🇵 Nhật Bản | 42 |
-| 🇫🇷 Pháp | 29 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 27 |
-| 🇰🇷 Hàn Quốc | 22 |
-| 🇰🇿 Kazakhstan | 16 |
-| 🇳🇱 Hà Lan | 16 |
-| 🇧🇪 Bỉ | 15 |
+| 🇺🇸 Hoa Kỳ | 444 |
+| 🇸🇬 Singapore | 68 |
+| 🇩🇪 Đức | 63 |
+| 🇬🇧 Vương quốc Anh | 58 |
+| 🇨🇦 Canada | 47 |
+| 🇯🇵 Nhật Bản | 46 |
+| 🇫🇷 Pháp | 33 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 31 |
+| 🇰🇷 Hàn Quốc | 20 |
+| 🇳🇱 Hà Lan | 19 |
+| 🇧🇪 Bỉ | 18 |
+| 🇰🇿 Kazakhstan | 18 |
 | 🇸🇪 Thụy Điển | 14 |
+| 🇮🇳 Ấn Độ | 10 |
 | 🇦🇹 Áo | 8 |
-| 🇮🇳 Ấn Độ | 8 |
-| 🇮🇹 Italy | 6 |
-| 🇳🇴 Na Uy | 6 |
+| 🇮🇹 Italy | 5 |
+| 🇱🇺 Luxembourg | 5 |
+| 🇳🇴 Na Uy | 5 |
 | 🇵🇱 Ba Lan | 5 |
 | 🇧🇷 Brazil | 4 |
 | 🇨🇭 Thụy Sĩ | 4 |
 | 🇨🇳 Trung Quốc | 4 |
-| 🇱🇺 Luxembourg | 4 |
+| 🇪🇸 Tây Ban Nha | 4 |
 | 🇪🇪 Estonia | 3 |
-| 🇪🇸 Tây Ban Nha | 3 |
 | 🇫🇮 Phần Lan | 3 |
 | 🇵🇹 Bồ Đào Nha | 3 |
 | 🇸🇰 Slovakia | 3 |
@@ -66,9 +66,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · Z85F | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · WTRM | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 23/23 |
-| 🇫🇷 Pháp · 6TH5 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · MSV7 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · KH0E | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 22/22 |
+| 🇫🇷 Pháp · HRBB | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 3VZV | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · X32D | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · B9XC | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · FE0E | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
 

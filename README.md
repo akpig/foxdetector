@@ -13,10 +13,10 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 ## Latest snapshot
 
-**Latest completed test** · 2026-12-17 22:54:42 UTC
+**Latest completed test** · 2026-12-18 04:57:41 UTC
 
-**Passed nodes** · 3809  
-**Exit locations** · 66  
+**Passed nodes** · 5379  
+**Exit locations** · 69  
 **Protocols** · 7  
 **Recommended nodes** · 500
 
@@ -24,11 +24,11 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 | Rank | Node | Exit location | Protocol | Observed latency | Pass streak | Recent passes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 3 | 🇨🇦 Canada · CNS1 | 🇨🇦 Canada | Shadowsocks | 95 ms (🇫🇷 France) | 20 | 28/28 |
-| 11 | 🇫🇷 France · 3QS6 | 🇫🇷 France | VLESS | 4 ms (🇫🇷 France) | 20 | 28/28 |
-| 19 | 🇨🇦 Canada · RR5J | 🇨🇦 Canada | Hysteria2 | 98 ms (🇫🇷 France) | 20 | 28/28 |
-| 30 | 🇪🇸 Spain · 81W7 | 🇪🇸 Spain | Shadowsocks | 30 ms (🇫🇷 France) | 20 | 28/28 |
-| 34 | 🇨🇭 Switzerland · NY66 | 🇨🇭 Switzerland | Shadowsocks | 25 ms (🇫🇷 France) | 20 | 28/28 |
+| 4 | 🇫🇷 France · FE0E | 🇫🇷 France | VMess | 12 ms (🇫🇷 France) | 20 | 28/28 |
+| 5 | 🇸🇪 Sweden · 1KPN | 🇸🇪 Sweden | VMess | 32 ms (🇫🇷 France) | 20 | 28/28 |
+| 13 | 🇨🇦 Canada · RR5J | 🇨🇦 Canada | Hysteria2 | 97 ms (🇫🇷 France) | 20 | 28/28 |
+| 26 | 🇺🇸 United States · J8RS | 🇺🇸 United States | VMess | 82 ms (🇫🇷 France) | 20 | 28/28 |
+| 30 | 🇫🇷 France · WQYD | 🇫🇷 France | VLESS | 4 ms (🇫🇷 France) | 20 | 28/28 |
 
 [See the full ranking and import options](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Browse the ranking preview](top500.md)
 

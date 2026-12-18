@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-17 22:54:42 UTC
+**Son testin tamamlanma zamanı** · 2026-12-18 04:57:41 UTC
 
-**Testi geçen düğümler** · 885
+**Testi geçen düğümler** · 969
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,30 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 406 |
-| 🇸🇬 Singapur | 67 |
-| 🇩🇪 Almanya | 52 |
-| 🇬🇧 Birleşik Krallık | 46 |
-| 🇨🇦 Kanada | 45 |
-| 🇯🇵 Japonya | 42 |
-| 🇫🇷 Fransa | 29 |
-| 🇭🇰 Çin Hong Kong ÖİB | 27 |
-| 🇰🇷 Güney Kore | 22 |
-| 🇰🇿 Kazakistan | 16 |
-| 🇳🇱 Hollanda | 16 |
-| 🇧🇪 Belçika | 15 |
+| 🇺🇸 Amerika Birleşik Devletleri | 444 |
+| 🇸🇬 Singapur | 68 |
+| 🇩🇪 Almanya | 63 |
+| 🇬🇧 Birleşik Krallık | 58 |
+| 🇨🇦 Kanada | 47 |
+| 🇯🇵 Japonya | 46 |
+| 🇫🇷 Fransa | 33 |
+| 🇭🇰 Çin Hong Kong ÖİB | 31 |
+| 🇰🇷 Güney Kore | 20 |
+| 🇳🇱 Hollanda | 19 |
+| 🇧🇪 Belçika | 18 |
+| 🇰🇿 Kazakistan | 18 |
 | 🇸🇪 İsveç | 14 |
+| 🇮🇳 Hindistan | 10 |
 | 🇦🇹 Avusturya | 8 |
-| 🇮🇳 Hindistan | 8 |
-| 🇮🇹 İtalya | 6 |
-| 🇳🇴 Norveç | 6 |
+| 🇮🇹 İtalya | 5 |
+| 🇱🇺 Lüksemburg | 5 |
+| 🇳🇴 Norveç | 5 |
 | 🇵🇱 Polonya | 5 |
 | 🇧🇷 Brezilya | 4 |
 | 🇨🇭 İsviçre | 4 |
 | 🇨🇳 Çin | 4 |
-| 🇱🇺 Lüksemburg | 4 |
+| 🇪🇸 İspanya | 4 |
 | 🇪🇪 Estonya | 3 |
-| 🇪🇸 İspanya | 3 |
 | 🇫🇮 Finlandiya | 3 |
 | 🇵🇹 Portekiz | 3 |
 | 🇸🇰 Slovakya | 3 |
@@ -66,9 +66,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · Z85F | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WTRM | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 23/23 |
-| 🇫🇷 Fransa · 6TH5 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · MSV7 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · KH0E | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 22/22 |
+| 🇫🇷 Fransa · HRBB | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 3VZV | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · X32D | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · B9XC | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · FE0E | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 

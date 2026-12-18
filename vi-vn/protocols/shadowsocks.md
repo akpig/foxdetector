@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-17 22:54:42 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-18 04:57:41 UTC
 
-**Nút đạt yêu cầu** · 1589
+**Nút đạt yêu cầu** · 1909
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,57 +15,61 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 669 |
-| 🇳🇱 Hà Lan | 247 |
-| 🇮🇹 Italy | 127 |
-| 🇯🇵 Nhật Bản | 104 |
-| 🇩🇪 Đức | 89 |
-| 🇬🇧 Vương quốc Anh | 55 |
-| 🇨🇭 Thụy Sĩ | 52 |
-| 🇫🇷 Pháp | 35 |
-| 🇪🇸 Tây Ban Nha | 29 |
-| 🇸🇬 Singapore | 29 |
+| 🇺🇸 Hoa Kỳ | 897 |
+| 🇳🇱 Hà Lan | 261 |
+| 🇮🇹 Italy | 126 |
+| 🇯🇵 Nhật Bản | 105 |
+| 🇩🇪 Đức | 91 |
+| 🇬🇧 Vương quốc Anh | 80 |
+| 🇨🇭 Thụy Sĩ | 60 |
+| 🇫🇷 Pháp | 54 |
+| 🇪🇸 Tây Ban Nha | 37 |
+| 🇸🇬 Singapore | 27 |
 | 🇧🇪 Bỉ | 25 |
-| 🇨🇦 Canada | 19 |
-| 🇵🇱 Ba Lan | 11 |
+| 🇨🇦 Canada | 22 |
+| 🇵🇱 Ba Lan | 13 |
 | 🇧🇬 Bulgaria | 10 |
-| 🇱🇹 Litva | 9 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 8 |
-| 🇰🇷 Hàn Quốc | 8 |
+| 🇱🇹 Litva | 10 |
+| 🇦🇹 Áo | 8 |
 | 🇱🇻 Latvia | 8 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 7 |
+| 🇰🇷 Hàn Quốc | 7 |
+| 🇸🇪 Thụy Điển | 7 |
 | 🇲🇾 Malaysia | 5 |
-| 🇸🇪 Thụy Điển | 5 |
-| 🇦🇹 Áo | 4 |
 | 🇹🇼 Đài Loan | 4 |
-| 🇫🇮 Phần Lan | 3 |
+| 🇮🇸 Iceland | 3 |
 | 🇵🇹 Bồ Đào Nha | 3 |
+| 🇺🇦 Ukraina | 3 |
 | 🇿🇦 Nam Phi | 3 |
 | 🇦🇷 Argentina | 2 |
 | 🇧🇷 Brazil | 2 |
+| 🇨🇿 Séc | 2 |
 | 🇪🇪 Estonia | 2 |
+| 🇫🇮 Phần Lan | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇮🇳 Ấn Độ | 2 |
-| 🇮🇸 Iceland | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇴 Na Uy | 2 |
 | 🇸🇰 Slovakia | 2 |
-| 🇺🇦 Ukraina | 2 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 2 |
+| 🇻🇳 Việt Nam | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇦🇺 Australia | 1 |
-| 🇨🇿 Séc | 1 |
+| 🇨🇴 Colombia | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
+| 🇳🇿 New Zealand | 1 |
+| 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 1 |
-| 🇻🇳 Việt Nam | 1 |
+| 🇷🇴 Romania | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · 5SAV | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · C24D | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 7X72 | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 | 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · MX0K | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 2CJT | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 21/21 |
-| 🇳🇱 Hà Lan · W574 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · GYMB | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · VZER | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
 

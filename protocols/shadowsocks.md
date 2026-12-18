@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-17 22:54:42 UTC
+**Latest completed test** · 2026-12-18 04:57:41 UTC
 
-**Passed nodes** · 1589
+**Passed nodes** · 1909
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,57 +15,61 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 669 |
-| 🇳🇱 Netherlands | 247 |
-| 🇮🇹 Italy | 127 |
-| 🇯🇵 Japan | 104 |
-| 🇩🇪 Germany | 89 |
-| 🇬🇧 United Kingdom | 55 |
-| 🇨🇭 Switzerland | 52 |
-| 🇫🇷 France | 35 |
-| 🇪🇸 Spain | 29 |
-| 🇸🇬 Singapore | 29 |
+| 🇺🇸 United States | 897 |
+| 🇳🇱 Netherlands | 261 |
+| 🇮🇹 Italy | 126 |
+| 🇯🇵 Japan | 105 |
+| 🇩🇪 Germany | 91 |
+| 🇬🇧 United Kingdom | 80 |
+| 🇨🇭 Switzerland | 60 |
+| 🇫🇷 France | 54 |
+| 🇪🇸 Spain | 37 |
+| 🇸🇬 Singapore | 27 |
 | 🇧🇪 Belgium | 25 |
-| 🇨🇦 Canada | 19 |
-| 🇵🇱 Poland | 11 |
+| 🇨🇦 Canada | 22 |
+| 🇵🇱 Poland | 13 |
 | 🇧🇬 Bulgaria | 10 |
-| 🇱🇹 Lithuania | 9 |
-| 🇭🇰 Hong Kong SAR China | 8 |
-| 🇰🇷 South Korea | 8 |
+| 🇱🇹 Lithuania | 10 |
+| 🇦🇹 Austria | 8 |
 | 🇱🇻 Latvia | 8 |
+| 🇭🇰 Hong Kong SAR China | 7 |
+| 🇰🇷 South Korea | 7 |
+| 🇸🇪 Sweden | 7 |
 | 🇲🇾 Malaysia | 5 |
-| 🇸🇪 Sweden | 5 |
-| 🇦🇹 Austria | 4 |
 | 🇹🇼 Taiwan | 4 |
-| 🇫🇮 Finland | 3 |
+| 🇮🇸 Iceland | 3 |
 | 🇵🇹 Portugal | 3 |
+| 🇺🇦 Ukraine | 3 |
 | 🇿🇦 South Africa | 3 |
 | 🇦🇷 Argentina | 2 |
 | 🇧🇷 Brazil | 2 |
+| 🇨🇿 Czechia | 2 |
 | 🇪🇪 Estonia | 2 |
+| 🇫🇮 Finland | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇮🇳 India | 2 |
-| 🇮🇸 Iceland | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇴 Norway | 2 |
 | 🇸🇰 Slovakia | 2 |
-| 🇺🇦 Ukraine | 2 |
+| 🇹🇷 Turkey | 2 |
+| 🇻🇳 Vietnam | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇦🇺 Australia | 1 |
-| 🇨🇿 Czechia | 1 |
+| 🇨🇴 Colombia | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇮🇱 Israel | 1 |
+| 🇳🇿 New Zealand | 1 |
+| 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
-| 🇹🇷 Turkey | 1 |
-| 🇻🇳 Vietnam | 1 |
+| 🇷🇴 Romania | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · 5SAV | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · C24D | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 7X72 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 | 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · MX0K | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 2CJT | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 21/21 |
-| 🇳🇱 Netherlands · W574 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VZER | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
 
