@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-18 23:03:11 UTC
+**Son testin tamamlanma zamanı** · 2026-12-19 05:05:29 UTC
 
-**Testi geçen düğümler** · 2277
+**Testi geçen düğümler** · 2338
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,51 +15,53 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1071 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1119 |
 | 🇳🇱 Hollanda | 272 |
 | 🇮🇹 İtalya | 141 |
-| 🇩🇪 Almanya | 130 |
-| 🇯🇵 Japonya | 105 |
-| 🇬🇧 Birleşik Krallık | 88 |
-| 🇫🇷 Fransa | 81 |
-| 🇨🇭 İsviçre | 73 |
-| 🇨🇦 Kanada | 49 |
+| 🇩🇪 Almanya | 123 |
+| 🇯🇵 Japonya | 106 |
+| 🇬🇧 Birleşik Krallık | 93 |
+| 🇫🇷 Fransa | 84 |
+| 🇨🇭 İsviçre | 75 |
+| 🇨🇦 Kanada | 51 |
 | 🇪🇸 İspanya | 46 |
 | 🇧🇪 Belçika | 41 |
-| 🇸🇬 Singapur | 30 |
+| 🇸🇬 Singapur | 31 |
 | 🇵🇱 Polonya | 17 |
-| 🇸🇪 İsveç | 15 |
+| 🇸🇪 İsveç | 17 |
 | 🇦🇹 Avusturya | 11 |
-| 🇧🇬 Bulgaristan | 10 |
+| 🇧🇬 Bulgaristan | 11 |
 | 🇱🇹 Litvanya | 10 |
-| 🇰🇷 Güney Kore | 7 |
+| 🇿🇦 Güney Afrika | 7 |
+| 🇰🇷 Güney Kore | 6 |
 | 🇺🇦 Ukrayna | 6 |
-| 🇿🇦 Güney Afrika | 6 |
 | 🇲🇾 Malezya | 5 |
 | 🇹🇼 Tayvan | 5 |
 | 🇭🇰 Çin Hong Kong ÖİB | 4 |
 | 🇳🇴 Norveç | 4 |
 | 🇵🇹 Portekiz | 4 |
-| 🇹🇷 Türkiye | 4 |
 | 🇦🇷 Arjantin | 3 |
+| 🇧🇷 Brezilya | 3 |
 | 🇪🇪 Estonya | 3 |
 | 🇮🇱 İsrail | 3 |
 | 🇮🇸 İzlanda | 3 |
+| 🇳🇿 Yeni Zelanda | 3 |
 | 🇸🇰 Slovakya | 3 |
+| 🇹🇷 Türkiye | 3 |
 | 🇻🇳 Vietnam | 3 |
 | 🇦🇺 Avustralya | 2 |
-| 🇧🇷 Brezilya | 2 |
 | 🇨🇿 Çekya | 2 |
 | 🇫🇮 Finlandiya | 2 |
 | 🇭🇷 Hırvatistan | 2 |
 | 🇮🇳 Hindistan | 2 |
 | 🇲🇩 Moldova | 2 |
-| 🇳🇿 Yeni Zelanda | 2 |
 | 🇷🇴 Romanya | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇨🇴 Kolombiya | 1 |
 | 🇮🇪 İrlanda | 1 |
 | 🇮🇷 İran | 1 |
+| 🇱🇺 Lüksemburg | 1 |
+| 🇲🇽 Meksika | 1 |
 | 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
 
@@ -67,9 +69,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · 8AXN | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 18GQ | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · CHHT | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · Q4YJ | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇩🇪 Almanya · 21H3 | 🇩🇪 Almanya | 13 ms (🇫🇷 Fransa) | 23/23 |
+| 🇳🇱 Hollanda · VY0R | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 21/21 |
+| 🇳🇱 Hollanda · 5R7H | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · SRZ6 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · G13V | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · T4A9 | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 
