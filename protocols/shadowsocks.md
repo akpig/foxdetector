@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-19 05:05:29 UTC
+**Latest completed test** · 2026-12-19 11:10:00 UTC
 
-**Passed nodes** · 2338
+**Passed nodes** · 2545
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,52 +15,52 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1119 |
-| 🇳🇱 Netherlands | 272 |
-| 🇮🇹 Italy | 141 |
-| 🇩🇪 Germany | 123 |
-| 🇯🇵 Japan | 106 |
-| 🇬🇧 United Kingdom | 93 |
-| 🇫🇷 France | 84 |
-| 🇨🇭 Switzerland | 75 |
-| 🇨🇦 Canada | 51 |
-| 🇪🇸 Spain | 46 |
-| 🇧🇪 Belgium | 41 |
-| 🇸🇬 Singapore | 31 |
-| 🇵🇱 Poland | 17 |
-| 🇸🇪 Sweden | 17 |
-| 🇦🇹 Austria | 11 |
+| 🇺🇸 United States | 1225 |
+| 🇳🇱 Netherlands | 277 |
+| 🇮🇹 Italy | 152 |
+| 🇩🇪 Germany | 151 |
+| 🇯🇵 Japan | 103 |
+| 🇬🇧 United Kingdom | 98 |
+| 🇫🇷 France | 86 |
+| 🇨🇭 Switzerland | 81 |
+| 🇨🇦 Canada | 74 |
+| 🇧🇪 Belgium | 49 |
+| 🇪🇸 Spain | 44 |
+| 🇸🇬 Singapore | 33 |
+| 🇵🇱 Poland | 19 |
+| 🇸🇪 Sweden | 19 |
+| 🇦🇹 Austria | 12 |
 | 🇧🇬 Bulgaria | 11 |
 | 🇱🇹 Lithuania | 10 |
+| 🇺🇦 Ukraine | 8 |
+| 🇰🇷 South Korea | 7 |
 | 🇿🇦 South Africa | 7 |
-| 🇰🇷 South Korea | 6 |
-| 🇺🇦 Ukraine | 6 |
+| 🇭🇰 Hong Kong SAR China | 6 |
 | 🇲🇾 Malaysia | 5 |
+| 🇳🇴 Norway | 5 |
 | 🇹🇼 Taiwan | 5 |
-| 🇭🇰 Hong Kong SAR China | 4 |
-| 🇳🇴 Norway | 4 |
 | 🇵🇹 Portugal | 4 |
+| 🇸🇰 Slovakia | 4 |
+| 🇻🇳 Vietnam | 4 |
 | 🇦🇷 Argentina | 3 |
 | 🇧🇷 Brazil | 3 |
 | 🇪🇪 Estonia | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇮🇸 Iceland | 3 |
 | 🇳🇿 New Zealand | 3 |
-| 🇸🇰 Slovakia | 3 |
+| 🇷🇴 Romania | 3 |
 | 🇹🇷 Turkey | 3 |
-| 🇻🇳 Vietnam | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇿 Czechia | 2 |
 | 🇫🇮 Finland | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇮🇳 India | 2 |
+| 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
-| 🇷🇴 Romania | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇮🇪 Ireland | 1 |
-| 🇮🇷 Iran | 1 |
-| 🇱🇺 Luxembourg | 1 |
 | 🇲🇽 Mexico | 1 |
 | 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
@@ -69,9 +69,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · VY0R | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 21/21 |
-| 🇳🇱 Netherlands · 5R7H | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · SRZ6 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · G13V | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · T4A9 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 3YZS | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · TPZZ | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · GC0Z | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · K1NK | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · GYMB | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
 

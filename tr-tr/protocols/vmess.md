@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-19 05:05:29 UTC
+**Son testin tamamlanma zamanı** · 2026-12-19 11:10:00 UTC
 
-**Testi geçen düğümler** · 1242
+**Testi geçen düğümler** · 1289
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,25 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 561 |
-| 🇬🇧 Birleşik Krallık | 85 |
-| 🇩🇪 Almanya | 76 |
-| 🇸🇬 Singapur | 64 |
-| 🇯🇵 Japonya | 60 |
-| 🇨🇦 Kanada | 52 |
-| 🇫🇷 Fransa | 41 |
-| 🇳🇱 Hollanda | 36 |
-| 🇭🇰 Çin Hong Kong ÖİB | 34 |
+| 🇺🇸 Amerika Birleşik Devletleri | 579 |
+| 🇬🇧 Birleşik Krallık | 88 |
+| 🇩🇪 Almanya | 78 |
+| 🇸🇬 Singapur | 66 |
+| 🇯🇵 Japonya | 61 |
+| 🇨🇦 Kanada | 57 |
+| 🇫🇷 Fransa | 42 |
+| 🇳🇱 Hollanda | 38 |
+| 🇭🇰 Çin Hong Kong ÖİB | 35 |
+| 🇰🇷 Güney Kore | 30 |
 | 🇧🇪 Belçika | 27 |
-| 🇰🇷 Güney Kore | 27 |
-| 🇸🇪 İsveç | 21 |
-| 🇰🇿 Kazakistan | 18 |
+| 🇸🇪 İsveç | 23 |
+| 🇰🇿 Kazakistan | 22 |
 | 🇪🇸 İspanya | 16 |
 | 🇮🇹 İtalya | 16 |
 | 🇮🇳 Hindistan | 15 |
 | 🇦🇹 Avusturya | 12 |
-| 🇵🇱 Polonya | 10 |
-| 🇨🇭 İsviçre | 9 |
+| 🇵🇱 Polonya | 11 |
+| 🇨🇭 İsviçre | 10 |
 | 🇱🇺 Lüksemburg | 6 |
 | 🇳🇴 Norveç | 6 |
 | 🇧🇷 Brezilya | 5 |
@@ -47,6 +47,7 @@
 | 🇧🇬 Bulgaristan | 2 |
 | 🇮🇸 İzlanda | 2 |
 | 🇳🇿 Yeni Zelanda | 2 |
+| 🇿🇦 Güney Afrika | 2 |
 | 🇦🇺 Avustralya | 1 |
 | 🇨🇳 Çin | 1 |
 | 🇨🇴 Kolombiya | 1 |
@@ -59,20 +60,19 @@
 | 🇮🇱 İsrail | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇲🇲 Myanmar (Burma) | 1 |
+| 🇲🇽 Meksika | 1 |
 | 🇲🇾 Malezya | 1 |
 | 🇵🇭 Filipinler | 1 |
 | 🇵🇰 Pakistan | 1 |
 | 🇷🇴 Romanya | 1 |
-| 🇹🇭 Tayland | 1 |
-| 🇿🇦 Güney Afrika | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · B9XC | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 57BC | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · Z7J3 | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · BB13 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 27/27 |
-| 🇫🇷 Fransa · VD1E | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZQ1F | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 25/25 |
+| 🇫🇷 Fransa · QPVG | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · PDDJ | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · RV0Z | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0NFP | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 

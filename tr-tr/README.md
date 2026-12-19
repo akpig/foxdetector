@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-12-19 05:05:29 UTC
+**Son testin tamamlanma zamanı** · 2026-12-19 11:10:00 UTC
 
-**Testi geçen düğümler** · 6330  
-**Çıkış konumları** · 71  
+**Testi geçen düğümler** · 5399  
+**Çıkış konumları** · 69  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇷 Fransa · EM1N | 🇫🇷 Fransa | VLESS | 4 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 5 | 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | Shadowsocks | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 8 | 🇺🇸 Amerika Birleşik Devletleri · C12W | 🇺🇸 Amerika Birleşik Devletleri | VMess | 84 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 16 | 🇬🇧 Birleşik Krallık · KPMQ | 🇬🇧 Birleşik Krallık | Shadowsocks | 23 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 24 | 🇮🇹 İtalya · 0JJ8 | 🇮🇹 İtalya | Shadowsocks | 27 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 1 | 🇫🇷 Fransa · EM1N | 🇫🇷 Fransa | VLESS | 5 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 3 | 🇩🇪 Almanya · GG2F | 🇩🇪 Almanya | Shadowsocks | 15 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 7 | 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | Shadowsocks | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 8 | 🇳🇱 Hollanda · 7X60 | 🇳🇱 Hollanda | Shadowsocks | 15 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 11 | 🇺🇸 Amerika Birleşik Devletleri · C12W | 🇺🇸 Amerika Birleşik Devletleri | VMess | 82 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 
