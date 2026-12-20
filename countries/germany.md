@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-20 05:11:50 UTC
+**Latest completed test** · 2026-12-20 11:16:37 UTC
 
-**Passed nodes** · 641
+**Passed nodes** · 397
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 367 |
-| Shadowsocks | 156 |
-| VMess | 88 |
-| Trojan | 22 |
-| Hysteria2 | 8 |
+| Shadowsocks | 151 |
+| VLESS | 145 |
+| VMess | 92 |
+| Hysteria2 | 5 |
+| Trojan | 4 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇩🇪 Germany · GG2F | Shadowsocks | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · DDBF | Shadowsocks | 13 ms (🇫🇷 France) | 25/25 |
-| 🇩🇪 Germany · A9W9 | Shadowsocks | 13 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · A8XC | VLESS | 11 ms (🇫🇷 France) | 20/20 |
+| 🇩🇪 Germany · 2PPA | VMess | 12 ms (🇫🇷 France) | 20/20 |
+| 🇩🇪 Germany · 1R5B | Shadowsocks | 13 ms (🇫🇷 France) | 28/28 |
 | 🇩🇪 Germany · GYMB | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 1R5B | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · B0Y3 | VLESS | 14 ms (🇫🇷 France) | 20/20 |
 

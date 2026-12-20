@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-20 05:11:50 UTC
+**Son testin tamamlanma zamanı** · 2026-12-20 11:16:37 UTC
 
-**Testi geçen düğümler** · 1513
+**Testi geçen düğümler** · 1554
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,43 +15,43 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 694 |
-| 🇬🇧 Birleşik Krallık | 98 |
-| 🇩🇪 Almanya | 88 |
-| 🇯🇵 Japonya | 66 |
-| 🇸🇬 Singapur | 66 |
-| 🇨🇦 Kanada | 60 |
-| 🇳🇱 Hollanda | 46 |
-| 🇫🇷 Fransa | 43 |
-| 🇭🇰 Çin Hong Kong ÖİB | 42 |
-| 🇰🇷 Güney Kore | 33 |
-| 🇧🇪 Belçika | 32 |
-| 🇸🇪 İsveç | 28 |
-| 🇰🇿 Kazakistan | 22 |
+| 🇺🇸 Amerika Birleşik Devletleri | 723 |
+| 🇬🇧 Birleşik Krallık | 96 |
+| 🇩🇪 Almanya | 92 |
+| 🇯🇵 Japonya | 68 |
+| 🇸🇬 Singapur | 67 |
+| 🇨🇦 Kanada | 59 |
+| 🇫🇷 Fransa | 47 |
+| 🇳🇱 Hollanda | 47 |
+| 🇭🇰 Çin Hong Kong ÖİB | 40 |
+| 🇧🇪 Belçika | 34 |
+| 🇰🇷 Güney Kore | 30 |
+| 🇸🇪 İsveç | 30 |
+| 🇰🇿 Kazakistan | 21 |
 | 🇪🇸 İspanya | 20 |
 | 🇮🇹 İtalya | 20 |
 | 🇮🇳 Hindistan | 18 |
-| 🇵🇱 Polonya | 15 |
-| 🇦🇹 Avusturya | 14 |
+| 🇵🇱 Polonya | 16 |
+| 🇦🇹 Avusturya | 15 |
 | 🇨🇭 İsviçre | 14 |
-| 🇳🇴 Norveç | 8 |
+| 🇳🇴 Norveç | 9 |
 | 🇫🇮 Finlandiya | 7 |
 | 🇱🇺 Lüksemburg | 7 |
 | 🇧🇷 Brezilya | 6 |
 | 🇹🇼 Tayvan | 6 |
 | 🇮🇸 İzlanda | 4 |
-| 🇿🇦 Güney Afrika | 4 |
+| 🇲🇾 Malezya | 4 |
+| 🇳🇿 Yeni Zelanda | 4 |
 | 🇩🇰 Danimarka | 3 |
 | 🇪🇪 Estonya | 3 |
 | 🇮🇪 İrlanda | 3 |
 | 🇮🇱 İsrail | 3 |
 | 🇲🇽 Meksika | 3 |
-| 🇲🇾 Malezya | 3 |
-| 🇳🇿 Yeni Zelanda | 3 |
 | 🇵🇹 Portekiz | 3 |
 | 🇷🇴 Romanya | 3 |
 | 🇸🇰 Slovakya | 3 |
 | 🇹🇷 Türkiye | 3 |
+| 🇿🇦 Güney Afrika | 3 |
 | 🇧🇬 Bulgaristan | 2 |
 | 🇨🇴 Kolombiya | 2 |
 | 🇭🇺 Macaristan | 2 |
@@ -63,6 +63,7 @@
 | 🇭🇷 Hırvatistan | 1 |
 | 🇲🇩 Moldova | 1 |
 | 🇲🇲 Myanmar (Burma) | 1 |
+| 🇳🇬 Nijerya | 1 |
 | 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
 | 🇹🇭 Tayland | 1 |
@@ -72,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 2FPX | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 65F7 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WKBS | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · MG4W | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · BB13 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · PCFY | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 4GEV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · JX9D | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 25/25 |
+| 🇫🇷 Fransa · KH0E | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · KR2N | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 
