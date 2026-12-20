@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-19 23:09:12 UTC
+**Son testin tamamlanma zamanı** · 2026-12-20 05:11:50 UTC
 
-**Testi geçen düğümler** · 2632
+**Testi geçen düğümler** · 2643
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,17 +15,17 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1262 |
-| 🇳🇱 Hollanda | 287 |
-| 🇩🇪 Almanya | 161 |
-| 🇮🇹 İtalya | 154 |
-| 🇯🇵 Japonya | 104 |
-| 🇬🇧 Birleşik Krallık | 100 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1273 |
+| 🇳🇱 Hollanda | 285 |
+| 🇩🇪 Almanya | 156 |
+| 🇮🇹 İtalya | 155 |
+| 🇯🇵 Japonya | 106 |
+| 🇬🇧 Birleşik Krallık | 101 |
 | 🇫🇷 Fransa | 89 |
-| 🇨🇭 İsviçre | 86 |
+| 🇨🇭 İsviçre | 87 |
 | 🇨🇦 Kanada | 76 |
-| 🇧🇪 Belçika | 50 |
-| 🇪🇸 İspanya | 46 |
+| 🇧🇪 Belçika | 51 |
+| 🇪🇸 İspanya | 47 |
 | 🇸🇬 Singapur | 34 |
 | 🇸🇪 İsveç | 20 |
 | 🇵🇱 Polonya | 19 |
@@ -58,10 +58,9 @@
 | 🇱🇺 Lüksemburg | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇲🇽 Meksika | 2 |
+| 🇳🇬 Nijerya | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇨🇴 Kolombiya | 1 |
-| 🇨🇾 Kıbrıs | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 İrlanda | 1 |
 | 🇱🇻 Letonya | 1 |
 | 🇵🇪 Peru | 1 |
@@ -71,9 +70,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇳🇱 Hollanda · XQKA | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · 7X60 | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VZER | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · DMVA | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇳🇱 Hollanda · PV6T | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · VZER | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · 0PFD | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · VAW2 | 🇬🇧 Birleşik Krallık | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · W0ZM | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · SQWV | 🇳🇱 Hollanda | 12 ms (🇫🇷 Fransa) | 28/28 |
 

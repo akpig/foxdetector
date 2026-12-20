@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-19 23:09:12 UTC
+**Latest completed test** · 2026-12-20 05:11:50 UTC
 
-**Passed nodes** · 2632
+**Passed nodes** · 2643
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,17 +15,17 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1262 |
-| 🇳🇱 Netherlands | 287 |
-| 🇩🇪 Germany | 161 |
-| 🇮🇹 Italy | 154 |
-| 🇯🇵 Japan | 104 |
-| 🇬🇧 United Kingdom | 100 |
+| 🇺🇸 United States | 1273 |
+| 🇳🇱 Netherlands | 285 |
+| 🇩🇪 Germany | 156 |
+| 🇮🇹 Italy | 155 |
+| 🇯🇵 Japan | 106 |
+| 🇬🇧 United Kingdom | 101 |
 | 🇫🇷 France | 89 |
-| 🇨🇭 Switzerland | 86 |
+| 🇨🇭 Switzerland | 87 |
 | 🇨🇦 Canada | 76 |
-| 🇧🇪 Belgium | 50 |
-| 🇪🇸 Spain | 46 |
+| 🇧🇪 Belgium | 51 |
+| 🇪🇸 Spain | 47 |
 | 🇸🇬 Singapore | 34 |
 | 🇸🇪 Sweden | 20 |
 | 🇵🇱 Poland | 19 |
@@ -58,10 +58,9 @@
 | 🇱🇺 Luxembourg | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇲🇽 Mexico | 2 |
+| 🇳🇬 Nigeria | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
-| 🇨🇾 Cyprus | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇱🇻 Latvia | 1 |
 | 🇵🇪 Peru | 1 |
@@ -71,9 +70,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · XQKA | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 7X60 | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · VZER | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · DMVA | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · PV6T | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VZER | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 0PFD | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VAW2 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · W0ZM | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · SQWV | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

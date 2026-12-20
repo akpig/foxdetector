@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-19 23:09:12 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-20 05:11:50 UTC
 
-**Nút đạt yêu cầu** · 2632
+**Nút đạt yêu cầu** · 2643
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,17 +15,17 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1262 |
-| 🇳🇱 Hà Lan | 287 |
-| 🇩🇪 Đức | 161 |
-| 🇮🇹 Italy | 154 |
-| 🇯🇵 Nhật Bản | 104 |
-| 🇬🇧 Vương quốc Anh | 100 |
+| 🇺🇸 Hoa Kỳ | 1273 |
+| 🇳🇱 Hà Lan | 285 |
+| 🇩🇪 Đức | 156 |
+| 🇮🇹 Italy | 155 |
+| 🇯🇵 Nhật Bản | 106 |
+| 🇬🇧 Vương quốc Anh | 101 |
 | 🇫🇷 Pháp | 89 |
-| 🇨🇭 Thụy Sĩ | 86 |
+| 🇨🇭 Thụy Sĩ | 87 |
 | 🇨🇦 Canada | 76 |
-| 🇧🇪 Bỉ | 50 |
-| 🇪🇸 Tây Ban Nha | 46 |
+| 🇧🇪 Bỉ | 51 |
+| 🇪🇸 Tây Ban Nha | 47 |
 | 🇸🇬 Singapore | 34 |
 | 🇸🇪 Thụy Điển | 20 |
 | 🇵🇱 Ba Lan | 19 |
@@ -58,10 +58,9 @@
 | 🇱🇺 Luxembourg | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇲🇽 Mexico | 2 |
+| 🇳🇬 Nigeria | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
-| 🇨🇾 Síp | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇮🇪 Ireland | 1 |
 | 🇱🇻 Latvia | 1 |
 | 🇵🇪 Peru | 1 |
@@ -71,9 +70,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇳🇱 Hà Lan · XQKA | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 7X60 | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · VZER | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · DMVA | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · PV6T | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · VZER | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 0PFD | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · VAW2 | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · W0ZM | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · SQWV | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 
