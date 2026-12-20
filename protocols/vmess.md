@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-20 11:16:37 UTC
+**Latest completed test** · 2026-12-20 17:15:58 UTC
 
-**Passed nodes** · 1554
+**Passed nodes** · 1593
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,22 +15,22 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 723 |
-| 🇬🇧 United Kingdom | 96 |
-| 🇩🇪 Germany | 92 |
-| 🇯🇵 Japan | 68 |
-| 🇸🇬 Singapore | 67 |
-| 🇨🇦 Canada | 59 |
+| 🇺🇸 United States | 733 |
+| 🇬🇧 United Kingdom | 103 |
+| 🇩🇪 Germany | 96 |
+| 🇯🇵 Japan | 69 |
+| 🇸🇬 Singapore | 69 |
+| 🇨🇦 Canada | 63 |
+| 🇳🇱 Netherlands | 48 |
 | 🇫🇷 France | 47 |
-| 🇳🇱 Netherlands | 47 |
-| 🇭🇰 Hong Kong SAR China | 40 |
-| 🇧🇪 Belgium | 34 |
-| 🇰🇷 South Korea | 30 |
+| 🇭🇰 Hong Kong SAR China | 42 |
+| 🇧🇪 Belgium | 36 |
+| 🇰🇷 South Korea | 32 |
 | 🇸🇪 Sweden | 30 |
-| 🇰🇿 Kazakhstan | 21 |
+| 🇰🇿 Kazakhstan | 22 |
 | 🇪🇸 Spain | 20 |
+| 🇮🇳 India | 20 |
 | 🇮🇹 Italy | 20 |
-| 🇮🇳 India | 18 |
 | 🇵🇱 Poland | 16 |
 | 🇦🇹 Austria | 15 |
 | 🇨🇭 Switzerland | 14 |
@@ -39,8 +39,8 @@
 | 🇱🇺 Luxembourg | 7 |
 | 🇧🇷 Brazil | 6 |
 | 🇹🇼 Taiwan | 6 |
+| 🇲🇾 Malaysia | 5 |
 | 🇮🇸 Iceland | 4 |
-| 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇩🇰 Denmark | 3 |
 | 🇪🇪 Estonia | 3 |
@@ -73,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · PCFY | 🇫🇷 France | 10 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 4GEV | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · JX9D | 🇫🇷 France | 11 ms (🇫🇷 France) | 25/25 |
-| 🇫🇷 France · KH0E | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · KR2N | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · S9P3 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · QMDZ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AY7N | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇩🇪 Germany · 1DS1 | 🇩🇪 Germany | 11 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · 2ZFV | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

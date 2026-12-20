@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-20 11:16:37 UTC
+**Son testin tamamlanma zamanı** · 2026-12-20 17:15:58 UTC
 
-**Testi geçen düğümler** · 1554
+**Testi geçen düğümler** · 1593
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,22 +15,22 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 723 |
-| 🇬🇧 Birleşik Krallık | 96 |
-| 🇩🇪 Almanya | 92 |
-| 🇯🇵 Japonya | 68 |
-| 🇸🇬 Singapur | 67 |
-| 🇨🇦 Kanada | 59 |
+| 🇺🇸 Amerika Birleşik Devletleri | 733 |
+| 🇬🇧 Birleşik Krallık | 103 |
+| 🇩🇪 Almanya | 96 |
+| 🇯🇵 Japonya | 69 |
+| 🇸🇬 Singapur | 69 |
+| 🇨🇦 Kanada | 63 |
+| 🇳🇱 Hollanda | 48 |
 | 🇫🇷 Fransa | 47 |
-| 🇳🇱 Hollanda | 47 |
-| 🇭🇰 Çin Hong Kong ÖİB | 40 |
-| 🇧🇪 Belçika | 34 |
-| 🇰🇷 Güney Kore | 30 |
+| 🇭🇰 Çin Hong Kong ÖİB | 42 |
+| 🇧🇪 Belçika | 36 |
+| 🇰🇷 Güney Kore | 32 |
 | 🇸🇪 İsveç | 30 |
-| 🇰🇿 Kazakistan | 21 |
+| 🇰🇿 Kazakistan | 22 |
 | 🇪🇸 İspanya | 20 |
+| 🇮🇳 Hindistan | 20 |
 | 🇮🇹 İtalya | 20 |
-| 🇮🇳 Hindistan | 18 |
 | 🇵🇱 Polonya | 16 |
 | 🇦🇹 Avusturya | 15 |
 | 🇨🇭 İsviçre | 14 |
@@ -39,8 +39,8 @@
 | 🇱🇺 Lüksemburg | 7 |
 | 🇧🇷 Brezilya | 6 |
 | 🇹🇼 Tayvan | 6 |
+| 🇲🇾 Malezya | 5 |
 | 🇮🇸 İzlanda | 4 |
-| 🇲🇾 Malezya | 4 |
 | 🇳🇿 Yeni Zelanda | 4 |
 | 🇩🇰 Danimarka | 3 |
 | 🇪🇪 Estonya | 3 |
@@ -73,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · PCFY | 🇫🇷 Fransa | 10 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 4GEV | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · JX9D | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 25/25 |
-| 🇫🇷 Fransa · KH0E | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · KR2N | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · S9P3 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · QMDZ | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AY7N | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · 1DS1 | 🇩🇪 Almanya | 11 ms (🇫🇷 Fransa) | 20/20 |
+| 🇫🇷 Fransa · 2ZFV | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
 
