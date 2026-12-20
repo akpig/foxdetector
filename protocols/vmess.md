@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-20 17:15:58 UTC
+**Latest completed test** · 2026-12-20 23:18:57 UTC
 
-**Passed nodes** · 1593
+**Passed nodes** · 1654
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,48 +15,49 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 733 |
-| 🇬🇧 United Kingdom | 103 |
-| 🇩🇪 Germany | 96 |
-| 🇯🇵 Japan | 69 |
+| 🇺🇸 United States | 758 |
+| 🇩🇪 Germany | 101 |
+| 🇬🇧 United Kingdom | 93 |
+| 🇯🇵 Japan | 72 |
 | 🇸🇬 Singapore | 69 |
-| 🇨🇦 Canada | 63 |
-| 🇳🇱 Netherlands | 48 |
-| 🇫🇷 France | 47 |
-| 🇭🇰 Hong Kong SAR China | 42 |
-| 🇧🇪 Belgium | 36 |
-| 🇰🇷 South Korea | 32 |
-| 🇸🇪 Sweden | 30 |
-| 🇰🇿 Kazakhstan | 22 |
+| 🇨🇦 Canada | 64 |
+| 🇳🇱 Netherlands | 49 |
+| 🇫🇷 France | 48 |
+| 🇭🇰 Hong Kong SAR China | 47 |
+| 🇧🇪 Belgium | 41 |
+| 🇰🇷 South Korea | 33 |
+| 🇸🇪 Sweden | 32 |
+| 🇮🇹 Italy | 27 |
+| 🇰🇿 Kazakhstan | 23 |
+| 🇮🇳 India | 22 |
 | 🇪🇸 Spain | 20 |
-| 🇮🇳 India | 20 |
-| 🇮🇹 Italy | 20 |
-| 🇵🇱 Poland | 16 |
-| 🇦🇹 Austria | 15 |
-| 🇨🇭 Switzerland | 14 |
-| 🇳🇴 Norway | 9 |
-| 🇫🇮 Finland | 7 |
+| 🇦🇹 Austria | 17 |
+| 🇵🇱 Poland | 17 |
+| 🇨🇭 Switzerland | 16 |
+| 🇳🇴 Norway | 10 |
+| 🇫🇮 Finland | 8 |
 | 🇱🇺 Luxembourg | 7 |
 | 🇧🇷 Brazil | 6 |
-| 🇹🇼 Taiwan | 6 |
+| 🇸🇰 Slovakia | 6 |
 | 🇲🇾 Malaysia | 5 |
-| 🇮🇸 Iceland | 4 |
+| 🇩🇰 Denmark | 4 |
 | 🇳🇿 New Zealand | 4 |
-| 🇩🇰 Denmark | 3 |
+| 🇵🇹 Portugal | 4 |
+| 🇹🇼 Taiwan | 4 |
+| 🇧🇬 Bulgaria | 3 |
 | 🇪🇪 Estonia | 3 |
 | 🇮🇪 Ireland | 3 |
 | 🇮🇱 Israel | 3 |
+| 🇮🇸 Iceland | 3 |
 | 🇲🇽 Mexico | 3 |
-| 🇵🇹 Portugal | 3 |
 | 🇷🇴 Romania | 3 |
-| 🇸🇰 Slovakia | 3 |
 | 🇹🇷 Turkey | 3 |
 | 🇿🇦 South Africa | 3 |
-| 🇧🇬 Bulgaria | 2 |
+| 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇭🇺 Hungary | 2 |
 | 🇵🇭 Philippines | 2 |
-| 🇦🇺 Australia | 1 |
+| 🇦🇷 Argentina | 1 |
 | 🇨🇳 China | 1 |
 | 🇨🇿 Czechia | 1 |
 | 🇬🇷 Greece | 1 |
@@ -73,9 +74,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · S9P3 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · QMDZ | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AY7N | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 1DS1 | 🇩🇪 Germany | 11 ms (🇫🇷 France) | 20/20 |
-| 🇫🇷 France · 2ZFV | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2CPB | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · Z7J3 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · MSV7 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 4GEV | 🇫🇷 France | 13 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · FDBA | 🇫🇷 France | 13 ms (🇫🇷 France) | 28/28 |
 

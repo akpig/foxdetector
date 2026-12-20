@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-20 17:15:58 UTC
+**Latest completed test** · 2026-12-20 23:18:57 UTC
 
-**Passed nodes** · 2746
+**Passed nodes** · 2766
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,65 +15,63 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1343 |
-| 🇳🇱 Netherlands | 283 |
+| 🇺🇸 United States | 1342 |
+| 🇳🇱 Netherlands | 290 |
 | 🇮🇹 Italy | 168 |
-| 🇩🇪 Germany | 146 |
-| 🇯🇵 Japan | 107 |
+| 🇩🇪 Germany | 150 |
+| 🇯🇵 Japan | 109 |
 | 🇬🇧 United Kingdom | 103 |
-| 🇫🇷 France | 91 |
+| 🇫🇷 France | 93 |
 | 🇨🇭 Switzerland | 88 |
 | 🇨🇦 Canada | 85 |
-| 🇧🇪 Belgium | 51 |
-| 🇪🇸 Spain | 50 |
-| 🇸🇬 Singapore | 35 |
-| 🇸🇪 Sweden | 22 |
+| 🇧🇪 Belgium | 53 |
+| 🇪🇸 Spain | 53 |
+| 🇸🇬 Singapore | 36 |
+| 🇸🇪 Sweden | 23 |
 | 🇵🇱 Poland | 19 |
 | 🇦🇹 Austria | 12 |
-| 🇧🇬 Bulgaria | 10 |
-| 🇱🇹 Lithuania | 10 |
-| 🇰🇷 South Korea | 8 |
+| 🇧🇬 Bulgaria | 11 |
+| 🇰🇷 South Korea | 9 |
+| 🇱🇹 Lithuania | 9 |
+| 🇭🇰 Hong Kong SAR China | 8 |
 | 🇺🇦 Ukraine | 8 |
-| 🇭🇰 Hong Kong SAR China | 7 |
-| 🇱🇻 Latvia | 7 |
 | 🇹🇼 Taiwan | 7 |
 | 🇿🇦 South Africa | 7 |
 | 🇲🇾 Malaysia | 6 |
 | 🇳🇴 Norway | 5 |
-| 🇵🇹 Portugal | 5 |
 | 🇧🇷 Brazil | 4 |
 | 🇪🇪 Estonia | 4 |
-| 🇮🇱 Israel | 4 |
+| 🇫🇮 Finland | 4 |
+| 🇮🇳 India | 4 |
 | 🇮🇸 Iceland | 4 |
 | 🇲🇽 Mexico | 4 |
+| 🇵🇹 Portugal | 4 |
+| 🇷🇴 Romania | 4 |
 | 🇸🇰 Slovakia | 4 |
+| 🇹🇷 Turkey | 4 |
 | 🇻🇳 Vietnam | 4 |
 | 🇦🇷 Argentina | 3 |
-| 🇮🇳 India | 3 |
+| 🇮🇱 Israel | 3 |
+| 🇲🇩 Moldova | 3 |
 | 🇳🇿 New Zealand | 3 |
-| 🇷🇴 Romania | 3 |
-| 🇹🇷 Turkey | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇿 Czechia | 2 |
-| 🇫🇮 Finland | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇱🇺 Luxembourg | 2 |
-| 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
+| 🇵🇪 Peru | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇮🇪 Ireland | 1 |
-| 🇯🇲 Jamaica | 1 |
-| 🇵🇪 Peru | 1 |
 | 🇵🇰 Pakistan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇲🇩 Moldova · EK27 | 🇲🇩 Moldova | 11 ms (🇫🇷 France) | 21/21 |
-| 🇺🇸 United States · 2MJN | 🇺🇸 United States | 12 ms (🇫🇷 France) | 21/21 |
-| 🇩🇪 Germany · DDBF | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 27/27 |
-| 🇬🇧 United Kingdom · 8HXP | 🇬🇧 United Kingdom | 13 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · 1R5B | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · VZER | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · KMHP | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · SKF6 | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · 2MJN | 🇺🇸 United States | 12 ms (🇫🇷 France) | 22/22 |
+| 🇳🇱 Netherlands · 2D7F | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

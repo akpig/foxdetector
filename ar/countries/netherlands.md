@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-20 17:15:58 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-20 23:18:57 UTC
 
-**العُقد التي اجتازت الاختبار** · 497
+**العُقد التي اجتازت الاختبار** · 496
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| Shadowsocks | 283 |
-| VLESS | 154 |
-| VMess | 48 |
-| Hysteria2 | 12 |
+| Shadowsocks | 290 |
+| VLESS | 144 |
+| VMess | 49 |
+| Hysteria2 | 13 |
 
 ## عينة من العقد التي نجحت في الاختبار
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇳🇱 هولندا · Q0A3 | VLESS | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇳🇱 هولندا · YGJP | VLESS | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇳🇱 هولندا · QHGH | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇳🇱 هولندا · 4W5E | VMess | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇳🇱 هولندا · S1S3 | Hysteria2 | 14 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇳🇱 هولندا · KMHP | Shadowsocks | 12 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇳🇱 هولندا · SKF6 | Shadowsocks | 12 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇳🇱 هولندا · H1XJ | VLESS | 12 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇳🇱 هولندا · 2D7F | Shadowsocks | 12 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇳🇱 هولندا · CJDF | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
 
