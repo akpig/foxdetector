@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-21 11:21:37 UTC
+**Latest completed test** · 2026-12-21 17:22:21 UTC
 
-**Passed nodes** · 2792
+**Passed nodes** · 2811
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,42 +15,42 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1356 |
-| 🇳🇱 Netherlands | 300 |
-| 🇮🇹 Italy | 168 |
-| 🇩🇪 Germany | 151 |
-| 🇯🇵 Japan | 107 |
-| 🇬🇧 United Kingdom | 103 |
-| 🇫🇷 France | 93 |
-| 🇨🇭 Switzerland | 88 |
-| 🇨🇦 Canada | 85 |
+| 🇺🇸 United States | 1374 |
+| 🇳🇱 Netherlands | 289 |
+| 🇮🇹 Italy | 173 |
+| 🇩🇪 Germany | 145 |
+| 🇯🇵 Japan | 108 |
+| 🇬🇧 United Kingdom | 107 |
+| 🇫🇷 France | 94 |
+| 🇨🇭 Switzerland | 90 |
+| 🇨🇦 Canada | 86 |
 | 🇧🇪 Belgium | 53 |
 | 🇪🇸 Spain | 52 |
-| 🇸🇬 Singapore | 36 |
+| 🇸🇬 Singapore | 37 |
 | 🇸🇪 Sweden | 25 |
 | 🇵🇱 Poland | 19 |
 | 🇦🇹 Austria | 12 |
 | 🇧🇬 Bulgaria | 11 |
-| 🇰🇷 South Korea | 10 |
 | 🇱🇹 Lithuania | 9 |
+| 🇰🇷 South Korea | 8 |
 | 🇺🇦 Ukraine | 8 |
+| 🇲🇽 Mexico | 7 |
 | 🇹🇼 Taiwan | 7 |
 | 🇿🇦 South Africa | 7 |
 | 🇭🇰 Hong Kong SAR China | 6 |
 | 🇲🇾 Malaysia | 6 |
+| 🇪🇪 Estonia | 5 |
 | 🇮🇳 India | 5 |
 | 🇳🇴 Norway | 5 |
+| 🇻🇳 Vietnam | 5 |
 | 🇧🇷 Brazil | 4 |
-| 🇪🇪 Estonia | 4 |
-| 🇫🇮 Finland | 4 |
 | 🇮🇸 Iceland | 4 |
-| 🇲🇽 Mexico | 4 |
 | 🇵🇹 Portugal | 4 |
 | 🇷🇴 Romania | 4 |
 | 🇸🇰 Slovakia | 4 |
 | 🇹🇷 Turkey | 4 |
-| 🇻🇳 Vietnam | 4 |
 | 🇦🇷 Argentina | 3 |
+| 🇫🇮 Finland | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇲🇩 Moldova | 3 |
 | 🇳🇿 New Zealand | 3 |
@@ -58,22 +58,22 @@
 | 🇨🇿 Czechia | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
-| 🇨🇾 Cyprus | 1 |
 | 🇮🇪 Ireland | 1 |
-| 🇱🇻 Latvia | 1 |
 | 🇵🇰 Pakistan | 1 |
+| 🇹🇭 Thailand | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇳🇱 Netherlands · C9ZB | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 8AXN | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
-| 🇲🇩 Moldova · MBXE | 🇲🇩 Moldova | 12 ms (🇫🇷 France) | 21/21 |
-| 🇩🇪 Germany · DDBF | 🇩🇪 Germany | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · GNTB | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇲🇩 Moldova · EK27 | 🇲🇩 Moldova | 13 ms (🇫🇷 France) | 25/25 |
+| 🇳🇱 Netherlands · G40G | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · SQWV | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 18GQ | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · PV6T | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
 

@@ -13,10 +13,10 @@
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2026-12-21 11:21:37 UTC
+**最近完成檢測** · 2026-12-21 17:22:21 UTC
 
-**通過節點** · 6470  
-**出口位置** · 68  
+**通過節點** · 6259  
+**出口位置** · 66  
 **通訊協定** · 7  
 **推薦節點** · 500
 
@@ -24,11 +24,11 @@
 
 | 排名 | 節點 | 出口位置 | 通訊協定 | 觀測點延遲 | 連續通過 | 近期通過紀錄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2 | 🇨🇿 捷克 · S81F | 🇨🇿 捷克 | Shadowsocks | 19 ms (🇫🇷 法國) | 20 | 24/24 |
-| 3 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 83 ms (🇫🇷 法國) | 20 | 28/28 |
-| 4 | 🇺🇸 美國 · DQ22 | 🇺🇸 美國 | Shadowsocks | 113 ms (🇫🇷 法國) | 20 | 28/28 |
-| 5 | 🇩🇪 德國 · GYMB | 🇩🇪 德國 | Shadowsocks | 15 ms (🇫🇷 法國) | 20 | 28/28 |
-| 6 | 🇳🇱 荷蘭 · PXST | 🇳🇱 荷蘭 | Shadowsocks | 18 ms (🇫🇷 法國) | 20 | 28/28 |
+| 1 | 🇫🇷 法國 · MSM1 | 🇫🇷 法國 | Hysteria2 | 6 ms (🇫🇷 法國) | 20 | 28/28 |
+| 2 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 86 ms (🇫🇷 法國) | 20 | 28/28 |
+| 3 | 🇺🇸 美國 · DQ22 | 🇺🇸 美國 | Shadowsocks | 114 ms (🇫🇷 法國) | 20 | 28/28 |
+| 4 | 🇩🇪 德國 · GYMB | 🇩🇪 德國 | Shadowsocks | 15 ms (🇫🇷 法國) | 20 | 28/28 |
+| 5 | 🇳🇱 荷蘭 · PXST | 🇳🇱 荷蘭 | Shadowsocks | 19 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 
