@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-21 17:22:21 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-21 23:24:17 UTC
 
-**Nút đạt yêu cầu** · 2811
+**Nút đạt yêu cầu** · 2871
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 1374 |
-| 🇳🇱 Hà Lan | 289 |
-| 🇮🇹 Italy | 173 |
-| 🇩🇪 Đức | 145 |
+| 🇺🇸 Hoa Kỳ | 1406 |
+| 🇳🇱 Hà Lan | 290 |
+| 🇮🇹 Italy | 174 |
+| 🇩🇪 Đức | 156 |
+| 🇬🇧 Vương quốc Anh | 119 |
 | 🇯🇵 Nhật Bản | 108 |
-| 🇬🇧 Vương quốc Anh | 107 |
-| 🇫🇷 Pháp | 94 |
 | 🇨🇭 Thụy Sĩ | 90 |
-| 🇨🇦 Canada | 86 |
+| 🇫🇷 Pháp | 89 |
+| 🇨🇦 Canada | 87 |
+| 🇪🇸 Tây Ban Nha | 54 |
 | 🇧🇪 Bỉ | 53 |
-| 🇪🇸 Tây Ban Nha | 52 |
-| 🇸🇬 Singapore | 37 |
+| 🇸🇬 Singapore | 38 |
 | 🇸🇪 Thụy Điển | 25 |
 | 🇵🇱 Ba Lan | 19 |
 | 🇦🇹 Áo | 12 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Litva | 9 |
-| 🇰🇷 Hàn Quốc | 8 |
+| 🇧🇬 Bulgaria | 12 |
+| 🇰🇷 Hàn Quốc | 10 |
+| 🇱🇹 Litva | 8 |
 | 🇺🇦 Ukraina | 8 |
 | 🇲🇽 Mexico | 7 |
 | 🇹🇼 Đài Loan | 7 |
@@ -54,26 +54,28 @@
 | 🇮🇱 Israel | 3 |
 | 🇲🇩 Moldova | 3 |
 | 🇳🇿 New Zealand | 3 |
+| 🇵🇪 Peru | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇿 Séc | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇱🇺 Luxembourg | 2 |
-| 🇱🇻 Latvia | 2 |
 | 🇳🇬 Nigeria | 2 |
-| 🇵🇪 Peru | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
+| 🇨🇾 Síp | 1 |
 | 🇮🇪 Ireland | 1 |
+| 🇵🇭 Philippines | 1 |
 | 🇵🇰 Pakistan | 1 |
+| 🇵🇷 Puerto Rico | 1 |
 | 🇹🇭 Thái Lan | 1 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇲🇩 Moldova · EK27 | 🇲🇩 Moldova | 13 ms (🇫🇷 Pháp) | 25/25 |
-| 🇳🇱 Hà Lan · G40G | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · SQWV | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 18GQ | 🇳🇱 Hà Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · PV6T | 🇳🇱 Hà Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇲🇩 Moldova · MBXE | 🇲🇩 Moldova | 11 ms (🇫🇷 Pháp) | 23/23 |
+| 🇳🇱 Hà Lan · MHXB | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · PV6T | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 0RNP | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · 62TE | 🇳🇱 Hà Lan | 12 ms (🇫🇷 Pháp) | 28/28 |
 

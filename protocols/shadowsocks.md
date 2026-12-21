@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-21 17:22:21 UTC
+**Latest completed test** · 2026-12-21 23:24:17 UTC
 
-**Passed nodes** · 2811
+**Passed nodes** · 2871
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1374 |
-| 🇳🇱 Netherlands | 289 |
-| 🇮🇹 Italy | 173 |
-| 🇩🇪 Germany | 145 |
+| 🇺🇸 United States | 1406 |
+| 🇳🇱 Netherlands | 290 |
+| 🇮🇹 Italy | 174 |
+| 🇩🇪 Germany | 156 |
+| 🇬🇧 United Kingdom | 119 |
 | 🇯🇵 Japan | 108 |
-| 🇬🇧 United Kingdom | 107 |
-| 🇫🇷 France | 94 |
 | 🇨🇭 Switzerland | 90 |
-| 🇨🇦 Canada | 86 |
+| 🇫🇷 France | 89 |
+| 🇨🇦 Canada | 87 |
+| 🇪🇸 Spain | 54 |
 | 🇧🇪 Belgium | 53 |
-| 🇪🇸 Spain | 52 |
-| 🇸🇬 Singapore | 37 |
+| 🇸🇬 Singapore | 38 |
 | 🇸🇪 Sweden | 25 |
 | 🇵🇱 Poland | 19 |
 | 🇦🇹 Austria | 12 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Lithuania | 9 |
-| 🇰🇷 South Korea | 8 |
+| 🇧🇬 Bulgaria | 12 |
+| 🇰🇷 South Korea | 10 |
+| 🇱🇹 Lithuania | 8 |
 | 🇺🇦 Ukraine | 8 |
 | 🇲🇽 Mexico | 7 |
 | 🇹🇼 Taiwan | 7 |
@@ -54,26 +54,28 @@
 | 🇮🇱 Israel | 3 |
 | 🇲🇩 Moldova | 3 |
 | 🇳🇿 New Zealand | 3 |
+| 🇵🇪 Peru | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇿 Czechia | 2 |
 | 🇭🇷 Croatia | 2 |
 | 🇱🇺 Luxembourg | 2 |
-| 🇱🇻 Latvia | 2 |
 | 🇳🇬 Nigeria | 2 |
-| 🇵🇪 Peru | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇨🇴 Colombia | 1 |
+| 🇨🇾 Cyprus | 1 |
 | 🇮🇪 Ireland | 1 |
+| 🇵🇭 Philippines | 1 |
 | 🇵🇰 Pakistan | 1 |
+| 🇵🇷 Puerto Rico | 1 |
 | 🇹🇭 Thailand | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇲🇩 Moldova · EK27 | 🇲🇩 Moldova | 13 ms (🇫🇷 France) | 25/25 |
-| 🇳🇱 Netherlands · G40G | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · SQWV | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · 18GQ | 🇳🇱 Netherlands | 13 ms (🇫🇷 France) | 28/28 |
-| 🇳🇱 Netherlands · PV6T | 🇳🇱 Netherlands | 14 ms (🇫🇷 France) | 28/28 |
+| 🇲🇩 Moldova · MBXE | 🇲🇩 Moldova | 11 ms (🇫🇷 France) | 23/23 |
+| 🇳🇱 Netherlands · MHXB | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · PV6T | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 0RNP | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
+| 🇳🇱 Netherlands · 62TE | 🇳🇱 Netherlands | 12 ms (🇫🇷 France) | 28/28 |
 

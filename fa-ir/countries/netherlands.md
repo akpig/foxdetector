@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-21 17:22:21 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-21 23:24:17 UTC
 
-**گره‌های موفق در آزمایش** · 517
+**گره‌های موفق در آزمایش** · 523
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| Shadowsocks | 289 |
-| VLESS | 163 |
+| Shadowsocks | 290 |
+| VLESS | 167 |
 | VMess | 54 |
-| Hysteria2 | 11 |
+| Hysteria2 | 12 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇳🇱 هلند · 06WW | VLESS | 11 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇳🇱 هلند · YRJP | VLESS | 13 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇳🇱 هلند · YKNR | VMess | 13 ms (🇫🇷 فرانسه) | 25/25 |
-| 🇳🇱 هلند · G40G | Shadowsocks | 13 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇳🇱 هلند · SQWV | Shadowsocks | 13 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇳🇱 هلند · MHXB | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇳🇱 هلند · PV6T | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇳🇱 هلند · 0RNP | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇳🇱 هلند · 62TE | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇳🇱 هلند · 9MNW | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
 
