@@ -13,10 +13,10 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2026-12-22 23:29:18 UTC
+**Son testin tamamlanma zamanı** · 2026-12-23 05:33:51 UTC
 
-**Testi geçen düğümler** · 4644  
-**Çıkış konumları** · 64  
+**Testi geçen düğümler** · 5691  
+**Çıkış konumları** · 67  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500
 
@@ -24,11 +24,11 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇮 Finlandiya · ZBYA | 🇫🇮 Finlandiya | Shadowsocks | 41 ms (🇫🇷 Fransa) | 20 | 24/24 |
-| 2 | 🇨🇦 Kanada · YWAX | 🇨🇦 Kanada | Shadowsocks | 95 ms (🇫🇷 Fransa) | 20 | 20/20 |
-| 6 | 🇧🇪 Belçika · TKMK | 🇧🇪 Belçika | Shadowsocks | 19 ms (🇫🇷 Fransa) | 20 | 22/22 |
-| 7 | 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | Shadowsocks | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 8 | 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | Shadowsocks | 6 ms (🇫🇷 Fransa) | 20 | 20/20 |
+| 2 | 🇧🇷 Brezilya · 12PC | 🇧🇷 Brezilya | Shadowsocks | 199 ms (🇫🇷 Fransa) | 20 | 22/22 |
+| 3 | 🇨🇦 Kanada · YWAX | 🇨🇦 Kanada | Shadowsocks | 94 ms (🇫🇷 Fransa) | 20 | 21/21 |
+| 5 | 🇫🇮 Finlandiya · TFXT | 🇫🇮 Finlandiya | Shadowsocks | 41 ms (🇫🇷 Fransa) | 20 | 25/25 |
+| 6 | 🇩🇪 Almanya · GYMB | 🇩🇪 Almanya | Shadowsocks | 14 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 7 | 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | Shadowsocks | 4 ms (🇫🇷 Fransa) | 20 | 21/21 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 

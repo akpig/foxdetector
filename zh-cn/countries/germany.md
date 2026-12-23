@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-22 23:29:18 UTC
+**最近检测完成** · 2026-12-23 05:33:51 UTC
 
-**通过节点** · 302
+**通过节点** · 504
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,10 +15,10 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VLESS | 144 |
-| Shadowsocks | 85 |
-| VMess | 64 |
-| Trojan | 4 |
+| VLESS | 335 |
+| Shadowsocks | 78 |
+| VMess | 68 |
+| Trojan | 18 |
 | Hysteria2 | 3 |
 | AnyTLS | 2 |
 
@@ -26,9 +26,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇩🇪 德国 · A7PA | VMess | 13 ms (🇫🇷 法国) | 24/24 |
-| 🇩🇪 德国 · 1DS1 | VMess | 13 ms (🇫🇷 法国) | 28/28 |
+| 🇩🇪 德国 · R3FK | VLESS | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇩🇪 德国 · JNWS | VMess | 12 ms (🇫🇷 法国) | 27/27 |
+| 🇩🇪 德国 · CKZ1 | VMess | 13 ms (🇫🇷 法国) | 25/25 |
+| 🇩🇪 德国 · 3C9F | Shadowsocks | 13 ms (🇫🇷 法国) | 24/24 |
 | 🇩🇪 德国 · GYMB | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
-| 🇩🇪 德国 · 4WVS | VMess | 14 ms (🇫🇷 法国) | 28/28 |
-| 🇩🇪 德国 · SR4Z | VMess | 14 ms (🇫🇷 法国) | 21/21 |
 
