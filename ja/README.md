@@ -13,9 +13,9 @@ FoxDetector は公開されているプロキシノードを Xray と sing-box �
 
 ## 最新の検証データ
 
-**直近の検証完了時刻** · 2026-12-22 17:27:02 UTC
+**直近の検証完了時刻** · 2026-12-22 23:29:18 UTC
 
-**検証に合格したノード** · 4620  
+**検証に合格したノード** · 4644  
 **出口拠点** · 64  
 **プロトコル** · 7  
 **推奨ノード** · 500
@@ -24,11 +24,11 @@ FoxDetector は公開されているプロキシノードを Xray と sing-box �
 
 | 順位 | ノード | 出口拠点 | プロトコル | 遅延と測定地点 | 連続合格回数 | 直近の検証結果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇮 フィンランド · ZBYA | 🇫🇮 フィンランド | Shadowsocks | 41 ms (🇫🇷 フランス) | 20 | 23/23 |
-| 2 | 🇮🇸 アイスランド · A7YE | 🇮🇸 アイスランド | Shadowsocks | 14 ms (🇫🇷 フランス) | 20 | 22/22 |
-| 5 | 🇩🇪 ドイツ · 39JM | 🇩🇪 ドイツ | Shadowsocks | 17 ms (🇫🇷 フランス) | 20 | 24/24 |
-| 7 | 🇨🇭 スイス · AAHH | 🇨🇭 スイス | Shadowsocks | 22 ms (🇫🇷 フランス) | 20 | 26/26 |
-| 8 | 🇧🇪 ベルギー · TKMK | 🇧🇪 ベルギー | Shadowsocks | 19 ms (🇫🇷 フランス) | 20 | 21/21 |
+| 1 | 🇫🇮 フィンランド · ZBYA | 🇫🇮 フィンランド | Shadowsocks | 41 ms (🇫🇷 フランス) | 20 | 24/24 |
+| 2 | 🇨🇦 カナダ · YWAX | 🇨🇦 カナダ | Shadowsocks | 95 ms (🇫🇷 フランス) | 20 | 20/20 |
+| 6 | 🇧🇪 ベルギー · TKMK | 🇧🇪 ベルギー | Shadowsocks | 19 ms (🇫🇷 フランス) | 20 | 22/22 |
+| 7 | 🇩🇪 ドイツ · GYMB | 🇩🇪 ドイツ | Shadowsocks | 14 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 8 | 🇫🇷 フランス · WXSC | 🇫🇷 フランス | Shadowsocks | 6 ms (🇫🇷 フランス) | 20 | 20/20 |
 
 [全ランキングとインポート方法を見る](https://www.foxdetector.com/ja/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [ランキングのプレビューを見る](top500.md)
 
