@@ -13,10 +13,10 @@
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2026-12-23 11:52:01 UTC
+**最近完成檢測** · 2026-12-23 17:54:23 UTC
 
-**通過節點** · 4793  
-**出口位置** · 66  
+**通過節點** · 4811  
+**出口位置** · 67  
 **通訊協定** · 7  
 **推薦節點** · 500
 
@@ -24,11 +24,11 @@
 
 | 排名 | 節點 | 出口位置 | 通訊協定 | 觀測點延遲 | 連續通過 | 近期通過紀錄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇮 芬蘭 · ZBYA | 🇫🇮 芬蘭 | Shadowsocks | 42 ms (🇫🇷 法國) | 20 | 26/26 |
-| 2 | 🇧🇷 巴西 · 12PC | 🇧🇷 巴西 | Shadowsocks | 197 ms (🇫🇷 法國) | 20 | 23/23 |
-| 3 | 🇨🇦 加拿大 · C9T8 | 🇨🇦 加拿大 | Shadowsocks | 94 ms (🇫🇷 法國) | 20 | 20/20 |
-| 4 | 🇫🇷 法國 · JXXK | 🇫🇷 法國 | Shadowsocks | 3 ms (🇫🇷 法國) | 20 | 20/20 |
-| 5 | 🇲🇩 摩爾多瓦 · MBXE | 🇲🇩 摩爾多瓦 | Shadowsocks | 12 ms (🇫🇷 法國) | 20 | 28/28 |
+| 2 | 🇨🇦 加拿大 · YWAX | 🇨🇦 加拿大 | Shadowsocks | 94 ms (🇫🇷 法國) | 20 | 23/23 |
+| 3 | 🇨🇦 加拿大 · C9T8 | 🇨🇦 加拿大 | Shadowsocks | 97 ms (🇫🇷 法國) | 20 | 21/21 |
+| 4 | 🇫🇷 法國 · JXXK | 🇫🇷 法國 | Shadowsocks | 7 ms (🇫🇷 法國) | 20 | 21/21 |
+| 5 | 🇫🇮 芬蘭 · TFXT | 🇫🇮 芬蘭 | Shadowsocks | 41 ms (🇫🇷 法國) | 20 | 27/27 |
+| 6 | 🇱🇹 立陶宛 · FRG2 | 🇱🇹 立陶宛 | Shadowsocks | 46 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 

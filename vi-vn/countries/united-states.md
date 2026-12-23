@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-23 11:52:01 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-23 17:54:23 UTC
 
-**Nút đạt yêu cầu** · 2086
+**Nút đạt yêu cầu** · 2119
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| Shadowsocks | 873 |
-| VMess | 665 |
-| VLESS | 515 |
+| Shadowsocks | 894 |
+| VMess | 679 |
+| VLESS | 513 |
 | Hysteria2 | 12 |
 | AnyTLS | 9 |
 | Trojan | 8 |
@@ -27,9 +27,9 @@
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇺🇸 Hoa Kỳ · 492E | Shadowsocks | 13 ms (🇫🇷 Pháp) | 22/22 |
-| 🇺🇸 Hoa Kỳ · FFW8 | VMess | 15 ms (🇫🇷 Pháp) | 22/22 |
-| 🇺🇸 Hoa Kỳ · TJVC | VMess | 15 ms (🇫🇷 Pháp) | 24/24 |
-| 🇺🇸 Hoa Kỳ · JBAM | VLESS | 16 ms (🇫🇷 Pháp) | 21/21 |
-| 🇺🇸 Hoa Kỳ · X7WM | VMess | 17 ms (🇫🇷 Pháp) | 21/21 |
+| 🇺🇸 Hoa Kỳ · 0S28 | Shadowsocks | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · 0APC | VMess | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · 3VHH | Shadowsocks | 15 ms (🇫🇷 Pháp) | 21/21 |
+| 🇺🇸 Hoa Kỳ · SXE2 | VMess | 15 ms (🇫🇷 Pháp) | 25/25 |
+| 🇺🇸 Hoa Kỳ · DERP | VMess | 15 ms (🇫🇷 Pháp) | 28/28 |
 
