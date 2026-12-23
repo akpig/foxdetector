@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-23 05:33:51 UTC
+**Latest completed test** · 2026-12-23 11:52:01 UTC
 
-**Passed nodes** · 1673
+**Passed nodes** · 1691
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,26 +15,26 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 862 |
+| 🇺🇸 United States | 873 |
 | 🇳🇱 Netherlands | 100 |
-| 🇯🇵 Japan | 91 |
-| 🇬🇧 United Kingdom | 86 |
-| 🇩🇪 Germany | 78 |
-| 🇫🇷 France | 69 |
+| 🇯🇵 Japan | 89 |
+| 🇬🇧 United Kingdom | 87 |
+| 🇩🇪 Germany | 85 |
+| 🇫🇷 France | 70 |
 | 🇨🇭 Switzerland | 54 |
+| 🇮🇹 Italy | 41 |
 | 🇪🇸 Spain | 40 |
-| 🇮🇹 Italy | 40 |
 | 🇨🇦 Canada | 36 |
 | 🇧🇪 Belgium | 26 |
 | 🇸🇬 Singapore | 24 |
-| 🇸🇪 Sweden | 17 |
+| 🇸🇪 Sweden | 18 |
 | 🇵🇱 Poland | 15 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇰🇷 South Korea | 11 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
 | 🇦🇹 Austria | 9 |
-| 🇭🇰 Hong Kong SAR China | 5 |
-| 🇲🇽 Mexico | 5 |
+| 🇰🇷 South Korea | 7 |
+| 🇭🇰 Hong Kong SAR China | 6 |
+| 🇲🇽 Mexico | 6 |
 | 🇧🇷 Brazil | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇳 India | 4 |
@@ -56,6 +56,7 @@
 | 🇦🇱 Albania | 2 |
 | 🇨🇿 Czechia | 2 |
 | 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Norway | 2 |
 | 🇳🇿 New Zealand | 2 |
@@ -63,7 +64,6 @@
 | 🇹🇼 Taiwan | 2 |
 | 🇨🇴 Colombia | 1 |
 | 🇮🇪 Ireland | 1 |
-| 🇱🇻 Latvia | 1 |
 | 🇵🇭 Philippines | 1 |
 | 🇵🇷 Puerto Rico | 1 |
 | 🇹🇭 Thailand | 1 |
@@ -72,9 +72,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · WXSC | 🇫🇷 France | 5 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · 0SV2 | 🇫🇷 France | 5 ms (🇫🇷 France) | 20/20 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 8 ms (🇫🇷 France) | 22/22 |
-| 🇫🇷 France · YYQ2 | 🇫🇷 France | 9 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · JXXK | 🇫🇷 France | 3 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · WXSC | 🇫🇷 France | 4 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · ZBA3 | 🇫🇷 France | 5 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · 8REG | 🇫🇷 France | 6 ms (🇫🇷 France) | 20/20 |
+| 🇫🇷 France · AAHF | 🇫🇷 France | 7 ms (🇫🇷 France) | 22/22 |
 

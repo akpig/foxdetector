@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-23 05:33:51 UTC
+**زمان پایان آخرین آزمایش** · 2026-12-23 11:52:01 UTC
 
-**گره‌های موفق در آزمایش** · 504
+**گره‌های موفق در آزمایش** · 317
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,19 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| VLESS | 335 |
-| Shadowsocks | 78 |
-| VMess | 68 |
-| Trojan | 18 |
-| Hysteria2 | 3 |
+| VLESS | 160 |
+| Shadowsocks | 85 |
+| VMess | 66 |
+| Hysteria2 | 4 |
 | AnyTLS | 2 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇩🇪 آلمان · R3FK | VLESS | 12 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇩🇪 آلمان · JNWS | VMess | 12 ms (🇫🇷 فرانسه) | 27/27 |
-| 🇩🇪 آلمان · CKZ1 | VMess | 13 ms (🇫🇷 فرانسه) | 25/25 |
-| 🇩🇪 آلمان · 3C9F | Shadowsocks | 13 ms (🇫🇷 فرانسه) | 24/24 |
-| 🇩🇪 آلمان · GYMB | Shadowsocks | 14 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇩🇪 آلمان · R5D7 | Shadowsocks | 14 ms (🇫🇷 فرانسه) | 20/20 |
+| 🇩🇪 آلمان · A9W9 | Shadowsocks | 15 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇩🇪 آلمان · 3C9F | Shadowsocks | 15 ms (🇫🇷 فرانسه) | 25/25 |
+| 🇩🇪 آلمان · KCBM | VMess | 15 ms (🇫🇷 فرانسه) | 22/22 |
+| 🇩🇪 آلمان · 26DD | VMess | 16 ms (🇫🇷 فرانسه) | 27/27 |
 
