@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-23 17:54:23 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-24 00:04:07 UTC
 
-**Nút đạt yêu cầu** · 1596
+**Nút đạt yêu cầu** · 1675
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,51 +15,50 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 513 |
-| 🇳🇱 Hà Lan | 152 |
-| 🇩🇪 Đức | 144 |
-| 🇫🇷 Pháp | 103 |
-| 🇨🇿 Séc | 69 |
-| 🇬🇧 Vương quốc Anh | 68 |
-| 🇯🇵 Nhật Bản | 55 |
-| 🇵🇱 Ba Lan | 44 |
-| 🇸🇬 Singapore | 43 |
-| 🇨🇦 Canada | 39 |
-| 🇮🇹 Italy | 35 |
-| 🇸🇪 Thụy Điển | 35 |
+| 🇺🇸 Hoa Kỳ | 534 |
+| 🇩🇪 Đức | 159 |
+| 🇳🇱 Hà Lan | 154 |
+| 🇫🇷 Pháp | 101 |
+| 🇬🇧 Vương quốc Anh | 77 |
+| 🇨🇿 Séc | 70 |
+| 🇯🇵 Nhật Bản | 70 |
+| 🇵🇱 Ba Lan | 47 |
+| 🇨🇦 Canada | 45 |
+| 🇸🇬 Singapore | 44 |
+| 🇮🇹 Italy | 36 |
+| 🇸🇪 Thụy Điển | 36 |
 | 🇧🇪 Bỉ | 34 |
 | 🇨🇭 Thụy Sĩ | 23 |
-| 🇪🇸 Tây Ban Nha | 23 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 19 |
-| 🇫🇮 Phần Lan | 17 |
-| 🇮🇱 Israel | 16 |
-| 🇰🇷 Hàn Quốc | 14 |
-| 🇦🇹 Áo | 12 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 12 |
+| 🇪🇸 Tây Ban Nha | 22 |
+| 🇫🇮 Phần Lan | 21 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 21 |
+| 🇮🇱 Israel | 17 |
+| 🇰🇷 Hàn Quốc | 16 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 13 |
+| 🇦🇹 Áo | 11 |
 | 🇳🇬 Nigeria | 11 |
 | 🇪🇪 Estonia | 9 |
-| 🇱🇹 Litva | 8 |
+| 🇱🇹 Litva | 9 |
 | 🇦🇪 Các Tiểu Vương quốc Ả Rập Thống nhất | 7 |
-| 🇱🇺 Luxembourg | 7 |
+| 🇱🇺 Luxembourg | 6 |
 | 🇻🇳 Việt Nam | 6 |
 | 🇧🇬 Bulgaria | 5 |
-| 🇬🇷 Hy Lạp | 5 |
-| 🇹🇭 Thái Lan | 5 |
+| 🇮🇪 Ireland | 5 |
 | 🇨🇾 Síp | 4 |
-| 🇮🇪 Ireland | 4 |
+| 🇬🇷 Hy Lạp | 4 |
 | 🇮🇳 Ấn Độ | 4 |
 | 🇮🇷 Iran | 4 |
+| 🇳🇴 Na Uy | 4 |
+| 🇸🇰 Slovakia | 4 |
+| 🇭🇺 Hungary | 3 |
 | 🇲🇽 Mexico | 3 |
-| 🇳🇴 Na Uy | 3 |
-| 🇸🇰 Slovakia | 3 |
+| 🇹🇭 Thái Lan | 3 |
 | 🇦🇷 Argentina | 2 |
 | 🇧🇾 Belarus | 2 |
 | 🇭🇷 Croatia | 2 |
-| 🇭🇺 Hungary | 2 |
 | 🇮🇸 Iceland | 2 |
 | 🇰🇿 Kazakhstan | 2 |
 | 🇱🇻 Latvia | 2 |
-| 🇲🇦 Ma-rốc | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇵🇭 Philippines | 2 |
 | 🇵🇹 Bồ Đào Nha | 2 |
@@ -71,7 +70,6 @@
 | 🇧🇷 Brazil | 1 |
 | 🇨🇴 Colombia | 1 |
 | 🇩🇰 Đan Mạch | 1 |
-| 🇮🇶 Iraq | 1 |
 | 🇳🇿 New Zealand | 1 |
 | 🇷🇺 Nga | 1 |
 | 🇸🇦 Ả Rập Xê-út | 1 |
@@ -81,9 +79,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · QQCM | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · M0GP | 🇫🇷 Pháp | 10 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · JE0J | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 8CDZ | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇳🇱 Hà Lan · 3A0A | 🇳🇱 Hà Lan | 16 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 2F5P | 🇫🇷 Pháp | 7 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · F0DG | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · Z9N5 | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 7DKG | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 6JSD | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
 

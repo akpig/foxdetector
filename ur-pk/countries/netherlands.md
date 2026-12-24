@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2026-12-23 17:54:23 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2026-12-24 00:04:07 UTC
 
-**جانچ میں کامیاب نوڈز** · 300
+**جانچ میں کامیاب نوڈز** · 308
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| VLESS | 152 |
-| Shadowsocks | 100 |
-| VMess | 37 |
-| Hysteria2 | 10 |
+| VLESS | 154 |
+| Shadowsocks | 101 |
+| VMess | 41 |
+| Hysteria2 | 11 |
 | Trojan | 1 |
 
 ## ٹیسٹ میں کامیاب نوڈز کے نمونے
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇳🇱 نیدر لینڈز · JGAA | VMess | 14 ms (🇫🇷 فرانس) | 28/28 |
-| 🇳🇱 نیدر لینڈز · HXTF | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
-| 🇳🇱 نیدر لینڈز · 2FZV | VMess | 15 ms (🇫🇷 فرانس) | 26/26 |
-| 🇳🇱 نیدر لینڈز · BKB6 | Shadowsocks | 15 ms (🇫🇷 فرانس) | 28/28 |
-| 🇳🇱 نیدر لینڈز · 0Z60 | Shadowsocks | 15 ms (🇫🇷 فرانس) | 28/28 |
+| 🇳🇱 نیدر لینڈز · 2WHH | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇳🇱 نیدر لینڈز · Q4YJ | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
+| 🇳🇱 نیدر لینڈز · S1S3 | Hysteria2 | 15 ms (🇫🇷 فرانس) | 28/28 |
+| 🇳🇱 نیدر لینڈز · WDQF | VMess | 15 ms (🇫🇷 فرانس) | 25/25 |
+| 🇳🇱 نیدر لینڈز · CJDF | Shadowsocks | 15 ms (🇫🇷 فرانس) | 28/28 |
 
