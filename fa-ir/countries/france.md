@@ -1,0 +1,32 @@
+# 🇫🇷 فرانسه
+
+**زبان‌ها**  
+[English](../../countries/france.md) · [العربية](../../ar/countries/france.md) · [简体中文](../../zh-cn/countries/france.md) · [繁體中文](../../zh-hant/countries/france.md) · [日本語](../../ja/countries/france.md) · **فارسی** · [Русский](../../ru-ru/countries/france.md) · [Türkçe](../../tr-tr/countries/france.md) · [اردو](../../ur-pk/countries/france.md) · [Tiếng Việt](../../vi-vn/countries/france.md)
+
+[موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
+
+**زمان پایان آخرین آزمایش** · 2026-12-24 11:46:25 UTC
+
+**گره‌های موفق در آزمایش** · 338
+
+[مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
+
+## پروتکل‌ها
+
+| پروتکل | گره‌های موفق در آزمایش |
+| --- | --- |
+| VLESS | 204 |
+| Shadowsocks | 84 |
+| VMess | 45 |
+| Hysteria2 | 5 |
+
+## نمونه‌ای از گره‌های موفق در آزمون
+
+| گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
+| --- | --- | --- | --- |
+| 🇫🇷 فرانسه · AAHF | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 26/26 |
+| 🇫🇷 فرانسه · JXXK | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 24/24 |
+| 🇫🇷 فرانسه · 875M | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 22/22 |
+| 🇫🇷 فرانسه · V534 | VMess | 4 ms (🇫🇷 فرانسه) | 24/24 |
+| 🇫🇷 فرانسه · NSX1 | VLESS | 4 ms (🇫🇷 فرانسه) | 28/28 |
+
