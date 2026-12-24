@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-24 11:46:25 UTC
+**Latest completed test** · 2026-12-24 17:44:19 UTC
 
-**Passed nodes** · 1314
+**Passed nodes** · 1331
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,46 +15,46 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 652 |
-| 🇩🇪 Germany | 69 |
-| 🇬🇧 United Kingdom | 68 |
-| 🇨🇦 Canada | 54 |
-| 🇧🇪 Belgium | 49 |
-| 🇫🇷 France | 45 |
-| 🇸🇬 Singapore | 42 |
+| 🇺🇸 United States | 674 |
+| 🇩🇪 Germany | 68 |
+| 🇬🇧 United Kingdom | 66 |
+| 🇨🇦 Canada | 58 |
+| 🇫🇷 France | 46 |
+| 🇧🇪 Belgium | 44 |
+| 🇸🇬 Singapore | 44 |
 | 🇳🇱 Netherlands | 39 |
-| 🇮🇹 Italy | 34 |
+| 🇮🇹 Italy | 31 |
 | 🇸🇪 Sweden | 30 |
-| 🇪🇸 Spain | 25 |
-| 🇦🇹 Austria | 21 |
-| 🇯🇵 Japan | 19 |
-| 🇨🇭 Switzerland | 13 |
+| 🇪🇸 Spain | 26 |
+| 🇯🇵 Japan | 23 |
+| 🇦🇹 Austria | 18 |
+| 🇨🇭 Switzerland | 12 |
 | 🇭🇰 Hong Kong SAR China | 11 |
-| 🇵🇱 Poland | 10 |
-| 🇰🇷 South Korea | 9 |
-| 🇳🇴 Norway | 8 |
+| 🇵🇱 Poland | 9 |
+| 🇰🇷 South Korea | 8 |
 | 🇮🇳 India | 7 |
 | 🇲🇽 Mexico | 7 |
+| 🇳🇴 Norway | 7 |
+| 🇹🇼 Taiwan | 7 |
 | 🇫🇮 Finland | 6 |
-| 🇧🇬 Bulgaria | 5 |
-| 🇸🇰 Slovakia | 5 |
-| 🇹🇭 Thailand | 5 |
+| 🇹🇭 Thailand | 6 |
+| 🇧🇬 Bulgaria | 4 |
 | 🇧🇷 Brazil | 4 |
-| 🇩🇰 Denmark | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
 | 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Portugal | 4 |
-| 🇹🇼 Taiwan | 4 |
 | 🇿🇦 South Africa | 4 |
+| 🇩🇰 Denmark | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇲🇩 Moldova | 3 |
 | 🇷🇴 Romania | 3 |
+| 🇸🇰 Slovakia | 3 |
 | 🇹🇷 Turkey | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
@@ -66,6 +66,7 @@
 | 🇺🇦 Ukraine | 2 |
 | 🇦🇷 Argentina | 1 |
 | 🇨🇳 China | 1 |
+| 🇨🇾 Cyprus | 1 |
 | 🇨🇿 Czechia | 1 |
 | 🇲🇲 Myanmar (Burma) | 1 |
 
@@ -73,9 +74,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · V534 | 🇫🇷 France | 4 ms (🇫🇷 France) | 24/24 |
-| 🇫🇷 France · XSP4 | 🇫🇷 France | 8 ms (🇫🇷 France) | 20/20 |
-| 🇱🇺 Luxembourg · QTQP | 🇱🇺 Luxembourg | 11 ms (🇫🇷 France) | 24/24 |
-| 🇬🇧 United Kingdom · X6Q0 | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · YY0Y | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · V534 | 🇫🇷 France | 6 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · V9JB | 🇫🇷 France | 6 ms (🇫🇷 France) | 24/24 |
+| 🇬🇧 United Kingdom · 386A | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 24/24 |
+| 🇫🇷 France · 7CB9 | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · YY0Y | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 27/27 |
 
