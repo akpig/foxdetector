@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-24 23:45:21 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-25 05:47:48 UTC
 
-**العُقد التي اجتازت الاختبار** · 332
+**العُقد التي اجتازت الاختبار** · 459
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,10 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| VLESS | 170 |
-| Shadowsocks | 92 |
-| VMess | 66 |
+| VLESS | 288 |
+| Shadowsocks | 90 |
+| VMess | 68 |
+| Trojan | 9 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
 
@@ -25,9 +26,9 @@
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇩🇪 ألمانيا · ZCDE | VMess | 14 ms (🇫🇷 فرنسا) | 25/25 |
+| 🇩🇪 ألمانيا · R3FK | VLESS | 11 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · T128 | VMess | 11 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · PKSG | VLESS | 13 ms (🇫🇷 فرنسا) | 28/28 |
 | 🇩🇪 ألمانيا · A9W9 | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · QQ1R | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 27/27 |
-| 🇩🇪 ألمانيا · JNWS | VMess | 14 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇩🇪 ألمانيا · QTF9 | Shadowsocks | 15 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇩🇪 ألمانيا · TQS8 | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
 

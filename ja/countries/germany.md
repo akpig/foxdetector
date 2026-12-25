@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-24 23:45:21 UTC
+**直近の検証完了時刻** · 2026-12-25 05:47:48 UTC
 
-**検証に合格したノード** · 332
+**検証に合格したノード** · 459
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,10 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VLESS | 170 |
-| Shadowsocks | 92 |
-| VMess | 66 |
+| VLESS | 288 |
+| Shadowsocks | 90 |
+| VMess | 68 |
+| Trojan | 9 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
 
@@ -25,9 +26,9 @@
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇩🇪 ドイツ · ZCDE | VMess | 14 ms (🇫🇷 フランス) | 25/25 |
+| 🇩🇪 ドイツ · R3FK | VLESS | 11 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · T128 | VMess | 11 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · PKSG | VLESS | 13 ms (🇫🇷 フランス) | 28/28 |
 | 🇩🇪 ドイツ · A9W9 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · QQ1R | Shadowsocks | 14 ms (🇫🇷 フランス) | 27/27 |
-| 🇩🇪 ドイツ · JNWS | VMess | 14 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · QTF9 | Shadowsocks | 15 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · TQS8 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2026-12-24 23:45:21 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2026-12-25 05:47:48 UTC
 
-**جانچ میں کامیاب نوڈز** · 332
+**جانچ میں کامیاب نوڈز** · 459
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,10 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| VLESS | 170 |
-| Shadowsocks | 92 |
-| VMess | 66 |
+| VLESS | 288 |
+| Shadowsocks | 90 |
+| VMess | 68 |
+| Trojan | 9 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
 
@@ -25,9 +26,9 @@
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇩🇪 جرمنی · ZCDE | VMess | 14 ms (🇫🇷 فرانس) | 25/25 |
+| 🇩🇪 جرمنی · R3FK | VLESS | 11 ms (🇫🇷 فرانس) | 28/28 |
+| 🇩🇪 جرمنی · T128 | VMess | 11 ms (🇫🇷 فرانس) | 28/28 |
+| 🇩🇪 جرمنی · PKSG | VLESS | 13 ms (🇫🇷 فرانس) | 28/28 |
 | 🇩🇪 جرمنی · A9W9 | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
-| 🇩🇪 جرمنی · QQ1R | Shadowsocks | 14 ms (🇫🇷 فرانس) | 27/27 |
-| 🇩🇪 جرمنی · JNWS | VMess | 14 ms (🇫🇷 فرانس) | 28/28 |
-| 🇩🇪 جرمنی · QTF9 | Shadowsocks | 15 ms (🇫🇷 فرانس) | 28/28 |
+| 🇩🇪 جرمنی · TQS8 | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
 
