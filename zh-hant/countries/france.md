@@ -5,7 +5,7 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-24 17:44:19 UTC
+**最近完成檢測** · 2026-12-24 23:45:21 UTC
 
 **通過節點** · 346
 
@@ -15,19 +15,18 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VLESS | 200 |
+| VLESS | 202 |
 | Shadowsocks | 94 |
 | VMess | 46 |
-| Hysteria2 | 5 |
-| Trojan | 1 |
+| Hysteria2 | 4 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
+| 🇫🇷 法國 · JXXK | Shadowsocks | 4 ms (🇫🇷 法國) | 26/26 |
 | 🇫🇷 法國 · 0CE8 | Shadowsocks | 4 ms (🇫🇷 法國) | 28/28 |
-| 🇫🇷 法國 · Q9EM | VLESS | 4 ms (🇫🇷 法國) | 28/28 |
-| 🇫🇷 法國 · JXXK | Shadowsocks | 5 ms (🇫🇷 法國) | 25/25 |
-| 🇫🇷 法國 · X7QX | Shadowsocks | 5 ms (🇫🇷 法國) | 21/21 |
-| 🇫🇷 法國 · 8REG | Shadowsocks | 5 ms (🇫🇷 法國) | 25/25 |
+| 🇫🇷 法國 · 1Z84 | Shadowsocks | 4 ms (🇫🇷 法國) | 25/25 |
+| 🇫🇷 法國 · N0PR | Shadowsocks | 4 ms (🇫🇷 法國) | 23/23 |
+| 🇫🇷 法國 · FBH2 | VMess | 4 ms (🇫🇷 法國) | 20/20 |
 

@@ -5,7 +5,7 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-24 17:44:19 UTC
+**Latest completed test** · 2026-12-24 23:45:21 UTC
 
 **Passed nodes** · 346
 
@@ -15,19 +15,18 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 200 |
+| VLESS | 202 |
 | Shadowsocks | 94 |
 | VMess | 46 |
-| Hysteria2 | 5 |
-| Trojan | 1 |
+| Hysteria2 | 4 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
+| 🇫🇷 France · JXXK | Shadowsocks | 4 ms (🇫🇷 France) | 26/26 |
 | 🇫🇷 France · 0CE8 | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · Q9EM | VLESS | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · JXXK | Shadowsocks | 5 ms (🇫🇷 France) | 25/25 |
-| 🇫🇷 France · X7QX | Shadowsocks | 5 ms (🇫🇷 France) | 21/21 |
-| 🇫🇷 France · 8REG | Shadowsocks | 5 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · 1Z84 | Shadowsocks | 4 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · N0PR | Shadowsocks | 4 ms (🇫🇷 France) | 23/23 |
+| 🇫🇷 France · FBH2 | VMess | 4 ms (🇫🇷 France) | 20/20 |
 

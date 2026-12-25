@@ -5,7 +5,7 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-24 17:44:19 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-24 23:45:21 UTC
 
 **Nút đạt yêu cầu** · 346
 
@@ -15,19 +15,18 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VLESS | 200 |
+| VLESS | 202 |
 | Shadowsocks | 94 |
 | VMess | 46 |
-| Hysteria2 | 5 |
-| Trojan | 1 |
+| Hysteria2 | 4 |
 
 ## Mẫu các nút vượt qua kiểm tra
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
+| 🇫🇷 Pháp · JXXK | Shadowsocks | 4 ms (🇫🇷 Pháp) | 26/26 |
 | 🇫🇷 Pháp · 0CE8 | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · Q9EM | VLESS | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · JXXK | Shadowsocks | 5 ms (🇫🇷 Pháp) | 25/25 |
-| 🇫🇷 Pháp · X7QX | Shadowsocks | 5 ms (🇫🇷 Pháp) | 21/21 |
-| 🇫🇷 Pháp · 8REG | Shadowsocks | 5 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · 1Z84 | Shadowsocks | 4 ms (🇫🇷 Pháp) | 25/25 |
+| 🇫🇷 Pháp · N0PR | Shadowsocks | 4 ms (🇫🇷 Pháp) | 23/23 |
+| 🇫🇷 Pháp · FBH2 | VMess | 4 ms (🇫🇷 Pháp) | 20/20 |
 

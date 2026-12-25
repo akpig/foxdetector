@@ -5,7 +5,7 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-24 17:44:19 UTC
+**Son testin tamamlanma zamanı** · 2026-12-24 23:45:21 UTC
 
 **Testi geçen düğümler** · 346
 
@@ -15,19 +15,18 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VLESS | 200 |
+| VLESS | 202 |
 | Shadowsocks | 94 |
 | VMess | 46 |
-| Hysteria2 | 5 |
-| Trojan | 1 |
+| Hysteria2 | 4 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
+| 🇫🇷 Fransa · JXXK | Shadowsocks | 4 ms (🇫🇷 Fransa) | 26/26 |
 | 🇫🇷 Fransa · 0CE8 | Shadowsocks | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · Q9EM | VLESS | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · JXXK | Shadowsocks | 5 ms (🇫🇷 Fransa) | 25/25 |
-| 🇫🇷 Fransa · X7QX | Shadowsocks | 5 ms (🇫🇷 Fransa) | 21/21 |
-| 🇫🇷 Fransa · 8REG | Shadowsocks | 5 ms (🇫🇷 Fransa) | 25/25 |
+| 🇫🇷 Fransa · 1Z84 | Shadowsocks | 4 ms (🇫🇷 Fransa) | 25/25 |
+| 🇫🇷 Fransa · N0PR | Shadowsocks | 4 ms (🇫🇷 Fransa) | 23/23 |
+| 🇫🇷 Fransa · FBH2 | VMess | 4 ms (🇫🇷 Fransa) | 20/20 |
 
