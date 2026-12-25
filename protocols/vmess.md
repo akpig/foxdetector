@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-25 11:49:30 UTC
+**Latest completed test** · 2026-12-25 17:45:45 UTC
 
-**Passed nodes** · 1343
+**Passed nodes** · 1345
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,29 +15,29 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 679 |
-| 🇩🇪 Germany | 71 |
-| 🇬🇧 United Kingdom | 67 |
-| 🇨🇦 Canada | 53 |
-| 🇸🇬 Singapore | 49 |
+| 🇺🇸 United States | 680 |
+| 🇩🇪 Germany | 72 |
+| 🇬🇧 United Kingdom | 65 |
+| 🇨🇦 Canada | 58 |
 | 🇫🇷 France | 47 |
+| 🇸🇬 Singapore | 47 |
 | 🇧🇪 Belgium | 45 |
-| 🇳🇱 Netherlands | 37 |
-| 🇮🇹 Italy | 31 |
-| 🇸🇪 Sweden | 30 |
+| 🇳🇱 Netherlands | 34 |
+| 🇮🇹 Italy | 32 |
+| 🇸🇪 Sweden | 31 |
 | 🇪🇸 Spain | 24 |
 | 🇦🇹 Austria | 21 |
-| 🇯🇵 Japan | 21 |
-| 🇭🇰 Hong Kong SAR China | 12 |
-| 🇧🇷 Brazil | 11 |
+| 🇯🇵 Japan | 20 |
+| 🇧🇷 Brazil | 14 |
 | 🇨🇭 Switzerland | 11 |
+| 🇭🇰 Hong Kong SAR China | 11 |
+| 🇵🇱 Poland | 10 |
 | 🇲🇽 Mexico | 9 |
-| 🇳🇴 Norway | 9 |
-| 🇵🇱 Poland | 9 |
 | 🇰🇷 South Korea | 8 |
+| 🇳🇴 Norway | 8 |
 | 🇮🇳 India | 7 |
+| 🇹🇭 Thailand | 6 |
 | 🇫🇮 Finland | 5 |
-| 🇹🇭 Thailand | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
@@ -51,7 +51,6 @@
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
-| 🇰🇿 Kazakhstan | 3 |
 | 🇲🇩 Moldova | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
@@ -67,15 +66,16 @@
 | 🇦🇷 Argentina | 1 |
 | 🇨🇳 China | 1 |
 | 🇨🇿 Czechia | 1 |
+| 🇰🇿 Kazakhstan | 1 |
 | 🇲🇲 Myanmar (Burma) | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 90Z3 | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 1PFY | 🇫🇷 France | 7 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WBTN | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 361R | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 5QH6 | 🇫🇷 France | 12 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · 8JMX | 🇫🇷 France | 6 ms (🇫🇷 France) | 20/20 |
+| 🇮🇸 Iceland · SBY1 | 🇮🇸 Iceland | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · Y7BB | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JJQD | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 47MG | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
 

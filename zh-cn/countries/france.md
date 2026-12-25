@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-25 11:49:30 UTC
+**最近检测完成** · 2026-12-25 17:45:45 UTC
 
-**通过节点** · 353
+**通过节点** · 343
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,8 +15,8 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VLESS | 207 |
-| Shadowsocks | 95 |
+| VLESS | 199 |
+| Shadowsocks | 93 |
 | VMess | 47 |
 | Hysteria2 | 3 |
 | AnyTLS | 1 |
@@ -25,9 +25,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇫🇷 法国 · AAHF | Shadowsocks | 4 ms (🇫🇷 法国) | 28/28 |
-| 🇫🇷 法国 · X7QX | Shadowsocks | 4 ms (🇫🇷 法国) | 24/24 |
-| 🇫🇷 法国 · JXXK | Shadowsocks | 5 ms (🇫🇷 法国) | 28/28 |
-| 🇫🇷 法国 · 0CE8 | Shadowsocks | 5 ms (🇫🇷 法国) | 28/28 |
-| 🇫🇷 法国 · 875M | Shadowsocks | 5 ms (🇫🇷 法国) | 26/26 |
+| 🇫🇷 法国 · JXXK | Shadowsocks | 4 ms (🇫🇷 法国) | 28/28 |
+| 🇫🇷 法国 · ZBA3 | Shadowsocks | 4 ms (🇫🇷 法国) | 28/28 |
+| 🇫🇷 法国 · DQG3 | VLESS | 4 ms (🇫🇷 法国) | 28/28 |
+| 🇫🇷 法国 · CFGR | VLESS | 4 ms (🇫🇷 法国) | 28/28 |
+| 🇫🇷 法国 · AAHF | Shadowsocks | 5 ms (🇫🇷 法国) | 28/28 |
 

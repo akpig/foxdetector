@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-25 11:49:30 UTC
+**Latest completed test** · 2026-12-25 17:45:45 UTC
 
-**Passed nodes** · 2389
+**Passed nodes** · 2429
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -16,20 +16,20 @@
 | Protocol | Passed nodes |
 | --- | --- |
 | Shadowsocks | 949 |
-| VLESS | 726 |
-| VMess | 679 |
-| Hysteria2 | 18 |
+| VLESS | 765 |
+| VMess | 680 |
+| Hysteria2 | 19 |
 | Trojan | 8 |
-| AnyTLS | 5 |
+| AnyTLS | 4 |
 | TUIC | 4 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇺🇸 United States · VFPP | Shadowsocks | 12 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · 492E | Shadowsocks | 13 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · F6EE | VMess | 13 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · X59G | Shadowsocks | 13 ms (🇫🇷 France) | 25/25 |
-| 🇺🇸 United States · PJ5Y | VMess | 13 ms (🇫🇷 France) | 20/20 |
+| 🇺🇸 United States · S5SR | VLESS | 13 ms (🇫🇷 France) | 25/25 |
+| 🇺🇸 United States · 739N | Shadowsocks | 14 ms (🇫🇷 France) | 25/25 |
+| 🇺🇸 United States · PEHR | VMess | 14 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · VS3W | VMess | 14 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · FSHV | VLESS | 14 ms (🇫🇷 France) | 26/26 |
 
