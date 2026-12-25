@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-25 05:47:48 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-25 11:49:30 UTC
 
-**Nút đạt yêu cầu** · 1315
+**Nút đạt yêu cầu** · 1343
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,47 +15,46 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 671 |
-| 🇩🇪 Đức | 68 |
-| 🇬🇧 Vương quốc Anh | 65 |
+| 🇺🇸 Hoa Kỳ | 679 |
+| 🇩🇪 Đức | 71 |
+| 🇬🇧 Vương quốc Anh | 67 |
 | 🇨🇦 Canada | 53 |
-| 🇫🇷 Pháp | 46 |
-| 🇧🇪 Bỉ | 44 |
-| 🇸🇬 Singapore | 42 |
-| 🇳🇱 Hà Lan | 34 |
+| 🇸🇬 Singapore | 49 |
+| 🇫🇷 Pháp | 47 |
+| 🇧🇪 Bỉ | 45 |
+| 🇳🇱 Hà Lan | 37 |
 | 🇮🇹 Italy | 31 |
-| 🇸🇪 Thụy Điển | 31 |
+| 🇸🇪 Thụy Điển | 30 |
 | 🇪🇸 Tây Ban Nha | 24 |
 | 🇦🇹 Áo | 21 |
-| 🇯🇵 Nhật Bản | 20 |
+| 🇯🇵 Nhật Bản | 21 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 12 |
+| 🇧🇷 Brazil | 11 |
 | 🇨🇭 Thụy Sĩ | 11 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 10 |
-| 🇰🇷 Hàn Quốc | 9 |
+| 🇲🇽 Mexico | 9 |
+| 🇳🇴 Na Uy | 9 |
 | 🇵🇱 Ba Lan | 9 |
-| 🇧🇷 Brazil | 8 |
+| 🇰🇷 Hàn Quốc | 8 |
 | 🇮🇳 Ấn Độ | 7 |
-| 🇲🇽 Mexico | 7 |
-| 🇳🇴 Na Uy | 7 |
 | 🇫🇮 Phần Lan | 5 |
-| 🇮🇸 Iceland | 5 |
-| 🇵🇹 Bồ Đào Nha | 5 |
 | 🇹🇭 Thái Lan | 5 |
-| 🇹🇼 Đài Loan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
+| 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
-| 🇲🇩 Moldova | 4 |
 | 🇳🇿 New Zealand | 4 |
+| 🇵🇹 Bồ Đào Nha | 4 |
+| 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
 | 🇩🇰 Đan Mạch | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
+| 🇲🇩 Moldova | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇬🇷 Hy Lạp | 2 |
@@ -63,6 +62,7 @@
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇵🇭 Philippines | 2 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇺🇦 Ukraina | 2 |
 | 🇦🇷 Argentina | 1 |
 | 🇨🇳 Trung Quốc | 1 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · M65M | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 21/21 |
-| 🇩🇪 Đức · T128 | 🇩🇪 Đức | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · AY7N | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · TT9P | 🇺🇸 Hoa Kỳ | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2FPX | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 90Z3 | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 1PFY | 🇫🇷 Pháp | 7 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · WBTN | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 361R | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 5QH6 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 25/25 |
 

@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-25 05:47:48 UTC
+**Son testin tamamlanma zamanı** · 2026-12-25 11:49:30 UTC
 
-**Testi geçen düğümler** · 1815
+**Testi geçen düğümler** · 1835
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,36 +15,36 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 940 |
-| 🇬🇧 Birleşik Krallık | 97 |
+| 🇺🇸 Amerika Birleşik Devletleri | 949 |
+| 🇬🇧 Birleşik Krallık | 101 |
 | 🇳🇱 Hollanda | 96 |
-| 🇫🇷 Fransa | 94 |
-| 🇯🇵 Japonya | 94 |
-| 🇩🇪 Almanya | 90 |
-| 🇨🇭 İsviçre | 56 |
-| 🇮🇹 İtalya | 44 |
-| 🇪🇸 İspanya | 39 |
+| 🇫🇷 Fransa | 95 |
+| 🇩🇪 Almanya | 93 |
+| 🇯🇵 Japonya | 92 |
+| 🇨🇭 İsviçre | 57 |
+| 🇮🇹 İtalya | 43 |
+| 🇪🇸 İspanya | 40 |
 | 🇨🇦 Kanada | 37 |
-| 🇸🇬 Singapur | 27 |
+| 🇸🇬 Singapur | 28 |
 | 🇸🇪 İsveç | 25 |
 | 🇧🇪 Belçika | 24 |
 | 🇵🇱 Polonya | 15 |
-| 🇧🇬 Bulgaristan | 12 |
+| 🇧🇬 Bulgaristan | 11 |
 | 🇱🇹 Litvanya | 10 |
 | 🇦🇹 Avusturya | 9 |
-| 🇧🇷 Brezilya | 7 |
+| 🇧🇷 Brezilya | 8 |
+| 🇭🇰 Çin Hong Kong ÖİB | 7 |
 | 🇰🇷 Güney Kore | 7 |
-| 🇭🇰 Çin Hong Kong ÖİB | 6 |
 | 🇲🇽 Meksika | 6 |
 | 🇪🇪 Estonya | 4 |
 | 🇫🇮 Finlandiya | 4 |
+| 🇮🇱 İsrail | 4 |
 | 🇮🇳 Hindistan | 4 |
 | 🇺🇦 Ukrayna | 4 |
 | 🇻🇳 Vietnam | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇦🇷 Arjantin | 3 |
 | 🇭🇷 Hırvatistan | 3 |
-| 🇮🇱 İsrail | 3 |
 | 🇮🇸 İzlanda | 3 |
 | 🇲🇾 Malezya | 3 |
 | 🇵🇪 Peru | 3 |
@@ -56,15 +56,16 @@
 | 🇨🇿 Çekya | 2 |
 | 🇮🇪 İrlanda | 2 |
 | 🇱🇺 Lüksemburg | 2 |
+| 🇱🇻 Letonya | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nijerya | 2 |
 | 🇳🇴 Norveç | 2 |
 | 🇳🇿 Yeni Zelanda | 2 |
 | 🇵🇭 Filipinler | 2 |
-| 🇵🇷 Porto Riko | 2 |
 | 🇹🇷 Türkiye | 2 |
 | 🇹🇼 Tayvan | 2 |
 | 🇦🇱 Arnavutluk | 1 |
+| 🇵🇷 Porto Riko | 1 |
 | 🇷🇺 Rusya | 1 |
 | 🇹🇭 Tayland | 1 |
 
@@ -72,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 3 ms (🇫🇷 Fransa) | 23/23 |
-| 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 25/25 |
-| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 27/27 |
+| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 24/24 |
+| 🇫🇷 Fransa · JXXK | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 26/26 |
 

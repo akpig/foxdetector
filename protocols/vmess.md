@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-25 05:47:48 UTC
+**Latest completed test** · 2026-12-25 11:49:30 UTC
 
-**Passed nodes** · 1315
+**Passed nodes** · 1343
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,47 +15,46 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 671 |
-| 🇩🇪 Germany | 68 |
-| 🇬🇧 United Kingdom | 65 |
+| 🇺🇸 United States | 679 |
+| 🇩🇪 Germany | 71 |
+| 🇬🇧 United Kingdom | 67 |
 | 🇨🇦 Canada | 53 |
-| 🇫🇷 France | 46 |
-| 🇧🇪 Belgium | 44 |
-| 🇸🇬 Singapore | 42 |
-| 🇳🇱 Netherlands | 34 |
+| 🇸🇬 Singapore | 49 |
+| 🇫🇷 France | 47 |
+| 🇧🇪 Belgium | 45 |
+| 🇳🇱 Netherlands | 37 |
 | 🇮🇹 Italy | 31 |
-| 🇸🇪 Sweden | 31 |
+| 🇸🇪 Sweden | 30 |
 | 🇪🇸 Spain | 24 |
 | 🇦🇹 Austria | 21 |
-| 🇯🇵 Japan | 20 |
+| 🇯🇵 Japan | 21 |
+| 🇭🇰 Hong Kong SAR China | 12 |
+| 🇧🇷 Brazil | 11 |
 | 🇨🇭 Switzerland | 11 |
-| 🇭🇰 Hong Kong SAR China | 10 |
-| 🇰🇷 South Korea | 9 |
+| 🇲🇽 Mexico | 9 |
+| 🇳🇴 Norway | 9 |
 | 🇵🇱 Poland | 9 |
-| 🇧🇷 Brazil | 8 |
+| 🇰🇷 South Korea | 8 |
 | 🇮🇳 India | 7 |
-| 🇲🇽 Mexico | 7 |
-| 🇳🇴 Norway | 7 |
 | 🇫🇮 Finland | 5 |
-| 🇮🇸 Iceland | 5 |
-| 🇵🇹 Portugal | 5 |
 | 🇹🇭 Thailand | 5 |
-| 🇹🇼 Taiwan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
+| 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
-| 🇲🇩 Moldova | 4 |
 | 🇳🇿 New Zealand | 4 |
+| 🇵🇹 Portugal | 4 |
+| 🇹🇼 Taiwan | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇩🇰 Denmark | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
+| 🇲🇩 Moldova | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
-| 🇹🇷 Turkey | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇬🇷 Greece | 2 |
@@ -63,6 +62,7 @@
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇵🇭 Philippines | 2 |
+| 🇹🇷 Turkey | 2 |
 | 🇺🇦 Ukraine | 2 |
 | 🇦🇷 Argentina | 1 |
 | 🇨🇳 China | 1 |
@@ -73,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · M65M | 🇫🇷 France | 5 ms (🇫🇷 France) | 21/21 |
-| 🇩🇪 Germany · T128 | 🇩🇪 Germany | 11 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AY7N | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · TT9P | 🇺🇸 United States | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 2FPX | 🇫🇷 France | 13 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 90Z3 | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1PFY | 🇫🇷 France | 7 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WBTN | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 361R | 🇫🇷 France | 11 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 5QH6 | 🇫🇷 France | 12 ms (🇫🇷 France) | 25/25 |
 
