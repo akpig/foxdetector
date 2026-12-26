@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-26 05:58:22 UTC
+**最近完成檢測** · 2026-12-26 11:54:55 UTC
 
-**通過節點** · 509
+**通過節點** · 367
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,19 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VLESS | 336 |
-| Shadowsocks | 90 |
-| VMess | 74 |
-| Hysteria2 | 5 |
-| Trojan | 3 |
+| VLESS | 187 |
+| Shadowsocks | 102 |
+| VMess | 73 |
+| Hysteria2 | 4 |
 | AnyTLS | 1 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇩🇪 德國 · RAGR | VMess | 12 ms (🇫🇷 法國) | 26/26 |
-| 🇩🇪 德國 · PKSG | VLESS | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · GYMB | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · JNWS | VMess | 14 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · WN1C | VMess | 15 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · ZMRF | VMess | 13 ms (🇫🇷 法國) | 25/25 |
+| 🇩🇪 德國 · Q9KG | VMess | 14 ms (🇫🇷 法國) | 22/22 |
+| 🇩🇪 德國 · MGZ3 | Shadowsocks | 15 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · GYMB | Shadowsocks | 15 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · 1H7Y | VLESS | 15 ms (🇫🇷 法國) | 22/22 |
 

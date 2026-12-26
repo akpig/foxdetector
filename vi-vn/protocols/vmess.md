@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 05:58:22 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 11:54:55 UTC
 
-**Nút đạt yêu cầu** · 1376
+**Nút đạt yêu cầu** · 1385
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,24 +15,24 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 698 |
-| 🇩🇪 Đức | 74 |
-| 🇬🇧 Vương quốc Anh | 66 |
-| 🇨🇦 Canada | 55 |
-| 🇧🇪 Bỉ | 47 |
+| 🇺🇸 Hoa Kỳ | 709 |
+| 🇩🇪 Đức | 73 |
+| 🇬🇧 Vương quốc Anh | 71 |
+| 🇨🇦 Canada | 52 |
+| 🇸🇬 Singapore | 48 |
+| 🇧🇪 Bỉ | 46 |
 | 🇫🇷 Pháp | 46 |
-| 🇸🇬 Singapore | 46 |
-| 🇳🇱 Hà Lan | 37 |
-| 🇮🇹 Italy | 32 |
+| 🇳🇱 Hà Lan | 36 |
+| 🇮🇹 Italy | 31 |
 | 🇸🇪 Thụy Điển | 31 |
-| 🇪🇸 Tây Ban Nha | 24 |
+| 🇪🇸 Tây Ban Nha | 25 |
 | 🇦🇹 Áo | 21 |
-| 🇯🇵 Nhật Bản | 19 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 15 |
+| 🇯🇵 Nhật Bản | 21 |
 | 🇧🇷 Brazil | 14 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 13 |
 | 🇨🇭 Thụy Sĩ | 11 |
-| 🇰🇷 Hàn Quốc | 10 |
 | 🇲🇽 Mexico | 10 |
+| 🇰🇷 Hàn Quốc | 9 |
 | 🇵🇱 Ba Lan | 9 |
 | 🇳🇴 Na Uy | 8 |
 | 🇮🇳 Ấn Độ | 7 |
@@ -46,7 +46,6 @@
 | 🇲🇩 Moldova | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Bồ Đào Nha | 4 |
-| 🇸🇰 Slovakia | 4 |
 | 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
 | 🇩🇰 Đan Mạch | 3 |
@@ -54,14 +53,15 @@
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
-| 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
+| 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇬🇷 Hy Lạp | 2 |
 | 🇲🇾 Malaysia | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
+| 🇵🇭 Philippines | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇺🇦 Ukraina | 2 |
 | 🇦🇷 Argentina | 1 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇵🇱 Ba Lan · CPXG | 🇵🇱 Ba Lan | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇵🇱 Ba Lan · 8J53 | 🇵🇱 Ba Lan | 11 ms (🇫🇷 Pháp) | 23/23 |
-| 🇬🇧 Vương quốc Anh · 386A | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇱🇺 Luxembourg · N9VZ | 🇱🇺 Luxembourg | 11 ms (🇫🇷 Pháp) | 28/28 |
-| 🇮🇸 Iceland · SBY1 | 🇮🇸 Iceland | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · X5XM | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4XB7 | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · ZMRF | 🇩🇪 Đức | 13 ms (🇫🇷 Pháp) | 25/25 |
+| 🇺🇸 Hoa Kỳ · J62A | 🇺🇸 Hoa Kỳ | 14 ms (🇫🇷 Pháp) | 26/26 |
+| 🇺🇸 Hoa Kỳ · 70H2 | 🇺🇸 Hoa Kỳ | 14 ms (🇫🇷 Pháp) | 28/28 |
 

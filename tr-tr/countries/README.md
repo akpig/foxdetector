@@ -5,82 +5,78 @@
 
 [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-26 05:58:22 UTC
+**Son testin tamamlanma zamanı** · 2026-12-26 11:54:55 UTC
 
 [Çıkış konumları · FoxDetector’ı aç](https://www.foxdetector.com/tr-tr/location/?utm_campaign=repository&utm_content=countries&utm_medium=referral&utm_source=github)
 
 | Çıkış konumu | Testi geçen düğümler | Protokoller | Test örneği |
 | --- | --- | --- | --- |
-| [🇺🇸 Amerika Birleşik Devletleri](https://www.foxdetector.com/tr-tr/location/united-states/?utm_campaign=repository&utm_content=location_united-states&utm_medium=referral&utm_source=github) | 2521 | 7 | [Test örneği](united-states.md) |
-| [🇩🇪 Almanya](https://www.foxdetector.com/tr-tr/location/germany/?utm_campaign=repository&utm_content=location_germany&utm_medium=referral&utm_source=github) | 509 | 6 | [Test örneği](germany.md) |
-| [🇯🇵 Japonya](https://www.foxdetector.com/tr-tr/location/japan/?utm_campaign=repository&utm_content=location_japan&utm_medium=referral&utm_source=github) | 484 | 5 | [Test örneği](japan.md) |
-| [🇫🇷 Fransa](https://www.foxdetector.com/tr-tr/location/france/?utm_campaign=repository&utm_content=location_france&utm_medium=referral&utm_source=github) | 365 | 6 | — |
-| [🇬🇧 Birleşik Krallık](https://www.foxdetector.com/tr-tr/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom&utm_medium=referral&utm_source=github) | 318 | 5 | — |
-| [🇳🇱 Hollanda](https://www.foxdetector.com/tr-tr/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands&utm_medium=referral&utm_source=github) | 298 | 5 | — |
-| [🇸🇬 Singapur](https://www.foxdetector.com/tr-tr/location/singapore/?utm_campaign=repository&utm_content=location_singapore&utm_medium=referral&utm_source=github) | 226 | 5 | — |
-| [🇨🇦 Kanada](https://www.foxdetector.com/tr-tr/location/canada/?utm_campaign=repository&utm_content=location_canada&utm_medium=referral&utm_source=github) | 178 | 4 | — |
-| [🇮🇹 İtalya](https://www.foxdetector.com/tr-tr/location/italy/?utm_campaign=repository&utm_content=location_italy&utm_medium=referral&utm_source=github) | 111 | 4 | — |
-| [🇧🇪 Belçika](https://www.foxdetector.com/tr-tr/location/belgium/?utm_campaign=repository&utm_content=location_belgium&utm_medium=referral&utm_source=github) | 106 | 4 | — |
-| [🇸🇪 İsveç](https://www.foxdetector.com/tr-tr/location/sweden/?utm_campaign=repository&utm_content=location_sweden&utm_medium=referral&utm_source=github) | 106 | 5 | — |
-| [🇨🇭 İsviçre](https://www.foxdetector.com/tr-tr/location/switzerland/?utm_campaign=repository&utm_content=location_switzerland&utm_medium=referral&utm_source=github) | 95 | 4 | — |
-| [🇪🇸 İspanya](https://www.foxdetector.com/tr-tr/location/spain/?utm_campaign=repository&utm_content=location_spain&utm_medium=referral&utm_source=github) | 89 | 4 | — |
-| [🇵🇱 Polonya](https://www.foxdetector.com/tr-tr/location/poland/?utm_campaign=repository&utm_content=location_poland&utm_medium=referral&utm_source=github) | 87 | 4 | — |
-| [🇨🇿 Çekya](https://www.foxdetector.com/tr-tr/location/czechia/?utm_campaign=repository&utm_content=location_czechia&utm_medium=referral&utm_source=github) | 74 | 3 | — |
-| [🇦🇹 Avusturya](https://www.foxdetector.com/tr-tr/location/austria/?utm_campaign=repository&utm_content=location_austria&utm_medium=referral&utm_source=github) | 64 | 3 | — |
-| [🇫🇮 Finlandiya](https://www.foxdetector.com/tr-tr/location/finland/?utm_campaign=repository&utm_content=location_finland&utm_medium=referral&utm_source=github) | 57 | 3 | — |
-| [🇭🇰 Çin Hong Kong ÖİB](https://www.foxdetector.com/tr-tr/location/hong-kong-sar-china/?utm_campaign=repository&utm_content=location_hong-kong-sar-china&utm_medium=referral&utm_source=github) | 51 | 4 | — |
-| [🇰🇷 Güney Kore](https://www.foxdetector.com/tr-tr/location/south-korea/?utm_campaign=repository&utm_content=location_south-korea&utm_medium=referral&utm_source=github) | 48 | 4 | — |
-| [🇹🇷 Türkiye](https://www.foxdetector.com/tr-tr/location/turkey/?utm_campaign=repository&utm_content=location_turkey&utm_medium=referral&utm_source=github) | 33 | 4 | — |
+| [🇺🇸 Amerika Birleşik Devletleri](https://www.foxdetector.com/tr-tr/location/united-states/?utm_campaign=repository&utm_content=location_united-states&utm_medium=referral&utm_source=github) | 2531 | 7 | [Test örneği](united-states.md) |
+| [🇩🇪 Almanya](https://www.foxdetector.com/tr-tr/location/germany/?utm_campaign=repository&utm_content=location_germany&utm_medium=referral&utm_source=github) | 367 | 5 | [Test örneği](germany.md) |
+| [🇫🇷 Fransa](https://www.foxdetector.com/tr-tr/location/france/?utm_campaign=repository&utm_content=location_france&utm_medium=referral&utm_source=github) | 345 | 6 | [Test örneği](france.md) |
+| [🇬🇧 Birleşik Krallık](https://www.foxdetector.com/tr-tr/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom&utm_medium=referral&utm_source=github) | 315 | 5 | — |
+| [🇳🇱 Hollanda](https://www.foxdetector.com/tr-tr/location/netherlands/?utm_campaign=repository&utm_content=location_netherlands&utm_medium=referral&utm_source=github) | 293 | 5 | — |
+| [🇸🇬 Singapur](https://www.foxdetector.com/tr-tr/location/singapore/?utm_campaign=repository&utm_content=location_singapore&utm_medium=referral&utm_source=github) | 270 | 5 | — |
+| [🇯🇵 Japonya](https://www.foxdetector.com/tr-tr/location/japan/?utm_campaign=repository&utm_content=location_japan&utm_medium=referral&utm_source=github) | 234 | 5 | — |
+| [🇨🇦 Kanada](https://www.foxdetector.com/tr-tr/location/canada/?utm_campaign=repository&utm_content=location_canada&utm_medium=referral&utm_source=github) | 138 | 4 | — |
+| [🇮🇹 İtalya](https://www.foxdetector.com/tr-tr/location/italy/?utm_campaign=repository&utm_content=location_italy&utm_medium=referral&utm_source=github) | 112 | 4 | — |
+| [🇧🇪 Belçika](https://www.foxdetector.com/tr-tr/location/belgium/?utm_campaign=repository&utm_content=location_belgium&utm_medium=referral&utm_source=github) | 105 | 4 | — |
+| [🇸🇪 İsveç](https://www.foxdetector.com/tr-tr/location/sweden/?utm_campaign=repository&utm_content=location_sweden&utm_medium=referral&utm_source=github) | 100 | 5 | — |
+| [🇨🇭 İsviçre](https://www.foxdetector.com/tr-tr/location/switzerland/?utm_campaign=repository&utm_content=location_switzerland&utm_medium=referral&utm_source=github) | 96 | 4 | — |
+| [🇪🇸 İspanya](https://www.foxdetector.com/tr-tr/location/spain/?utm_campaign=repository&utm_content=location_spain&utm_medium=referral&utm_source=github) | 89 | 3 | — |
+| [🇵🇱 Polonya](https://www.foxdetector.com/tr-tr/location/poland/?utm_campaign=repository&utm_content=location_poland&utm_medium=referral&utm_source=github) | 75 | 4 | — |
+| [🇦🇹 Avusturya](https://www.foxdetector.com/tr-tr/location/austria/?utm_campaign=repository&utm_content=location_austria&utm_medium=referral&utm_source=github) | 63 | 3 | — |
+| [🇨🇿 Çekya](https://www.foxdetector.com/tr-tr/location/czechia/?utm_campaign=repository&utm_content=location_czechia&utm_medium=referral&utm_source=github) | 62 | 3 | — |
+| [🇭🇰 Çin Hong Kong ÖİB](https://www.foxdetector.com/tr-tr/location/hong-kong-sar-china/?utm_campaign=repository&utm_content=location_hong-kong-sar-china&utm_medium=referral&utm_source=github) | 50 | 5 | — |
+| [🇫🇮 Finlandiya](https://www.foxdetector.com/tr-tr/location/finland/?utm_campaign=repository&utm_content=location_finland&utm_medium=referral&utm_source=github) | 44 | 3 | — |
+| [🇰🇷 Güney Kore](https://www.foxdetector.com/tr-tr/location/south-korea/?utm_campaign=repository&utm_content=location_south-korea&utm_medium=referral&utm_source=github) | 37 | 4 | — |
 | [🇧🇷 Brezilya](https://www.foxdetector.com/tr-tr/location/brazil/?utm_campaign=repository&utm_content=location_brazil&utm_medium=referral&utm_source=github) | 32 | 4 | — |
-| [🇮🇪 İrlanda](https://www.foxdetector.com/tr-tr/location/ireland/?utm_campaign=repository&utm_content=location_ireland&utm_medium=referral&utm_source=github) | 28 | 3 | — |
-| [🇱🇹 Litvanya](https://www.foxdetector.com/tr-tr/location/lithuania/?utm_campaign=repository&utm_content=location_lithuania&utm_medium=referral&utm_source=github) | 26 | 2 | — |
-| [🇮🇱 İsrail](https://www.foxdetector.com/tr-tr/location/israel/?utm_campaign=repository&utm_content=location_israel&utm_medium=referral&utm_source=github) | 25 | 4 | — |
-| [🇹🇼 Tayvan](https://www.foxdetector.com/tr-tr/location/taiwan/?utm_campaign=repository&utm_content=location_taiwan&utm_medium=referral&utm_source=github) | 25 | 5 | — |
+| [🇹🇷 Türkiye](https://www.foxdetector.com/tr-tr/location/turkey/?utm_campaign=repository&utm_content=location_turkey&utm_medium=referral&utm_source=github) | 32 | 4 | — |
+| [🇮🇱 İsrail](https://www.foxdetector.com/tr-tr/location/israel/?utm_campaign=repository&utm_content=location_israel&utm_medium=referral&utm_source=github) | 24 | 4 | — |
 | [🇹🇭 Tayland](https://www.foxdetector.com/tr-tr/location/thailand/?utm_campaign=repository&utm_content=location_thailand&utm_medium=referral&utm_source=github) | 24 | 4 | — |
+| [🇲🇽 Meksika](https://www.foxdetector.com/tr-tr/location/mexico/?utm_campaign=repository&utm_content=location_mexico&utm_medium=referral&utm_source=github) | 23 | 3 | — |
 | [🇦🇺 Avustralya](https://www.foxdetector.com/tr-tr/location/australia/?utm_campaign=repository&utm_content=location_australia&utm_medium=referral&utm_source=github) | 22 | 5 | — |
-| [🇲🇽 Meksika](https://www.foxdetector.com/tr-tr/location/mexico/?utm_campaign=repository&utm_content=location_mexico&utm_medium=referral&utm_source=github) | 22 | 3 | — |
-| [🇧🇬 Bulgaristan](https://www.foxdetector.com/tr-tr/location/bulgaria/?utm_campaign=repository&utm_content=location_bulgaria&utm_medium=referral&utm_source=github) | 20 | 3 | — |
-| [🇪🇪 Estonya](https://www.foxdetector.com/tr-tr/location/estonia/?utm_campaign=repository&utm_content=location_estonia&utm_medium=referral&utm_source=github) | 18 | 3 | — |
+| [🇱🇹 Litvanya](https://www.foxdetector.com/tr-tr/location/lithuania/?utm_campaign=repository&utm_content=location_lithuania&utm_medium=referral&utm_source=github) | 22 | 2 | — |
+| [🇧🇬 Bulgaristan](https://www.foxdetector.com/tr-tr/location/bulgaria/?utm_campaign=repository&utm_content=location_bulgaria&utm_medium=referral&utm_source=github) | 21 | 3 | — |
+| [🇹🇼 Tayvan](https://www.foxdetector.com/tr-tr/location/taiwan/?utm_campaign=repository&utm_content=location_taiwan&utm_medium=referral&utm_source=github) | 21 | 5 | — |
+| [🇮🇪 İrlanda](https://www.foxdetector.com/tr-tr/location/ireland/?utm_campaign=repository&utm_content=location_ireland&utm_medium=referral&utm_source=github) | 19 | 3 | — |
+| [🇪🇪 Estonya](https://www.foxdetector.com/tr-tr/location/estonia/?utm_campaign=repository&utm_content=location_estonia&utm_medium=referral&utm_source=github) | 16 | 3 | — |
 | [🇮🇳 Hindistan](https://www.foxdetector.com/tr-tr/location/india/?utm_campaign=repository&utm_content=location_india&utm_medium=referral&utm_source=github) | 16 | 4 | — |
-| [🇮🇶 Irak](https://www.foxdetector.com/tr-tr/location/iraq/?utm_campaign=repository&utm_content=location_iraq&utm_medium=referral&utm_source=github) | 16 | 1 | — |
 | [🇳🇴 Norveç](https://www.foxdetector.com/tr-tr/location/norway/?utm_campaign=repository&utm_content=location_norway&utm_medium=referral&utm_source=github) | 16 | 4 | — |
+| [🇿🇦 Güney Afrika](https://www.foxdetector.com/tr-tr/location/south-africa/?utm_campaign=repository&utm_content=location_south-africa&utm_medium=referral&utm_source=github) | 15 | 4 | — |
 | [🇳🇬 Nijerya](https://www.foxdetector.com/tr-tr/location/nigeria/?utm_campaign=repository&utm_content=location_nigeria&utm_medium=referral&utm_source=github) | 14 | 5 | — |
-| [🇿🇦 Güney Afrika](https://www.foxdetector.com/tr-tr/location/south-africa/?utm_campaign=repository&utm_content=location_south-africa&utm_medium=referral&utm_source=github) | 14 | 4 | — |
-| [🇮🇩 Endonezya](https://www.foxdetector.com/tr-tr/location/indonesia/?utm_campaign=repository&utm_content=location_indonesia&utm_medium=referral&utm_source=github) | 13 | 1 | — |
-| [🇱🇺 Lüksemburg](https://www.foxdetector.com/tr-tr/location/luxembourg/?utm_campaign=repository&utm_content=location_luxembourg&utm_medium=referral&utm_source=github) | 13 | 3 | — |
-| [🇰🇿 Kazakistan](https://www.foxdetector.com/tr-tr/location/kazakhstan/?utm_campaign=repository&utm_content=location_kazakhstan&utm_medium=referral&utm_source=github) | 11 | 3 | — |
+| [🇱🇺 Lüksemburg](https://www.foxdetector.com/tr-tr/location/luxembourg/?utm_campaign=repository&utm_content=location_luxembourg&utm_medium=referral&utm_source=github) | 12 | 3 | — |
 | [🇻🇳 Vietnam](https://www.foxdetector.com/tr-tr/location/vietnam/?utm_campaign=repository&utm_content=location_vietnam&utm_medium=referral&utm_source=github) | 11 | 2 | — |
+| [🇰🇿 Kazakistan](https://www.foxdetector.com/tr-tr/location/kazakhstan/?utm_campaign=repository&utm_content=location_kazakhstan&utm_medium=referral&utm_source=github) | 10 | 3 | — |
+| [🇷🇴 Romanya](https://www.foxdetector.com/tr-tr/location/romania/?utm_campaign=repository&utm_content=location_romania&utm_medium=referral&utm_source=github) | 10 | 3 | — |
 | [🇺🇦 Ukrayna](https://www.foxdetector.com/tr-tr/location/ukraine/?utm_campaign=repository&utm_content=location_ukraine&utm_medium=referral&utm_source=github) | 10 | 4 | — |
 | [🇦🇪 Birleşik Arap Emirlikleri](https://www.foxdetector.com/tr-tr/location/united-arab-emirates/?utm_campaign=repository&utm_content=location_united-arab-emirates&utm_medium=referral&utm_source=github) | 10 | 2 | — |
 | [🇮🇸 İzlanda](https://www.foxdetector.com/tr-tr/location/iceland/?utm_campaign=repository&utm_content=location_iceland&utm_medium=referral&utm_source=github) | 9 | 3 | — |
-| [🇱🇻 Letonya](https://www.foxdetector.com/tr-tr/location/latvia/?utm_campaign=repository&utm_content=location_latvia&utm_medium=referral&utm_source=github) | 9 | 2 | — |
 | [🇵🇹 Portekiz](https://www.foxdetector.com/tr-tr/location/portugal/?utm_campaign=repository&utm_content=location_portugal&utm_medium=referral&utm_source=github) | 9 | 3 | — |
-| [🇷🇴 Romanya](https://www.foxdetector.com/tr-tr/location/romania/?utm_campaign=repository&utm_content=location_romania&utm_medium=referral&utm_source=github) | 9 | 3 | — |
-| [🇸🇰 Slovakya](https://www.foxdetector.com/tr-tr/location/slovakia/?utm_campaign=repository&utm_content=location_slovakia&utm_medium=referral&utm_source=github) | 9 | 3 | — |
 | [🇭🇷 Hırvatistan](https://www.foxdetector.com/tr-tr/location/croatia/?utm_campaign=repository&utm_content=location_croatia&utm_medium=referral&utm_source=github) | 8 | 3 | — |
 | [🇲🇩 Moldova](https://www.foxdetector.com/tr-tr/location/moldova/?utm_campaign=repository&utm_content=location_moldova&utm_medium=referral&utm_source=github) | 8 | 3 | — |
 | [🇳🇿 Yeni Zelanda](https://www.foxdetector.com/tr-tr/location/new-zealand/?utm_campaign=repository&utm_content=location_new-zealand&utm_medium=referral&utm_source=github) | 8 | 3 | — |
+| [🇸🇰 Slovakya](https://www.foxdetector.com/tr-tr/location/slovakia/?utm_campaign=repository&utm_content=location_slovakia&utm_medium=referral&utm_source=github) | 8 | 3 | — |
 | [🇵🇪 Peru](https://www.foxdetector.com/tr-tr/location/peru/?utm_campaign=repository&utm_content=location_peru&utm_medium=referral&utm_source=github) | 7 | 3 | — |
-| [🇵🇭 Filipinler](https://www.foxdetector.com/tr-tr/location/philippines/?utm_campaign=repository&utm_content=location_philippines&utm_medium=referral&utm_source=github) | 7 | 3 | — |
 | [🇦🇷 Arjantin](https://www.foxdetector.com/tr-tr/location/argentina/?utm_campaign=repository&utm_content=location_argentina&utm_medium=referral&utm_source=github) | 6 | 3 | — |
 | [🇨🇴 Kolombiya](https://www.foxdetector.com/tr-tr/location/colombia/?utm_campaign=repository&utm_content=location_colombia&utm_medium=referral&utm_source=github) | 6 | 3 | — |
 | [🇩🇰 Danimarka](https://www.foxdetector.com/tr-tr/location/denmark/?utm_campaign=repository&utm_content=location_denmark&utm_medium=referral&utm_source=github) | 6 | 2 | — |
-| [🇬🇷 Yunanistan](https://www.foxdetector.com/tr-tr/location/greece/?utm_campaign=repository&utm_content=location_greece&utm_medium=referral&utm_source=github) | 6 | 2 | — |
 | [🇲🇾 Malezya](https://www.foxdetector.com/tr-tr/location/malaysia/?utm_campaign=repository&utm_content=location_malaysia&utm_medium=referral&utm_source=github) | 6 | 3 | — |
+| [🇵🇭 Filipinler](https://www.foxdetector.com/tr-tr/location/philippines/?utm_campaign=repository&utm_content=location_philippines&utm_medium=referral&utm_source=github) | 6 | 3 | — |
+| [🇬🇷 Yunanistan](https://www.foxdetector.com/tr-tr/location/greece/?utm_campaign=repository&utm_content=location_greece&utm_medium=referral&utm_source=github) | 5 | 2 | — |
 | [🇭🇺 Macaristan](https://www.foxdetector.com/tr-tr/location/hungary/?utm_campaign=repository&utm_content=location_hungary&utm_medium=referral&utm_source=github) | 5 | 2 | — |
-| [🇷🇺 Rusya](https://www.foxdetector.com/tr-tr/location/russia/?utm_campaign=repository&utm_content=location_russia&utm_medium=referral&utm_source=github) | 5 | 3 | — |
-| [🇦🇿 Azerbaycan](https://www.foxdetector.com/tr-tr/location/azerbaijan/?utm_campaign=repository&utm_content=location_azerbaijan&utm_medium=referral&utm_source=github) | 4 | 1 | — |
 | [🇵🇷 Porto Riko](https://www.foxdetector.com/tr-tr/location/puerto-rico/?utm_campaign=repository&utm_content=location_puerto-rico&utm_medium=referral&utm_source=github) | 4 | 2 | — |
-| [🇧🇦 Bosna-Hersek](https://www.foxdetector.com/tr-tr/location/bosnia-herzegovina/?utm_campaign=repository&utm_content=location_bosnia-herzegovina&utm_medium=referral&utm_source=github) | 3 | 1 | — |
+| [🇦🇿 Azerbaycan](https://www.foxdetector.com/tr-tr/location/azerbaijan/?utm_campaign=repository&utm_content=location_azerbaijan&utm_medium=referral&utm_source=github) | 3 | 1 | — |
 | [🇮🇷 İran](https://www.foxdetector.com/tr-tr/location/iran/?utm_campaign=repository&utm_content=location_iran&utm_medium=referral&utm_source=github) | 3 | 1 | — |
+| [🇱🇻 Letonya](https://www.foxdetector.com/tr-tr/location/latvia/?utm_campaign=repository&utm_content=location_latvia&utm_medium=referral&utm_source=github) | 3 | 1 | — |
+| [🇷🇺 Rusya](https://www.foxdetector.com/tr-tr/location/russia/?utm_campaign=repository&utm_content=location_russia&utm_medium=referral&utm_source=github) | 3 | 1 | — |
 | [🇦🇲 Ermenistan](https://www.foxdetector.com/tr-tr/location/armenia/?utm_campaign=repository&utm_content=location_armenia&utm_medium=referral&utm_source=github) | 2 | 1 | — |
 | [🇰🇼 Kuveyt](https://www.foxdetector.com/tr-tr/location/kuwait/?utm_campaign=repository&utm_content=location_kuwait&utm_medium=referral&utm_source=github) | 2 | 1 | — |
 | [🇦🇱 Arnavutluk](https://www.foxdetector.com/tr-tr/location/albania/?utm_campaign=repository&utm_content=location_albania&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇨🇳 Çin](https://www.foxdetector.com/tr-tr/location/china/?utm_campaign=repository&utm_content=location_china&utm_medium=referral&utm_source=github) | 1 | 1 | — |
-| [🇭🇳 Honduras](https://www.foxdetector.com/tr-tr/location/honduras/?utm_campaign=repository&utm_content=location_honduras&utm_medium=referral&utm_source=github) | 1 | 1 | — |
+| [🇮🇩 Endonezya](https://www.foxdetector.com/tr-tr/location/indonesia/?utm_campaign=repository&utm_content=location_indonesia&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇱🇷 Liberya](https://www.foxdetector.com/tr-tr/location/liberia/?utm_campaign=repository&utm_content=location_liberia&utm_medium=referral&utm_source=github) | 1 | 1 | — |
+| [🇲🇴 Çin Makao ÖİB](https://www.foxdetector.com/tr-tr/location/macau-sar-china/?utm_campaign=repository&utm_content=location_macau-sar-china&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇲🇲 Myanmar (Burma)](https://www.foxdetector.com/tr-tr/location/myanmar-burma/?utm_campaign=repository&utm_content=location_myanmar-burma&utm_medium=referral&utm_source=github) | 1 | 1 | — |
-| [🇵🇦 Panama](https://www.foxdetector.com/tr-tr/location/panama/?utm_campaign=repository&utm_content=location_panama&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 | [🇸🇦 Suudi Arabistan](https://www.foxdetector.com/tr-tr/location/saudi-arabia/?utm_campaign=repository&utm_content=location_saudi-arabia&utm_medium=referral&utm_source=github) | 1 | 1 | — |
-| [🇻🇮 ABD Virjin Adaları](https://www.foxdetector.com/tr-tr/location/u-s-virgin-islands/?utm_campaign=repository&utm_content=location_u-s-virgin-islands&utm_medium=referral&utm_source=github) | 1 | 1 | — |
 
