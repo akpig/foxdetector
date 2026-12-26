@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-25 23:49:38 UTC
+**Latest completed test** · 2026-12-26 05:58:22 UTC
 
-**Passed nodes** · 1883
+**Passed nodes** · 1861
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -17,25 +17,24 @@
 | --- | --- |
 | 🇺🇸 United States | 967 |
 | 🇬🇧 United Kingdom | 103 |
-| 🇩🇪 Germany | 102 |
 | 🇳🇱 Netherlands | 99 |
-| 🇫🇷 France | 94 |
-| 🇯🇵 Japan | 92 |
+| 🇫🇷 France | 93 |
+| 🇯🇵 Japan | 93 |
+| 🇩🇪 Germany | 90 |
 | 🇨🇭 Switzerland | 58 |
-| 🇮🇹 Italy | 45 |
-| 🇪🇸 Spain | 39 |
-| 🇨🇦 Canada | 37 |
+| 🇮🇹 Italy | 44 |
+| 🇪🇸 Spain | 40 |
+| 🇨🇦 Canada | 36 |
 | 🇸🇬 Singapore | 29 |
 | 🇸🇪 Sweden | 26 |
 | 🇧🇪 Belgium | 24 |
 | 🇵🇱 Poland | 15 |
+| 🇧🇬 Bulgaria | 11 |
 | 🇦🇹 Austria | 10 |
-| 🇧🇬 Bulgaria | 10 |
-| 🇭🇰 Hong Kong SAR China | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇰🇷 South Korea | 9 |
 | 🇧🇷 Brazil | 8 |
-| 🇱🇻 Latvia | 6 |
+| 🇰🇷 South Korea | 8 |
+| 🇭🇰 Hong Kong SAR China | 7 |
 | 🇲🇽 Mexico | 6 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇱 Israel | 4 |
@@ -57,6 +56,7 @@
 | 🇨🇿 Czechia | 2 |
 | 🇮🇪 Ireland | 2 |
 | 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Norway | 2 |
@@ -66,19 +66,17 @@
 | 🇷🇺 Russia | 2 |
 | 🇹🇷 Turkey | 2 |
 | 🇹🇼 Taiwan | 2 |
-| 🇦🇪 United Arab Emirates | 1 |
 | 🇦🇱 Albania | 1 |
 | 🇭🇳 Honduras | 1 |
-| 🇰🇿 Kazakhstan | 1 |
 | 🇹🇭 Thailand | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · JXXK | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · X7QX | 🇫🇷 France | 4 ms (🇫🇷 France) | 27/27 |
 | 🇫🇷 France · 0CE8 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 875M | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · X7QX | 🇫🇷 France | 6 ms (🇫🇷 France) | 26/26 |
+| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 875M | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JXXK | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
 
