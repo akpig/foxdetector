@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2026-12-25 17:45:45 UTC
+**最近完成檢測** · 2026-12-25 23:49:38 UTC
 
-**通過節點** · 337
+**通過節點** · 391
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | 通訊協定 | 通過節點 |
 | --- | --- |
-| VLESS | 169 |
-| Shadowsocks | 93 |
-| VMess | 72 |
-| Hysteria2 | 2 |
+| VLESS | 208 |
+| Shadowsocks | 102 |
+| VMess | 75 |
+| Hysteria2 | 5 |
 | AnyTLS | 1 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇩🇪 德國 · R3FK | VLESS | 12 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · S2Z2 | VLESS | 14 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · GYMB | Shadowsocks | 14 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · 2ASE | VMess | 14 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · PKSG | VLESS | 15 ms (🇫🇷 法國) | 28/28 |
 | 🇩🇪 德國 · 76M6 | VMess | 15 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · 1YTN | VLESS | 15 ms (🇫🇷 法國) | 28/28 |
-| 🇩🇪 德國 · FA2E | Shadowsocks | 15 ms (🇫🇷 法國) | 28/28 |
+| 🇩🇪 德國 · HP2M | Shadowsocks | 15 ms (🇫🇷 法國) | 28/28 |
 

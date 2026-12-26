@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-25 17:45:45 UTC
+**直近の検証完了時刻** · 2026-12-25 23:49:38 UTC
 
-**検証に合格したノード** · 337
+**検証に合格したノード** · 391
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,19 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VLESS | 169 |
-| Shadowsocks | 93 |
-| VMess | 72 |
-| Hysteria2 | 2 |
+| VLESS | 208 |
+| Shadowsocks | 102 |
+| VMess | 75 |
+| Hysteria2 | 5 |
 | AnyTLS | 1 |
 
 ## テストに合格したノードの例
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇩🇪 ドイツ · R3FK | VLESS | 12 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · S2Z2 | VLESS | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · GYMB | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · 2ASE | VMess | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · PKSG | VLESS | 15 ms (🇫🇷 フランス) | 28/28 |
 | 🇩🇪 ドイツ · 76M6 | VMess | 15 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · 1YTN | VLESS | 15 ms (🇫🇷 フランス) | 28/28 |
-| 🇩🇪 ドイツ · FA2E | Shadowsocks | 15 ms (🇫🇷 フランス) | 28/28 |
+| 🇩🇪 ドイツ · HP2M | Shadowsocks | 15 ms (🇫🇷 フランス) | 28/28 |
 
