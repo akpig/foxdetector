@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 11:54:55 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 17:59:15 UTC
 
-**Nút đạt yêu cầu** · 1888
+**Nút đạt yêu cầu** · 1870
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,16 +15,16 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 973 |
+| 🇺🇸 Hoa Kỳ | 974 |
 | 🇬🇧 Vương quốc Anh | 107 |
-| 🇩🇪 Đức | 102 |
-| 🇳🇱 Hà Lan | 98 |
-| 🇫🇷 Pháp | 94 |
-| 🇯🇵 Nhật Bản | 92 |
+| 🇳🇱 Hà Lan | 99 |
+| 🇩🇪 Đức | 92 |
+| 🇫🇷 Pháp | 91 |
+| 🇯🇵 Nhật Bản | 91 |
 | 🇨🇭 Thụy Sĩ | 60 |
-| 🇮🇹 Italy | 45 |
-| 🇪🇸 Tây Ban Nha | 40 |
-| 🇨🇦 Canada | 37 |
+| 🇮🇹 Italy | 44 |
+| 🇪🇸 Tây Ban Nha | 39 |
+| 🇨🇦 Canada | 36 |
 | 🇸🇬 Singapore | 30 |
 | 🇸🇪 Thụy Điển | 26 |
 | 🇧🇪 Bỉ | 24 |
@@ -32,9 +32,9 @@
 | 🇧🇬 Bulgaria | 12 |
 | 🇦🇹 Áo | 10 |
 | 🇱🇹 Litva | 10 |
-| 🇰🇷 Hàn Quốc | 9 |
 | 🇧🇷 Brazil | 8 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 7 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 8 |
+| 🇰🇷 Hàn Quốc | 6 |
 | 🇲🇽 Mexico | 6 |
 | 🇪🇪 Estonia | 4 |
 | 🇫🇮 Phần Lan | 4 |
@@ -50,13 +50,13 @@
 | 🇵🇪 Peru | 3 |
 | 🇵🇹 Bồ Đào Nha | 3 |
 | 🇷🇴 Romania | 3 |
-| 🇷🇺 Nga | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇨🇿 Séc | 2 |
 | 🇮🇪 Ireland | 2 |
 | 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Na Uy | 2 |
@@ -72,9 +72,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · X7QX | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · AAHF | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · WXSC | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0CE8 | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 0CE8 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 8REG | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · X7QX | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · WXSC | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
 

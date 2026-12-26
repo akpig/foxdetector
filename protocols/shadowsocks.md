@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-26 11:54:55 UTC
+**Latest completed test** · 2026-12-26 17:59:15 UTC
 
-**Passed nodes** · 1888
+**Passed nodes** · 1870
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,16 +15,16 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 973 |
+| 🇺🇸 United States | 974 |
 | 🇬🇧 United Kingdom | 107 |
-| 🇩🇪 Germany | 102 |
-| 🇳🇱 Netherlands | 98 |
-| 🇫🇷 France | 94 |
-| 🇯🇵 Japan | 92 |
+| 🇳🇱 Netherlands | 99 |
+| 🇩🇪 Germany | 92 |
+| 🇫🇷 France | 91 |
+| 🇯🇵 Japan | 91 |
 | 🇨🇭 Switzerland | 60 |
-| 🇮🇹 Italy | 45 |
-| 🇪🇸 Spain | 40 |
-| 🇨🇦 Canada | 37 |
+| 🇮🇹 Italy | 44 |
+| 🇪🇸 Spain | 39 |
+| 🇨🇦 Canada | 36 |
 | 🇸🇬 Singapore | 30 |
 | 🇸🇪 Sweden | 26 |
 | 🇧🇪 Belgium | 24 |
@@ -32,9 +32,9 @@
 | 🇧🇬 Bulgaria | 12 |
 | 🇦🇹 Austria | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇰🇷 South Korea | 9 |
 | 🇧🇷 Brazil | 8 |
-| 🇭🇰 Hong Kong SAR China | 7 |
+| 🇭🇰 Hong Kong SAR China | 8 |
+| 🇰🇷 South Korea | 6 |
 | 🇲🇽 Mexico | 6 |
 | 🇪🇪 Estonia | 4 |
 | 🇫🇮 Finland | 4 |
@@ -50,13 +50,13 @@
 | 🇵🇪 Peru | 3 |
 | 🇵🇹 Portugal | 3 |
 | 🇷🇴 Romania | 3 |
-| 🇷🇺 Russia | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇨🇿 Czechia | 2 |
 | 🇮🇪 Ireland | 2 |
 | 🇱🇺 Luxembourg | 2 |
+| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Norway | 2 |
@@ -72,9 +72,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · JXXK | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · X7QX | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AAHF | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JXXK | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0CE8 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8REG | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · X7QX | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · WXSC | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
 

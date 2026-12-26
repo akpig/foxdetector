@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2026-12-26 11:54:55 UTC
+**直近の検証完了時刻** · 2026-12-26 17:59:15 UTC
 
-**検証に合格したノード** · 2531
+**検証に合格したノード** · 2499
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| Shadowsocks | 973 |
-| VLESS | 815 |
-| VMess | 709 |
+| Shadowsocks | 974 |
+| VLESS | 794 |
+| VMess | 696 |
 | Hysteria2 | 18 |
-| Trojan | 8 |
+| Trojan | 9 |
 | AnyTLS | 4 |
 | TUIC | 4 |
 
@@ -27,9 +27,9 @@
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇺🇸 アメリカ合衆国 · A7YY | Shadowsocks | 13 ms (🇫🇷 フランス) | 24/24 |
-| 🇺🇸 アメリカ合衆国 · ADS4 | Shadowsocks | 14 ms (🇫🇷 フランス) | 26/26 |
-| 🇺🇸 アメリカ合衆国 · HRB8 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
-| 🇺🇸 アメリカ合衆国 · KMB1 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
-| 🇺🇸 アメリカ合衆国 · J62A | VMess | 14 ms (🇫🇷 フランス) | 26/26 |
+| 🇺🇸 アメリカ合衆国 · ADS4 | Shadowsocks | 14 ms (🇫🇷 フランス) | 27/27 |
+| 🇺🇸 アメリカ合衆国 · 3VHH | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇺🇸 アメリカ合衆国 · SWZS | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇺🇸 アメリカ合衆国 · K6S7 | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
+| 🇺🇸 アメリカ合衆国 · W5BV | Shadowsocks | 14 ms (🇫🇷 フランス) | 28/28 |
 

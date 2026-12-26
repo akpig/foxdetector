@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 11:54:55 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 17:59:15 UTC
 
-**Nút đạt yêu cầu** · 367
+**Nút đạt yêu cầu** · 355
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/germany/?utm_campaign=repository&utm_content=location_germany_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VLESS | 187 |
-| Shadowsocks | 102 |
-| VMess | 73 |
+| VLESS | 184 |
+| Shadowsocks | 92 |
+| VMess | 74 |
 | Hysteria2 | 4 |
 | AnyTLS | 1 |
 
@@ -25,9 +25,9 @@
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇩🇪 Đức · ZMRF | VMess | 13 ms (🇫🇷 Pháp) | 25/25 |
-| 🇩🇪 Đức · Q9KG | VMess | 14 ms (🇫🇷 Pháp) | 22/22 |
-| 🇩🇪 Đức · MGZ3 | Shadowsocks | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · GYMB | Shadowsocks | 15 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 1H7Y | VLESS | 15 ms (🇫🇷 Pháp) | 22/22 |
+| 🇩🇪 Đức · GJJM | VLESS | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · GYMB | Shadowsocks | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · DKW8 | VMess | 14 ms (🇫🇷 Pháp) | 22/22 |
+| 🇩🇪 Đức · E4DD | VLESS | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · Q2K4 | VMess | 16 ms (🇫🇷 Pháp) | 28/28 |
 
