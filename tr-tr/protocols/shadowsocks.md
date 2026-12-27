@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-27 06:02:44 UTC
+**Son testin tamamlanma zamanı** · 2026-12-27 12:00:32 UTC
 
-**Testi geçen düğümler** · 2120
+**Testi geçen düğümler** · 2122
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,21 +15,21 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1067 |
-| 🇫🇷 Fransa | 155 |
-| 🇬🇧 Birleşik Krallık | 139 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1072 |
+| 🇫🇷 Fransa | 154 |
+| 🇬🇧 Birleşik Krallık | 140 |
 | 🇳🇱 Hollanda | 106 |
-| 🇯🇵 Japonya | 94 |
-| 🇩🇪 Almanya | 93 |
+| 🇯🇵 Japonya | 93 |
+| 🇩🇪 Almanya | 90 |
 | 🇨🇭 İsviçre | 69 |
-| 🇮🇹 İtalya | 49 |
+| 🇮🇹 İtalya | 48 |
+| 🇸🇬 Singapur | 40 |
 | 🇪🇸 İspanya | 39 |
-| 🇸🇬 Singapur | 38 |
 | 🇨🇦 Kanada | 37 |
 | 🇸🇪 İsveç | 26 |
 | 🇧🇪 Belçika | 24 |
 | 🇧🇷 Brezilya | 19 |
-| 🇵🇱 Polonya | 14 |
+| 🇵🇱 Polonya | 15 |
 | 🇦🇹 Avusturya | 12 |
 | 🇧🇬 Bulgaristan | 12 |
 | 🇰🇷 Güney Kore | 11 |
@@ -42,7 +42,6 @@
 | 🇫🇮 Finlandiya | 4 |
 | 🇮🇱 İsrail | 4 |
 | 🇮🇳 Hindistan | 4 |
-| 🇹🇷 Türkiye | 4 |
 | 🇺🇦 Ukrayna | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇦🇷 Arjantin | 3 |
@@ -53,6 +52,7 @@
 | 🇵🇹 Portekiz | 3 |
 | 🇷🇴 Romanya | 3 |
 | 🇸🇰 Slovakya | 3 |
+| 🇹🇷 Türkiye | 3 |
 | 🇦🇺 Avustralya | 2 |
 | 🇨🇴 Kolombiya | 2 |
 | 🇨🇿 Çekya | 2 |
@@ -74,7 +74,7 @@
 | --- | --- | --- | --- |
 | 🇫🇷 Fransa · JXXK | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WWQM | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
 

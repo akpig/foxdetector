@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2026-12-27 06:02:44 UTC
+**最近检测完成** · 2026-12-27 12:00:32 UTC
 
-**通过节点** · 2747
+**通过节点** · 2716
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| Shadowsocks | 1067 |
-| VLESS | 929 |
-| VMess | 713 |
-| Hysteria2 | 19 |
-| Trojan | 10 |
+| Shadowsocks | 1072 |
+| VLESS | 875 |
+| VMess | 731 |
+| Hysteria2 | 20 |
+| Trojan | 9 |
 | AnyTLS | 5 |
 | TUIC | 4 |
 
@@ -27,9 +27,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇺🇸 美国 · CSE2 | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
-| 🇺🇸 美国 · 9V3H | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
-| 🇺🇸 美国 · 4MPA | VLESS | 13 ms (🇫🇷 法国) | 22/22 |
-| 🇺🇸 美国 · MN2C | VLESS | 13 ms (🇫🇷 法国) | 28/28 |
+| 🇺🇸 美国 · 3VHH | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
+| 🇺🇸 美国 · KHTW | Shadowsocks | 14 ms (🇫🇷 法国) | 24/24 |
 | 🇺🇸 美国 · QQC7 | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
+| 🇺🇸 美国 · K6S7 | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
+| 🇺🇸 美国 · 492E | Shadowsocks | 14 ms (🇫🇷 法国) | 28/28 |
 
