@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 17:59:15 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 23:55:21 UTC
 
-**Nút đạt yêu cầu** · 1388
+**Nút đạt yêu cầu** · 1435
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,45 +15,46 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 696 |
-| 🇩🇪 Đức | 74 |
-| 🇬🇧 Vương quốc Anh | 73 |
-| 🇨🇦 Canada | 54 |
-| 🇸🇬 Singapore | 53 |
-| 🇧🇪 Bỉ | 46 |
-| 🇫🇷 Pháp | 43 |
-| 🇳🇱 Hà Lan | 37 |
+| 🇺🇸 Hoa Kỳ | 718 |
+| 🇬🇧 Vương quốc Anh | 80 |
+| 🇩🇪 Đức | 73 |
+| 🇸🇬 Singapore | 57 |
+| 🇨🇦 Canada | 53 |
+| 🇫🇷 Pháp | 52 |
+| 🇧🇪 Bỉ | 48 |
+| 🇳🇱 Hà Lan | 36 |
 | 🇮🇹 Italy | 32 |
-| 🇸🇪 Thụy Điển | 32 |
-| 🇪🇸 Tây Ban Nha | 26 |
+| 🇸🇪 Thụy Điển | 30 |
+| 🇪🇸 Tây Ban Nha | 25 |
+| 🇯🇵 Nhật Bản | 22 |
 | 🇦🇹 Áo | 21 |
-| 🇯🇵 Nhật Bản | 21 |
 | 🇧🇷 Brazil | 14 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 14 |
+| 🇰🇷 Hàn Quốc | 14 |
 | 🇨🇭 Thụy Sĩ | 11 |
 | 🇲🇽 Mexico | 10 |
-| 🇰🇷 Hàn Quốc | 9 |
 | 🇵🇱 Ba Lan | 9 |
-| 🇮🇳 Ấn Độ | 8 |
 | 🇳🇴 Na Uy | 8 |
+| 🇮🇳 Ấn Độ | 7 |
 | 🇫🇮 Phần Lan | 6 |
+| 🇵🇹 Bồ Đào Nha | 5 |
 | 🇹🇭 Thái Lan | 5 |
-| 🇿🇦 Nam Phi | 5 |
+| 🇹🇼 Đài Loan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
+| 🇮🇱 Israel | 4 |
 | 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
 | 🇲🇩 Moldova | 4 |
+| 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
-| 🇵🇹 Bồ Đào Nha | 4 |
-| 🇹🇼 Đài Loan | 4 |
+| 🇿🇦 Nam Phi | 4 |
 | 🇩🇰 Đan Mạch | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
-| 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
-| 🇲🇾 Malaysia | 3 |
+| 🇵🇪 Peru | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
@@ -61,7 +62,6 @@
 | 🇨🇴 Colombia | 2 |
 | 🇬🇷 Hy Lạp | 2 |
 | 🇳🇬 Nigeria | 2 |
-| 🇵🇪 Peru | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇺🇦 Ukraina | 2 |
 | 🇦🇷 Argentina | 1 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 1PFY | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇱🇺 Luxembourg · S735 | 🇱🇺 Luxembourg | 14 ms (🇫🇷 Pháp) | 20/20 |
-| 🇫🇷 Pháp · 4XB7 | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · X5XM | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · 6M70 | 🇺🇸 Hoa Kỳ | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · BNP9 | 🇺🇸 Hoa Kỳ | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇵🇱 Ba Lan · CMCJ | 🇵🇱 Ba Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4XB7 | 🇫🇷 Pháp | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 1D0Q | 🇩🇪 Đức | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇳🇱 Hà Lan · WHHH | 🇳🇱 Hà Lan | 17 ms (🇫🇷 Pháp) | 27/27 |
 

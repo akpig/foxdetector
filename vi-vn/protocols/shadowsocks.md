@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 17:59:15 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-26 23:55:21 UTC
 
-**Nút đạt yêu cầu** · 1870
+**Nút đạt yêu cầu** · 2088
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,33 +15,34 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 974 |
-| 🇬🇧 Vương quốc Anh | 107 |
-| 🇳🇱 Hà Lan | 99 |
-| 🇩🇪 Đức | 92 |
-| 🇫🇷 Pháp | 91 |
-| 🇯🇵 Nhật Bản | 91 |
-| 🇨🇭 Thụy Sĩ | 60 |
-| 🇮🇹 Italy | 44 |
-| 🇪🇸 Tây Ban Nha | 39 |
-| 🇨🇦 Canada | 36 |
-| 🇸🇬 Singapore | 30 |
+| 🇺🇸 Hoa Kỳ | 1048 |
+| 🇫🇷 Pháp | 153 |
+| 🇬🇧 Vương quốc Anh | 133 |
+| 🇳🇱 Hà Lan | 103 |
+| 🇩🇪 Đức | 99 |
+| 🇯🇵 Nhật Bản | 93 |
+| 🇨🇭 Thụy Sĩ | 69 |
+| 🇮🇹 Italy | 48 |
+| 🇪🇸 Tây Ban Nha | 38 |
+| 🇨🇦 Canada | 37 |
+| 🇸🇬 Singapore | 37 |
 | 🇸🇪 Thụy Điển | 26 |
 | 🇧🇪 Bỉ | 24 |
+| 🇧🇷 Brazil | 19 |
 | 🇵🇱 Ba Lan | 15 |
+| 🇦🇹 Áo | 12 |
 | 🇧🇬 Bulgaria | 12 |
-| 🇦🇹 Áo | 10 |
 | 🇱🇹 Litva | 10 |
-| 🇧🇷 Brazil | 8 |
+| 🇱🇻 Latvia | 9 |
 | 🇭🇰 Hồng Kông, Trung Quốc | 8 |
-| 🇰🇷 Hàn Quốc | 6 |
+| 🇰🇷 Hàn Quốc | 7 |
 | 🇲🇽 Mexico | 6 |
+| 🇻🇳 Việt Nam | 5 |
 | 🇪🇪 Estonia | 4 |
 | 🇫🇮 Phần Lan | 4 |
 | 🇮🇱 Israel | 4 |
 | 🇮🇳 Ấn Độ | 4 |
 | 🇺🇦 Ukraina | 4 |
-| 🇻🇳 Việt Nam | 4 |
 | 🇿🇦 Nam Phi | 4 |
 | 🇦🇷 Argentina | 3 |
 | 🇭🇷 Croatia | 3 |
@@ -51,19 +52,18 @@
 | 🇵🇹 Bồ Đào Nha | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
+| 🇹🇷 Thổ Nhĩ Kỳ | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇨🇿 Séc | 2 |
 | 🇮🇪 Ireland | 2 |
 | 🇱🇺 Luxembourg | 2 |
-| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Na Uy | 2 |
 | 🇳🇿 New Zealand | 2 |
 | 🇵🇭 Philippines | 2 |
 | 🇵🇷 Puerto Rico | 2 |
-| 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇹🇼 Đài Loan | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇹🇭 Thái Lan | 1 |
@@ -72,9 +72,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 0CE8 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 8REG | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · X7QX | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · WXSC | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | 3 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 8REG | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 875M | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · ZBA3 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 1Z84 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-26 17:59:15 UTC
+**Latest completed test** · 2026-12-26 23:55:21 UTC
 
-**Passed nodes** · 1870
+**Passed nodes** · 2088
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,33 +15,34 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 974 |
-| 🇬🇧 United Kingdom | 107 |
-| 🇳🇱 Netherlands | 99 |
-| 🇩🇪 Germany | 92 |
-| 🇫🇷 France | 91 |
-| 🇯🇵 Japan | 91 |
-| 🇨🇭 Switzerland | 60 |
-| 🇮🇹 Italy | 44 |
-| 🇪🇸 Spain | 39 |
-| 🇨🇦 Canada | 36 |
-| 🇸🇬 Singapore | 30 |
+| 🇺🇸 United States | 1048 |
+| 🇫🇷 France | 153 |
+| 🇬🇧 United Kingdom | 133 |
+| 🇳🇱 Netherlands | 103 |
+| 🇩🇪 Germany | 99 |
+| 🇯🇵 Japan | 93 |
+| 🇨🇭 Switzerland | 69 |
+| 🇮🇹 Italy | 48 |
+| 🇪🇸 Spain | 38 |
+| 🇨🇦 Canada | 37 |
+| 🇸🇬 Singapore | 37 |
 | 🇸🇪 Sweden | 26 |
 | 🇧🇪 Belgium | 24 |
+| 🇧🇷 Brazil | 19 |
 | 🇵🇱 Poland | 15 |
+| 🇦🇹 Austria | 12 |
 | 🇧🇬 Bulgaria | 12 |
-| 🇦🇹 Austria | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇧🇷 Brazil | 8 |
+| 🇱🇻 Latvia | 9 |
 | 🇭🇰 Hong Kong SAR China | 8 |
-| 🇰🇷 South Korea | 6 |
+| 🇰🇷 South Korea | 7 |
 | 🇲🇽 Mexico | 6 |
+| 🇻🇳 Vietnam | 5 |
 | 🇪🇪 Estonia | 4 |
 | 🇫🇮 Finland | 4 |
 | 🇮🇱 Israel | 4 |
 | 🇮🇳 India | 4 |
 | 🇺🇦 Ukraine | 4 |
-| 🇻🇳 Vietnam | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇦🇷 Argentina | 3 |
 | 🇭🇷 Croatia | 3 |
@@ -51,19 +52,18 @@
 | 🇵🇹 Portugal | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
+| 🇹🇷 Turkey | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇨🇿 Czechia | 2 |
 | 🇮🇪 Ireland | 2 |
 | 🇱🇺 Luxembourg | 2 |
-| 🇱🇻 Latvia | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇳🇴 Norway | 2 |
 | 🇳🇿 New Zealand | 2 |
 | 🇵🇭 Philippines | 2 |
 | 🇵🇷 Puerto Rico | 2 |
-| 🇹🇷 Turkey | 2 |
 | 🇹🇼 Taiwan | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇹🇭 Thailand | 1 |
@@ -72,9 +72,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · JXXK | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 8REG | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · X7QX | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JXXK | 🇫🇷 France | 3 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8REG | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 875M | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZBA3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1Z84 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-26 17:59:15 UTC
+**Son testin tamamlanma zamanı** · 2026-12-26 23:55:21 UTC
 
-**Testi geçen düğümler** · 1870
+**Testi geçen düğümler** · 2088
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,33 +15,34 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 974 |
-| 🇬🇧 Birleşik Krallık | 107 |
-| 🇳🇱 Hollanda | 99 |
-| 🇩🇪 Almanya | 92 |
-| 🇫🇷 Fransa | 91 |
-| 🇯🇵 Japonya | 91 |
-| 🇨🇭 İsviçre | 60 |
-| 🇮🇹 İtalya | 44 |
-| 🇪🇸 İspanya | 39 |
-| 🇨🇦 Kanada | 36 |
-| 🇸🇬 Singapur | 30 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1048 |
+| 🇫🇷 Fransa | 153 |
+| 🇬🇧 Birleşik Krallık | 133 |
+| 🇳🇱 Hollanda | 103 |
+| 🇩🇪 Almanya | 99 |
+| 🇯🇵 Japonya | 93 |
+| 🇨🇭 İsviçre | 69 |
+| 🇮🇹 İtalya | 48 |
+| 🇪🇸 İspanya | 38 |
+| 🇨🇦 Kanada | 37 |
+| 🇸🇬 Singapur | 37 |
 | 🇸🇪 İsveç | 26 |
 | 🇧🇪 Belçika | 24 |
+| 🇧🇷 Brezilya | 19 |
 | 🇵🇱 Polonya | 15 |
+| 🇦🇹 Avusturya | 12 |
 | 🇧🇬 Bulgaristan | 12 |
-| 🇦🇹 Avusturya | 10 |
 | 🇱🇹 Litvanya | 10 |
-| 🇧🇷 Brezilya | 8 |
+| 🇱🇻 Letonya | 9 |
 | 🇭🇰 Çin Hong Kong ÖİB | 8 |
-| 🇰🇷 Güney Kore | 6 |
+| 🇰🇷 Güney Kore | 7 |
 | 🇲🇽 Meksika | 6 |
+| 🇻🇳 Vietnam | 5 |
 | 🇪🇪 Estonya | 4 |
 | 🇫🇮 Finlandiya | 4 |
 | 🇮🇱 İsrail | 4 |
 | 🇮🇳 Hindistan | 4 |
 | 🇺🇦 Ukrayna | 4 |
-| 🇻🇳 Vietnam | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇦🇷 Arjantin | 3 |
 | 🇭🇷 Hırvatistan | 3 |
@@ -51,19 +52,18 @@
 | 🇵🇹 Portekiz | 3 |
 | 🇷🇴 Romanya | 3 |
 | 🇸🇰 Slovakya | 3 |
+| 🇹🇷 Türkiye | 3 |
 | 🇦🇺 Avustralya | 2 |
 | 🇨🇴 Kolombiya | 2 |
 | 🇨🇿 Çekya | 2 |
 | 🇮🇪 İrlanda | 2 |
 | 🇱🇺 Lüksemburg | 2 |
-| 🇱🇻 Letonya | 2 |
 | 🇲🇩 Moldova | 2 |
 | 🇳🇬 Nijerya | 2 |
 | 🇳🇴 Norveç | 2 |
 | 🇳🇿 Yeni Zelanda | 2 |
 | 🇵🇭 Filipinler | 2 |
 | 🇵🇷 Porto Riko | 2 |
-| 🇹🇷 Türkiye | 2 |
 | 🇹🇼 Tayvan | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇹🇭 Tayland | 1 |
@@ -72,9 +72,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · JXXK | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 8REG | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · JXXK | 🇫🇷 Fransa | 3 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 8REG | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 1Z84 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
 
