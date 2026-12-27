@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-27 12:00:32 UTC
+**Latest completed test** · 2026-12-27 18:06:42 UTC
 
-**Passed nodes** · 415
+**Passed nodes** · 407
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,18 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 198 |
-| Shadowsocks | 154 |
-| VMess | 56 |
+| VLESS | 194 |
+| Shadowsocks | 152 |
+| VMess | 55 |
 | Hysteria2 | 6 |
-| Trojan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · JXXK | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 875M | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 620K | VLESS | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · DQG3 | VLESS | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8CDM | Hysteria2 | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8REG | Shadowsocks | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1Z84 | Shadowsocks | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 2F5P | VLESS | 5 ms (🇫🇷 France) | 28/28 |
 

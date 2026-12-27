@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-27 12:00:32 UTC
+**Latest completed test** · 2026-12-27 18:06:42 UTC
 
-**Passed nodes** · 2716
+**Passed nodes** · 2714
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -16,9 +16,9 @@
 | Protocol | Passed nodes |
 | --- | --- |
 | Shadowsocks | 1072 |
-| VLESS | 875 |
-| VMess | 731 |
-| Hysteria2 | 20 |
+| VLESS | 879 |
+| VMess | 729 |
+| Hysteria2 | 16 |
 | Trojan | 9 |
 | AnyTLS | 5 |
 | TUIC | 4 |
@@ -27,9 +27,9 @@
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇺🇸 United States · 3VHH | Shadowsocks | 13 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · KHTW | Shadowsocks | 14 ms (🇫🇷 France) | 24/24 |
-| 🇺🇸 United States · QQC7 | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · KHTW | Shadowsocks | 14 ms (🇫🇷 France) | 25/25 |
+| 🇺🇸 United States · 2YBJ | Shadowsocks | 14 ms (🇫🇷 France) | 27/27 |
+| 🇺🇸 United States · SWZS | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · 3W9J | Shadowsocks | 14 ms (🇫🇷 France) | 27/27 |
 | 🇺🇸 United States · K6S7 | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · 492E | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
 
