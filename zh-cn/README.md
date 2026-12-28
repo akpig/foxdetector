@@ -13,10 +13,10 @@
 
 ## 最新检测快照
 
-**最近检测完成** · 2026-12-28 00:02:11 UTC
+**最近检测完成** · 2026-12-28 06:01:42 UTC
 
-**通过节点** · 6577  
-**出口位置** · 68  
+**通过节点** · 7253  
+**出口位置** · 73  
 **协议** · 7  
 **推荐节点** · 500
 
@@ -24,11 +24,11 @@
 
 | 排名 | 节点 | 出口位置 | 协议 | 观察点延时 | 连续通过 | 近期通过记录 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇷 法国 · JXXK | 🇫🇷 法国 | Shadowsocks | 5 ms (🇫🇷 法国) | 20 | 28/28 |
-| 2 | 🇧🇪 比利时 · TKMK | 🇧🇪 比利时 | Shadowsocks | 17 ms (🇫🇷 法国) | 20 | 28/28 |
-| 3 | 🇫🇷 法国 · X7QX | 🇫🇷 法国 | Shadowsocks | 4 ms (🇫🇷 法国) | 20 | 28/28 |
-| 4 | 🇺🇸 美国 · Z1P8 | 🇺🇸 美国 | Shadowsocks | 82 ms (🇫🇷 法国) | 20 | 28/28 |
-| 5 | 🇧🇪 比利时 · F58N | 🇧🇪 比利时 | Shadowsocks | 17 ms (🇫🇷 法国) | 20 | 21/21 |
+| 1 | 🇫🇷 法国 · JXXK | 🇫🇷 法国 | Shadowsocks | 6 ms (🇫🇷 法国) | 20 | 28/28 |
+| 2 | 🇧🇪 比利时 · TKMK | 🇧🇪 比利时 | Shadowsocks | 16 ms (🇫🇷 法国) | 20 | 28/28 |
+| 3 | 🇺🇸 美国 · Z1P8 | 🇺🇸 美国 | Shadowsocks | 83 ms (🇫🇷 法国) | 20 | 28/28 |
+| 4 | 🇺🇸 美国 · DQ22 | 🇺🇸 美国 | Shadowsocks | 112 ms (🇫🇷 法国) | 20 | 28/28 |
+| 6 | 🇨🇦 加拿大 · 5BT5 | 🇨🇦 加拿大 | Shadowsocks | 98 ms (🇫🇷 法国) | 20 | 28/28 |
 
 [查看完整榜单和导入方式](https://www.foxdetector.com/zh-cn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [浏览榜单预览](top500.md)
 

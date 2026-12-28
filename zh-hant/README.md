@@ -13,10 +13,10 @@
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2026-12-28 00:02:11 UTC
+**最近完成檢測** · 2026-12-28 06:01:42 UTC
 
-**通過節點** · 6577  
-**出口位置** · 68  
+**通過節點** · 7253  
+**出口位置** · 73  
 **通訊協定** · 7  
 **推薦節點** · 500
 
@@ -24,11 +24,11 @@
 
 | 排名 | 節點 | 出口位置 | 通訊協定 | 觀測點延遲 | 連續通過 | 近期通過紀錄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇫🇷 法國 · JXXK | 🇫🇷 法國 | Shadowsocks | 5 ms (🇫🇷 法國) | 20 | 28/28 |
-| 2 | 🇧🇪 比利時 · TKMK | 🇧🇪 比利時 | Shadowsocks | 17 ms (🇫🇷 法國) | 20 | 28/28 |
-| 3 | 🇫🇷 法國 · X7QX | 🇫🇷 法國 | Shadowsocks | 4 ms (🇫🇷 法國) | 20 | 28/28 |
-| 4 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 82 ms (🇫🇷 法國) | 20 | 28/28 |
-| 5 | 🇧🇪 比利時 · F58N | 🇧🇪 比利時 | Shadowsocks | 17 ms (🇫🇷 法國) | 20 | 21/21 |
+| 1 | 🇫🇷 法國 · JXXK | 🇫🇷 法國 | Shadowsocks | 6 ms (🇫🇷 法國) | 20 | 28/28 |
+| 2 | 🇧🇪 比利時 · TKMK | 🇧🇪 比利時 | Shadowsocks | 16 ms (🇫🇷 法國) | 20 | 28/28 |
+| 3 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 83 ms (🇫🇷 法國) | 20 | 28/28 |
+| 4 | 🇺🇸 美國 · DQ22 | 🇺🇸 美國 | Shadowsocks | 112 ms (🇫🇷 法國) | 20 | 28/28 |
+| 6 | 🇨🇦 加拿大 · 5BT5 | 🇨🇦 加拿大 | Shadowsocks | 98 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 
