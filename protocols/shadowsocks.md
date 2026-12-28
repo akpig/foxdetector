@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-28 06:01:42 UTC
+**Latest completed test** · 2026-12-28 12:07:05 UTC
 
-**Passed nodes** · 2112
+**Passed nodes** · 2116
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,13 +15,13 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1074 |
-| 🇫🇷 France | 151 |
+| 🇺🇸 United States | 1070 |
+| 🇫🇷 France | 158 |
 | 🇬🇧 United Kingdom | 140 |
-| 🇳🇱 Netherlands | 106 |
-| 🇯🇵 Japan | 92 |
+| 🇳🇱 Netherlands | 105 |
+| 🇯🇵 Japan | 93 |
 | 🇩🇪 Germany | 80 |
-| 🇨🇭 Switzerland | 72 |
+| 🇨🇭 Switzerland | 71 |
 | 🇮🇹 Italy | 49 |
 | 🇸🇬 Singapore | 40 |
 | 🇪🇸 Spain | 39 |
@@ -31,14 +31,13 @@
 | 🇧🇷 Brazil | 19 |
 | 🇵🇱 Poland | 15 |
 | 🇦🇹 Austria | 12 |
+| 🇰🇷 South Korea | 11 |
+| 🇱🇻 Latvia | 11 |
 | 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 10 |
-| 🇱🇻 Latvia | 10 |
-| 🇰🇷 South Korea | 9 |
 | 🇭🇰 Hong Kong SAR China | 8 |
 | 🇲🇽 Mexico | 6 |
 | 🇻🇳 Vietnam | 5 |
-| 🇪🇪 Estonia | 4 |
 | 🇫🇮 Finland | 4 |
 | 🇮🇱 Israel | 4 |
 | 🇮🇳 India | 4 |
@@ -46,6 +45,7 @@
 | 🇺🇦 Ukraine | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇦🇷 Argentina | 3 |
+| 🇪🇪 Estonia | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇮🇸 Iceland | 3 |
 | 🇱🇺 Luxembourg | 3 |
@@ -72,9 +72,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · RY10 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0SV2 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
 | 🇫🇷 France · 0CE8 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · JXXK | 🇫🇷 France | 6 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 8REG | 🇫🇷 France | 7 ms (🇫🇷 France) | 28/28 |
+| 🇮🇸 Iceland · A7YE | 🇮🇸 Iceland | 12 ms (🇫🇷 France) | 28/28 |
+| 🇪🇪 Estonia · NTTE | 🇪🇪 Estonia | 12 ms (🇫🇷 France) | 26/26 |
+| 🇬🇧 United Kingdom · FC20 | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
 
