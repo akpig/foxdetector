@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2026-12-28 12:07:05 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2026-12-28 18:08:27 UTC
 
-**جانچ میں کامیاب نوڈز** · 436
+**جانچ میں کامیاب نوڈز** · 441
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,19 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| VLESS | 204 |
-| Shadowsocks | 158 |
+| VLESS | 209 |
+| Shadowsocks | 159 |
 | VMess | 67 |
 | Hysteria2 | 5 |
 | AnyTLS | 1 |
-| Trojan | 1 |
 
 ## ٹیسٹ میں کامیاب نوڈز کے نمونے
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇫🇷 فرانس · 0SV2 | Shadowsocks | 4 ms (🇫🇷 فرانس) | 28/28 |
-| 🇫🇷 فرانس · 3MD8 | Hysteria2 | 4 ms (🇫🇷 فرانس) | 28/28 |
-| 🇫🇷 فرانس · 8CDM | Hysteria2 | 4 ms (🇫🇷 فرانس) | 28/28 |
-| 🇫🇷 فرانس · 0CE8 | Shadowsocks | 5 ms (🇫🇷 فرانس) | 28/28 |
-| 🇫🇷 فرانس · 8PJT | VLESS | 5 ms (🇫🇷 فرانس) | 28/28 |
+| 🇫🇷 فرانس · AAHF | Shadowsocks | 4 ms (🇫🇷 فرانس) | 28/28 |
+| 🇫🇷 فرانس · 1GDF | VLESS | 4 ms (🇫🇷 فرانس) | 28/28 |
+| 🇫🇷 فرانس · 875M | Shadowsocks | 5 ms (🇫🇷 فرانس) | 28/28 |
+| 🇫🇷 فرانس · X7QX | Shadowsocks | 5 ms (🇫🇷 فرانس) | 28/28 |
+| 🇫🇷 فرانس · 8REG | Shadowsocks | 5 ms (🇫🇷 فرانس) | 28/28 |
 
