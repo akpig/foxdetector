@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-27 18:06:42 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-28 00:02:11 UTC
 
-**العُقد التي اجتازت الاختبار** · 407
+**العُقد التي اجتازت الاختبار** · 409
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,18 +15,18 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| VLESS | 194 |
+| VLESS | 191 |
 | Shadowsocks | 152 |
-| VMess | 55 |
-| Hysteria2 | 6 |
+| VMess | 61 |
+| Hysteria2 | 5 |
 
 ## عينة من العقد التي نجحت في الاختبار
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇫🇷 فرنسا · DQG3 | VLESS | 4 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇫🇷 فرنسا · 8CDM | Hysteria2 | 4 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇫🇷 فرنسا · 8REG | Shadowsocks | 5 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇫🇷 فرنسا · 1Z84 | Shadowsocks | 5 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇫🇷 فرنسا · 2F5P | VLESS | 5 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇫🇷 فرنسا · X7QX | Shadowsocks | 4 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇫🇷 فرنسا · 875M | Shadowsocks | 4 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇫🇷 فرنسا · JXXK | Shadowsocks | 5 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇫🇷 فرنسا · AAHF | Shadowsocks | 5 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇫🇷 فرنسا · WXSC | Shadowsocks | 5 ms (🇫🇷 فرنسا) | 28/28 |
 

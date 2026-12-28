@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-27 18:06:42 UTC
+**Latest completed test** · 2026-12-28 00:02:11 UTC
 
-**Passed nodes** · 1476
+**Passed nodes** · 1496
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,30 +15,31 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 729 |
+| 🇺🇸 United States | 738 |
 | 🇬🇧 United Kingdom | 91 |
-| 🇩🇪 Germany | 75 |
-| 🇨🇦 Canada | 59 |
-| 🇸🇬 Singapore | 58 |
-| 🇫🇷 France | 55 |
-| 🇧🇪 Belgium | 45 |
-| 🇳🇱 Netherlands | 40 |
-| 🇮🇹 Italy | 32 |
+| 🇩🇪 Germany | 73 |
+| 🇫🇷 France | 61 |
+| 🇸🇬 Singapore | 60 |
+| 🇨🇦 Canada | 58 |
+| 🇧🇪 Belgium | 46 |
+| 🇳🇱 Netherlands | 43 |
+| 🇮🇹 Italy | 31 |
 | 🇸🇪 Sweden | 30 |
-| 🇪🇸 Spain | 27 |
+| 🇪🇸 Spain | 26 |
 | 🇦🇹 Austria | 21 |
-| 🇯🇵 Japan | 21 |
-| 🇧🇷 Brazil | 18 |
-| 🇰🇷 South Korea | 15 |
-| 🇭🇰 Hong Kong SAR China | 14 |
+| 🇧🇷 Brazil | 20 |
+| 🇯🇵 Japan | 20 |
+| 🇭🇰 Hong Kong SAR China | 18 |
+| 🇰🇷 South Korea | 14 |
 | 🇨🇭 Switzerland | 12 |
-| 🇲🇽 Mexico | 11 |
+| 🇲🇽 Mexico | 10 |
 | 🇵🇱 Poland | 9 |
 | 🇳🇴 Norway | 8 |
 | 🇮🇳 India | 7 |
 | 🇫🇮 Finland | 6 |
-| 🇧🇬 Bulgaria | 5 |
 | 🇹🇭 Thailand | 5 |
+| 🇹🇼 Taiwan | 5 |
+| 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
 | 🇮🇸 Iceland | 4 |
@@ -47,22 +48,21 @@
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Portugal | 4 |
-| 🇹🇼 Taiwan | 4 |
+| 🇷🇴 Romania | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇩🇰 Denmark | 3 |
-| 🇬🇷 Greece | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
-| 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
+| 🇹🇷 Turkey | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
+| 🇬🇷 Greece | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
-| 🇹🇷 Turkey | 2 |
 | 🇺🇦 Ukraine | 2 |
 | 🇦🇷 Argentina | 1 |
 | 🇨🇳 China | 1 |
@@ -73,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 4XB7 | 🇫🇷 France | 14 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · D15K | 🇫🇷 France | 16 ms (🇫🇷 France) | 28/28 |
-| 🇩🇪 Germany · WN1C | 🇩🇪 Germany | 17 ms (🇫🇷 France) | 28/28 |
-| 🇺🇸 United States · JBEG | 🇺🇸 United States | 17 ms (🇫🇷 France) | 26/26 |
-| 🇺🇸 United States · X3SF | 🇺🇸 United States | 19 ms (🇫🇷 France) | 21/21 |
+| 🇪🇪 Estonia · FQKG | 🇪🇪 Estonia | 11 ms (🇫🇷 France) | 25/25 |
+| 🇱🇺 Luxembourg · 7JYV | 🇱🇺 Luxembourg | 14 ms (🇫🇷 France) | 25/25 |
+| 🇪🇪 Estonia · 9PK7 | 🇪🇪 Estonia | 14 ms (🇫🇷 France) | 25/25 |
+| 🇫🇷 France · 4XB7 | 🇫🇷 France | 15 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · SXVD | 🇫🇷 France | 15 ms (🇫🇷 France) | 28/28 |
 
