@@ -5,9 +5,9 @@
 
 [مواقع الخروج](README.md) · [FoxDetector](../README.md) · [أفضل ٥٠٠ عقدة](../top500.md)
 
-**وقت اكتمال آخر اختبار** · 2026-12-28 18:08:27 UTC
+**وقت اكتمال آخر اختبار** · 2026-12-29 00:00:09 UTC
 
-**العُقد التي اجتازت الاختبار** · 2611
+**العُقد التي اجتازت الاختبار** · 2634
 
 [عرض جميع العقد الناجحة وطرق الاستيراد](https://www.foxdetector.com/ar/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | البروتوكول | العُقد التي اجتازت الاختبار |
 | --- | --- |
-| Shadowsocks | 1075 |
-| VMess | 760 |
-| VLESS | 745 |
+| Shadowsocks | 1073 |
+| VMess | 771 |
+| VLESS | 758 |
 | Hysteria2 | 13 |
-| Trojan | 9 |
+| Trojan | 10 |
 | AnyTLS | 5 |
 | TUIC | 4 |
 
@@ -27,9 +27,9 @@
 
 | العقدة | البروتوكول | زمن الاستجابة وموقع الاختبار | نتائج الاختبارات الأخيرة |
 | --- | --- | --- | --- |
-| 🇺🇸 الولايات المتحدة · MNTV | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇺🇸 الولايات المتحدة · BJV2 | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇺🇸 الولايات المتحدة · DCN7 | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇺🇸 الولايات المتحدة · R529 | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇺🇸 الولايات المتحدة · FY40 | Shadowsocks | 13 ms (🇫🇷 فرنسا) | 27/27 |
 | 🇺🇸 الولايات المتحدة · KHTW | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇺🇸 الولايات المتحدة · 3VTH | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
-| 🇺🇸 الولايات المتحدة · SWZS | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
+| 🇺🇸 الولايات المتحدة · 9QQ0 | Shadowsocks | 14 ms (🇫🇷 فرنسا) | 28/28 |
 
