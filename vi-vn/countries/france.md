@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-29 06:12:26 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-29 12:10:38 UTC
 
-**Nút đạt yêu cầu** · 476
+**Nút đạt yêu cầu** · 442
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,10 +15,9 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| VLESS | 235 |
+| VLESS | 209 |
 | Shadowsocks | 162 |
 | VMess | 65 |
-| Trojan | 8 |
 | Hysteria2 | 5 |
 | AnyTLS | 1 |
 
@@ -26,9 +25,9 @@
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 875M | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · A7QH | Shadowsocks | 4 ms (🇫🇷 Pháp) | 21/21 |
-| 🇫🇷 Pháp · 8REG | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 1Z84 | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 7JAP | VLESS | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 0CE8 | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · RTS3 | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · N0PR | Shadowsocks | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · MBKQ | VLESS | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · JXXK | Shadowsocks | 5 ms (🇫🇷 Pháp) | 28/28 |
 
