@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-29 00:00:09 UTC
+**Son testin tamamlanma zamanı** · 2026-12-29 06:12:26 UTC
 
-**Testi geçen düğümler** · 2117
+**Testi geçen düğümler** · 2143
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,32 +15,33 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 1073 |
-| 🇫🇷 Fransa | 161 |
-| 🇬🇧 Birleşik Krallık | 140 |
-| 🇳🇱 Hollanda | 108 |
+| 🇺🇸 Amerika Birleşik Devletleri | 1074 |
+| 🇫🇷 Fransa | 162 |
+| 🇬🇧 Birleşik Krallık | 146 |
+| 🇳🇱 Hollanda | 122 |
 | 🇯🇵 Japonya | 92 |
-| 🇩🇪 Almanya | 75 |
-| 🇨🇭 İsviçre | 74 |
-| 🇮🇹 İtalya | 48 |
-| 🇪🇸 İspanya | 39 |
+| 🇩🇪 Almanya | 83 |
+| 🇨🇭 İsviçre | 80 |
+| 🇮🇹 İtalya | 49 |
 | 🇸🇬 Singapur | 38 |
 | 🇨🇦 Kanada | 37 |
+| 🇧🇪 Belçika | 25 |
 | 🇸🇪 İsveç | 25 |
-| 🇧🇪 Belçika | 24 |
+| 🇪🇸 İspanya | 22 |
 | 🇧🇷 Brezilya | 19 |
 | 🇵🇱 Polonya | 15 |
-| 🇦🇹 Avusturya | 13 |
+| 🇦🇹 Avusturya | 14 |
 | 🇧🇬 Bulgaristan | 11 |
+| 🇰🇷 Güney Kore | 11 |
 | 🇱🇹 Litvanya | 10 |
-| 🇰🇷 Güney Kore | 9 |
+| 🇭🇰 Çin Hong Kong ÖİB | 9 |
 | 🇱🇻 Letonya | 9 |
-| 🇭🇰 Çin Hong Kong ÖİB | 8 |
 | 🇲🇽 Meksika | 6 |
 | 🇻🇳 Vietnam | 5 |
 | 🇮🇱 İsrail | 4 |
 | 🇮🇳 Hindistan | 4 |
 | 🇱🇺 Lüksemburg | 4 |
+| 🇸🇰 Slovakya | 4 |
 | 🇹🇷 Türkiye | 4 |
 | 🇺🇦 Ukrayna | 4 |
 | 🇿🇦 Güney Afrika | 4 |
@@ -53,7 +54,6 @@
 | 🇵🇪 Peru | 3 |
 | 🇵🇹 Portekiz | 3 |
 | 🇷🇴 Romanya | 3 |
-| 🇸🇰 Slovakya | 3 |
 | 🇦🇺 Avustralya | 2 |
 | 🇨🇴 Kolombiya | 2 |
 | 🇨🇿 Çekya | 2 |
@@ -72,9 +72,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · RY10 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 1Z84 | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · A7QH | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 21/21 |
+| 🇫🇷 Fransa · 8REG | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 1Z84 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · YK7Q | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
 
