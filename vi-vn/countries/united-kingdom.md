@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-29 12:10:38 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-29 18:11:23 UTC
 
-**Nút đạt yêu cầu** · 388
+**Nút đạt yêu cầu** · 390
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -17,7 +17,7 @@
 | --- | --- |
 | Shadowsocks | 146 |
 | VLESS | 144 |
-| VMess | 92 |
+| VMess | 94 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
 
@@ -25,9 +25,9 @@
 
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇬🇧 Vương quốc Anh · FC20 | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · QKJS | Shadowsocks | 13 ms (🇫🇷 Pháp) | 27/27 |
-| 🇬🇧 Vương quốc Anh · PN9Q | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · DY3S | VLESS | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · 14M5 | VLESS | 16 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · WW4P | Shadowsocks | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · E1R3 | VMess | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · DQ6K | Shadowsocks | 16 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · 903P | VMess | 19 ms (🇫🇷 Pháp) | 28/28 |
+| 🇬🇧 Vương quốc Anh · DY3S | VLESS | 19 ms (🇫🇷 Pháp) | 28/28 |
 

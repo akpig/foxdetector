@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-29 12:10:38 UTC
+**Son testin tamamlanma zamanı** · 2026-12-29 18:11:23 UTC
 
-**Testi geçen düğümler** · 1534
+**Testi geçen düğümler** · 1551
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,54 +15,54 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 764 |
-| 🇬🇧 Birleşik Krallık | 92 |
-| 🇩🇪 Almanya | 78 |
-| 🇫🇷 Fransa | 65 |
-| 🇸🇬 Singapur | 64 |
-| 🇨🇦 Kanada | 57 |
-| 🇧🇪 Belçika | 47 |
-| 🇳🇱 Hollanda | 39 |
+| 🇺🇸 Amerika Birleşik Devletleri | 769 |
+| 🇬🇧 Birleşik Krallık | 94 |
+| 🇩🇪 Almanya | 77 |
+| 🇸🇬 Singapur | 67 |
+| 🇫🇷 Fransa | 66 |
+| 🇨🇦 Kanada | 59 |
+| 🇧🇪 Belçika | 48 |
+| 🇳🇱 Hollanda | 40 |
 | 🇮🇹 İtalya | 32 |
-| 🇸🇪 İsveç | 32 |
+| 🇸🇪 İsveç | 31 |
 | 🇪🇸 İspanya | 26 |
-| 🇦🇹 Avusturya | 22 |
-| 🇧🇷 Brezilya | 21 |
-| 🇯🇵 Japonya | 19 |
-| 🇭🇰 Çin Hong Kong ÖİB | 16 |
+| 🇦🇹 Avusturya | 21 |
+| 🇧🇷 Brezilya | 20 |
+| 🇯🇵 Japonya | 20 |
+| 🇭🇰 Çin Hong Kong ÖİB | 18 |
 | 🇰🇷 Güney Kore | 14 |
 | 🇨🇭 İsviçre | 12 |
-| 🇲🇽 Meksika | 10 |
+| 🇲🇽 Meksika | 11 |
 | 🇵🇱 Polonya | 9 |
-| 🇮🇳 Hindistan | 8 |
 | 🇳🇴 Norveç | 8 |
+| 🇮🇳 Hindistan | 7 |
 | 🇫🇮 Finlandiya | 5 |
-| 🇮🇸 İzlanda | 5 |
 | 🇹🇭 Tayland | 5 |
 | 🇹🇼 Tayvan | 5 |
+| 🇿🇦 Güney Afrika | 5 |
 | 🇧🇬 Bulgaristan | 4 |
 | 🇪🇪 Estonya | 4 |
-| 🇭🇷 Hırvatistan | 4 |
 | 🇮🇪 İrlanda | 4 |
+| 🇮🇸 İzlanda | 4 |
 | 🇱🇺 Lüksemburg | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malezya | 4 |
 | 🇳🇿 Yeni Zelanda | 4 |
 | 🇵🇹 Portekiz | 4 |
-| 🇿🇦 Güney Afrika | 4 |
+| 🇷🇴 Romanya | 4 |
+| 🇨🇴 Kolombiya | 3 |
 | 🇩🇰 Danimarka | 3 |
+| 🇬🇷 Yunanistan | 3 |
+| 🇭🇷 Hırvatistan | 3 |
 | 🇭🇺 Macaristan | 3 |
 | 🇮🇱 İsrail | 3 |
 | 🇰🇿 Kazakistan | 3 |
 | 🇵🇭 Filipinler | 3 |
-| 🇷🇴 Romanya | 3 |
 | 🇸🇰 Slovakya | 3 |
+| 🇹🇷 Türkiye | 3 |
 | 🇦🇺 Avustralya | 2 |
-| 🇨🇴 Kolombiya | 2 |
-| 🇬🇷 Yunanistan | 2 |
 | 🇳🇬 Nijerya | 2 |
 | 🇵🇪 Peru | 2 |
-| 🇹🇷 Türkiye | 2 |
 | 🇺🇦 Ukrayna | 2 |
 | 🇦🇷 Arjantin | 1 |
 | 🇨🇳 Çin | 1 |
@@ -73,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 4RF1 | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · F4F2 | 🇫🇷 Fransa | 9 ms (🇫🇷 Fransa) | 23/23 |
-| 🇫🇷 Fransa · 4XB7 | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 7CB9 | 🇫🇷 Fransa | 13 ms (🇫🇷 Fransa) | 28/28 |
-| 🇺🇸 Amerika Birleşik Devletleri · PEHR | 🇺🇸 Amerika Birleşik Devletleri | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 4Y62 | 🇫🇷 Fransa | 7 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · C3N4 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 21/21 |
+| 🇪🇪 Estonya · FQKG | 🇪🇪 Estonya | 12 ms (🇫🇷 Fransa) | 28/28 |
+| 🇺🇸 Amerika Birleşik Devletleri · M75Q | 🇺🇸 Amerika Birleşik Devletleri | 14 ms (🇫🇷 Fransa) | 23/23 |
+| 🇩🇪 Almanya · DSYK | 🇩🇪 Almanya | 14 ms (🇫🇷 Fransa) | 28/28 |
 

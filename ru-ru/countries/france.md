@@ -5,9 +5,9 @@
 
 [Места выхода](README.md) · [FoxDetector](../README.md) · [Топ-500](../top500.md)
 
-**Завершение последней проверки** · 2026-12-29 12:10:38 UTC
+**Завершение последней проверки** · 2026-12-29 18:11:23 UTC
 
-**Узлы, прошедшие проверку** · 442
+**Узлы, прошедшие проверку** · 440
 
 [Посмотреть все прошедшие проверку узлы и способы импорта](https://www.foxdetector.com/ru-ru/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Протокол | Узлы, прошедшие проверку |
 | --- | --- |
-| VLESS | 209 |
+| VLESS | 206 |
 | Shadowsocks | 162 |
-| VMess | 65 |
+| VMess | 66 |
 | Hysteria2 | 5 |
 | AnyTLS | 1 |
 
@@ -25,9 +25,9 @@
 
 | Узел | Протокол | Задержка и место проверки | Недавние проверки |
 | --- | --- | --- | --- |
+| 🇫🇷 Франция · JXXK | Shadowsocks | 4 ms (🇫🇷 Франция) | 28/28 |
 | 🇫🇷 Франция · 0CE8 | Shadowsocks | 4 ms (🇫🇷 Франция) | 28/28 |
-| 🇫🇷 Франция · RTS3 | Shadowsocks | 4 ms (🇫🇷 Франция) | 28/28 |
-| 🇫🇷 Франция · N0PR | Shadowsocks | 4 ms (🇫🇷 Франция) | 28/28 |
-| 🇫🇷 Франция · MBKQ | VLESS | 4 ms (🇫🇷 Франция) | 28/28 |
-| 🇫🇷 Франция · JXXK | Shadowsocks | 5 ms (🇫🇷 Франция) | 28/28 |
+| 🇫🇷 Франция · EK5G | Hysteria2 | 4 ms (🇫🇷 Франция) | 28/28 |
+| 🇫🇷 Франция · 8REG | Shadowsocks | 5 ms (🇫🇷 Франция) | 28/28 |
+| 🇫🇷 Франция · 1Z84 | Shadowsocks | 5 ms (🇫🇷 Франция) | 28/28 |
 
