@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-30 00:13:10 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-30 06:13:38 UTC
 
-**Nút đạt yêu cầu** · 1564
+**Nút đạt yêu cầu** · 1561
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,44 +15,44 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 773 |
-| 🇬🇧 Vương quốc Anh | 94 |
+| 🇺🇸 Hoa Kỳ | 775 |
+| 🇬🇧 Vương quốc Anh | 95 |
 | 🇩🇪 Đức | 80 |
-| 🇫🇷 Pháp | 67 |
-| 🇸🇬 Singapore | 67 |
-| 🇨🇦 Canada | 61 |
-| 🇧🇪 Bỉ | 49 |
-| 🇳🇱 Hà Lan | 39 |
+| 🇫🇷 Pháp | 69 |
+| 🇸🇬 Singapore | 64 |
+| 🇨🇦 Canada | 54 |
+| 🇧🇪 Bỉ | 48 |
+| 🇳🇱 Hà Lan | 41 |
 | 🇮🇹 Italy | 36 |
-| 🇸🇪 Thụy Điển | 31 |
+| 🇸🇪 Thụy Điển | 32 |
 | 🇪🇸 Tây Ban Nha | 27 |
 | 🇦🇹 Áo | 21 |
-| 🇧🇷 Brazil | 21 |
-| 🇯🇵 Nhật Bản | 19 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 14 |
-| 🇰🇷 Hàn Quốc | 14 |
+| 🇧🇷 Brazil | 20 |
+| 🇯🇵 Nhật Bản | 20 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 17 |
+| 🇰🇷 Hàn Quốc | 15 |
 | 🇨🇭 Thụy Sĩ | 12 |
-| 🇲🇽 Mexico | 11 |
-| 🇮🇳 Ấn Độ | 9 |
-| 🇳🇴 Na Uy | 9 |
+| 🇲🇽 Mexico | 10 |
 | 🇵🇱 Ba Lan | 9 |
-| 🇫🇮 Phần Lan | 5 |
-| 🇮🇸 Iceland | 5 |
-| 🇱🇺 Luxembourg | 5 |
-| 🇵🇹 Bồ Đào Nha | 5 |
+| 🇮🇳 Ấn Độ | 8 |
+| 🇳🇴 Na Uy | 8 |
+| 🇫🇮 Phần Lan | 6 |
 | 🇹🇭 Thái Lan | 5 |
 | 🇧🇬 Bulgaria | 4 |
+| 🇩🇰 Đan Mạch | 4 |
 | 🇪🇪 Estonia | 4 |
+| 🇭🇷 Croatia | 4 |
 | 🇮🇪 Ireland | 4 |
-| 🇮🇱 Israel | 4 |
+| 🇮🇸 Iceland | 4 |
+| 🇱🇺 Luxembourg | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
+| 🇵🇹 Bồ Đào Nha | 4 |
 | 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
-| 🇩🇰 Đan Mạch | 3 |
-| 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
+| 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · S275 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · A0Y2 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇱🇺 Luxembourg · S735 | 🇱🇺 Luxembourg | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · S2ZY | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇱🇺 Luxembourg · 6GS7 | 🇱🇺 Luxembourg | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4Y62 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · S275 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · GPMF | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 26/26 |
+| 🇬🇧 Vương quốc Anh · 94FP | 🇬🇧 Vương quốc Anh | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · 3XMJ | 🇺🇸 Hoa Kỳ | 11 ms (🇫🇷 Pháp) | 28/28 |
 

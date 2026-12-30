@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-30 00:13:10 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-30 06:13:38 UTC
 
-**Nút đạt yêu cầu** · 2139
+**Nút đạt yêu cầu** · 2144
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -16,10 +16,10 @@
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
 | 🇺🇸 Hoa Kỳ | 1059 |
-| 🇫🇷 Pháp | 162 |
+| 🇫🇷 Pháp | 161 |
 | 🇬🇧 Vương quốc Anh | 146 |
 | 🇳🇱 Hà Lan | 122 |
-| 🇩🇪 Đức | 96 |
+| 🇩🇪 Đức | 99 |
 | 🇯🇵 Nhật Bản | 92 |
 | 🇨🇭 Thụy Sĩ | 79 |
 | 🇮🇹 Italy | 52 |
@@ -31,11 +31,11 @@
 | 🇧🇷 Brazil | 19 |
 | 🇵🇱 Ba Lan | 15 |
 | 🇦🇹 Áo | 14 |
-| 🇧🇬 Bulgaria | 12 |
+| 🇧🇬 Bulgaria | 11 |
+| 🇰🇷 Hàn Quốc | 11 |
 | 🇱🇹 Litva | 10 |
-| 🇰🇷 Hàn Quốc | 9 |
-| 🇱🇻 Latvia | 8 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 7 |
+| 🇱🇻 Latvia | 9 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 8 |
 | 🇲🇽 Mexico | 6 |
 | 🇻🇳 Việt Nam | 5 |
 | 🇮🇱 Israel | 4 |
@@ -72,9 +72,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 0CE8 | 🇫🇷 Pháp | 3 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · AAHF | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 8REG | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · ZBA3 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · EMA0 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 26/26 |
+| 🇫🇷 Pháp · ZBA3 | 🇫🇷 Pháp | 3 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 0CE8 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 875M | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · X7QX | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
 

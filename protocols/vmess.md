@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-30 00:13:10 UTC
+**Latest completed test** · 2026-12-30 06:13:38 UTC
 
-**Passed nodes** · 1564
+**Passed nodes** · 1561
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,44 +15,44 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 773 |
-| 🇬🇧 United Kingdom | 94 |
+| 🇺🇸 United States | 775 |
+| 🇬🇧 United Kingdom | 95 |
 | 🇩🇪 Germany | 80 |
-| 🇫🇷 France | 67 |
-| 🇸🇬 Singapore | 67 |
-| 🇨🇦 Canada | 61 |
-| 🇧🇪 Belgium | 49 |
-| 🇳🇱 Netherlands | 39 |
+| 🇫🇷 France | 69 |
+| 🇸🇬 Singapore | 64 |
+| 🇨🇦 Canada | 54 |
+| 🇧🇪 Belgium | 48 |
+| 🇳🇱 Netherlands | 41 |
 | 🇮🇹 Italy | 36 |
-| 🇸🇪 Sweden | 31 |
+| 🇸🇪 Sweden | 32 |
 | 🇪🇸 Spain | 27 |
 | 🇦🇹 Austria | 21 |
-| 🇧🇷 Brazil | 21 |
-| 🇯🇵 Japan | 19 |
-| 🇭🇰 Hong Kong SAR China | 14 |
-| 🇰🇷 South Korea | 14 |
+| 🇧🇷 Brazil | 20 |
+| 🇯🇵 Japan | 20 |
+| 🇭🇰 Hong Kong SAR China | 17 |
+| 🇰🇷 South Korea | 15 |
 | 🇨🇭 Switzerland | 12 |
-| 🇲🇽 Mexico | 11 |
-| 🇮🇳 India | 9 |
-| 🇳🇴 Norway | 9 |
+| 🇲🇽 Mexico | 10 |
 | 🇵🇱 Poland | 9 |
-| 🇫🇮 Finland | 5 |
-| 🇮🇸 Iceland | 5 |
-| 🇱🇺 Luxembourg | 5 |
-| 🇵🇹 Portugal | 5 |
+| 🇮🇳 India | 8 |
+| 🇳🇴 Norway | 8 |
+| 🇫🇮 Finland | 6 |
 | 🇹🇭 Thailand | 5 |
 | 🇧🇬 Bulgaria | 4 |
+| 🇩🇰 Denmark | 4 |
 | 🇪🇪 Estonia | 4 |
+| 🇭🇷 Croatia | 4 |
 | 🇮🇪 Ireland | 4 |
-| 🇮🇱 Israel | 4 |
+| 🇮🇸 Iceland | 4 |
+| 🇱🇺 Luxembourg | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
+| 🇵🇹 Portugal | 4 |
 | 🇹🇼 Taiwan | 4 |
 | 🇿🇦 South Africa | 4 |
-| 🇩🇰 Denmark | 3 |
-| 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
+| 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
@@ -73,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · S275 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · A0Y2 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇱🇺 Luxembourg · S735 | 🇱🇺 Luxembourg | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · S2ZY | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇱🇺 Luxembourg · 6GS7 | 🇱🇺 Luxembourg | 12 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 4Y62 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · S275 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · GPMF | 🇫🇷 France | 6 ms (🇫🇷 France) | 26/26 |
+| 🇬🇧 United Kingdom · 94FP | 🇬🇧 United Kingdom | 11 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · 3XMJ | 🇺🇸 United States | 11 ms (🇫🇷 France) | 28/28 |
 
