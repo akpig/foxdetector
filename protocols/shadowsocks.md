@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-29 18:11:23 UTC
+**Latest completed test** · 2026-12-30 00:13:10 UTC
 
-**Passed nodes** · 2129
+**Passed nodes** · 2139
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,25 +15,25 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1058 |
+| 🇺🇸 United States | 1059 |
 | 🇫🇷 France | 162 |
 | 🇬🇧 United Kingdom | 146 |
 | 🇳🇱 Netherlands | 122 |
-| 🇩🇪 Germany | 92 |
-| 🇯🇵 Japan | 89 |
+| 🇩🇪 Germany | 96 |
+| 🇯🇵 Japan | 92 |
 | 🇨🇭 Switzerland | 79 |
-| 🇮🇹 Italy | 53 |
+| 🇮🇹 Italy | 52 |
 | 🇸🇬 Singapore | 38 |
 | 🇨🇦 Canada | 37 |
 | 🇧🇪 Belgium | 25 |
 | 🇸🇪 Sweden | 25 |
-| 🇪🇸 Spain | 21 |
+| 🇪🇸 Spain | 22 |
 | 🇧🇷 Brazil | 19 |
 | 🇵🇱 Poland | 15 |
 | 🇦🇹 Austria | 14 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇰🇷 South Korea | 10 |
+| 🇧🇬 Bulgaria | 12 |
 | 🇱🇹 Lithuania | 10 |
+| 🇰🇷 South Korea | 9 |
 | 🇱🇻 Latvia | 8 |
 | 🇭🇰 Hong Kong SAR China | 7 |
 | 🇲🇽 Mexico | 6 |
@@ -42,6 +42,7 @@
 | 🇮🇳 India | 4 |
 | 🇱🇺 Luxembourg | 4 |
 | 🇸🇰 Slovakia | 4 |
+| 🇹🇷 Turkey | 4 |
 | 🇺🇦 Ukraine | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇦🇷 Argentina | 3 |
@@ -63,7 +64,6 @@
 | 🇳🇿 New Zealand | 2 |
 | 🇵🇭 Philippines | 2 |
 | 🇵🇷 Puerto Rico | 2 |
-| 🇹🇷 Turkey | 2 |
 | 🇹🇼 Taiwan | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇹🇭 Thailand | 1 |
@@ -72,9 +72,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · JXXK | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 8REG | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 1Z84 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · YK7Q | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0CE8 | 🇫🇷 France | 3 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8REG | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZBA3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · EMA0 | 🇫🇷 France | 4 ms (🇫🇷 France) | 26/26 |
 

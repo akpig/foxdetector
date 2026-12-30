@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-29 18:11:23 UTC
+**Latest completed test** · 2026-12-30 00:13:10 UTC
 
-**Passed nodes** · 390
+**Passed nodes** · 389
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -16,18 +16,18 @@
 | Protocol | Passed nodes |
 | --- | --- |
 | Shadowsocks | 146 |
-| VLESS | 144 |
+| VLESS | 145 |
 | VMess | 94 |
-| AnyTLS | 3 |
 | Hysteria2 | 3 |
+| AnyTLS | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇬🇧 United Kingdom · WW4P | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · E1R3 | VMess | 15 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · DQ6K | Shadowsocks | 16 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · 903P | VMess | 19 ms (🇫🇷 France) | 28/28 |
-| 🇬🇧 United Kingdom · DY3S | VLESS | 19 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · WW4P | Shadowsocks | 11 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · 1PJN | VLESS | 12 ms (🇫🇷 France) | 22/22 |
+| 🇬🇧 United Kingdom · X8BZ | Shadowsocks | 12 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · DY3S | VLESS | 13 ms (🇫🇷 France) | 28/28 |
+| 🇬🇧 United Kingdom · QKJS | Shadowsocks | 14 ms (🇫🇷 France) | 28/28 |
 
