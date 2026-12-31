@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 06:29:16 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 12:29:16 UTC
 
-**Nút đạt yêu cầu** · 1568
+**Nút đạt yêu cầu** · 1555
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,27 +15,27 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 793 |
-| 🇬🇧 Vương quốc Anh | 95 |
-| 🇩🇪 Đức | 76 |
-| 🇫🇷 Pháp | 68 |
-| 🇨🇦 Canada | 61 |
-| 🇸🇬 Singapore | 52 |
-| 🇧🇪 Bỉ | 48 |
-| 🇳🇱 Hà Lan | 42 |
-| 🇮🇹 Italy | 37 |
+| 🇺🇸 Hoa Kỳ | 790 |
+| 🇬🇧 Vương quốc Anh | 96 |
+| 🇩🇪 Đức | 77 |
+| 🇫🇷 Pháp | 65 |
+| 🇨🇦 Canada | 59 |
+| 🇸🇬 Singapore | 50 |
+| 🇧🇪 Bỉ | 47 |
+| 🇳🇱 Hà Lan | 40 |
+| 🇮🇹 Italy | 38 |
 | 🇸🇪 Thụy Điển | 30 |
-| 🇪🇸 Tây Ban Nha | 26 |
-| 🇦🇹 Áo | 23 |
+| 🇪🇸 Tây Ban Nha | 27 |
+| 🇦🇹 Áo | 22 |
 | 🇧🇷 Brazil | 20 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 16 |
 | 🇯🇵 Nhật Bản | 16 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 15 |
 | 🇨🇭 Thụy Sĩ | 14 |
 | 🇰🇷 Hàn Quốc | 14 |
-| 🇲🇽 Mexico | 13 |
-| 🇵🇱 Ba Lan | 10 |
+| 🇲🇽 Mexico | 10 |
+| 🇮🇳 Ấn Độ | 9 |
+| 🇵🇱 Ba Lan | 9 |
 | 🇳🇴 Na Uy | 8 |
-| 🇮🇳 Ấn Độ | 7 |
 | 🇹🇭 Thái Lan | 6 |
 | 🇫🇮 Phần Lan | 5 |
 | 🇹🇼 Đài Loan | 5 |
@@ -50,16 +50,16 @@
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Bồ Đào Nha | 4 |
 | 🇿🇦 Nam Phi | 4 |
-| 🇨🇴 Colombia | 3 |
 | 🇩🇰 Đan Mạch | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
-| 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
+| 🇨🇴 Colombia | 2 |
 | 🇬🇷 Hy Lạp | 2 |
+| 🇰🇿 Kazakhstan | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · 90Z3 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
-| 🇭🇰 Hồng Kông, Trung Quốc · EW2M | 🇭🇰 Hồng Kông, Trung Quốc | 11 ms (🇫🇷 Pháp) | 22/22 |
-| 🇫🇷 Pháp · 2FPX | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · S2ZY | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 7CB9 | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · TEB95 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇱🇺 Luxembourg · M5NQ | 🇱🇺 Luxembourg | 12 ms (🇫🇷 Pháp) | 25/25 |
+| 🇬🇧 Vương quốc Anh · S1VR | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇵🇱 Ba Lan · Q7SB | 🇵🇱 Ba Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · 2RPE | 🇺🇸 Hoa Kỳ | 14 ms (🇫🇷 Pháp) | 28/28 |
 

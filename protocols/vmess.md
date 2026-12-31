@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-31 06:29:16 UTC
+**Latest completed test** · 2026-12-31 12:29:16 UTC
 
-**Passed nodes** · 1568
+**Passed nodes** · 1555
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,27 +15,27 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 793 |
-| 🇬🇧 United Kingdom | 95 |
-| 🇩🇪 Germany | 76 |
-| 🇫🇷 France | 68 |
-| 🇨🇦 Canada | 61 |
-| 🇸🇬 Singapore | 52 |
-| 🇧🇪 Belgium | 48 |
-| 🇳🇱 Netherlands | 42 |
-| 🇮🇹 Italy | 37 |
+| 🇺🇸 United States | 790 |
+| 🇬🇧 United Kingdom | 96 |
+| 🇩🇪 Germany | 77 |
+| 🇫🇷 France | 65 |
+| 🇨🇦 Canada | 59 |
+| 🇸🇬 Singapore | 50 |
+| 🇧🇪 Belgium | 47 |
+| 🇳🇱 Netherlands | 40 |
+| 🇮🇹 Italy | 38 |
 | 🇸🇪 Sweden | 30 |
-| 🇪🇸 Spain | 26 |
-| 🇦🇹 Austria | 23 |
+| 🇪🇸 Spain | 27 |
+| 🇦🇹 Austria | 22 |
 | 🇧🇷 Brazil | 20 |
+| 🇭🇰 Hong Kong SAR China | 16 |
 | 🇯🇵 Japan | 16 |
-| 🇭🇰 Hong Kong SAR China | 15 |
 | 🇨🇭 Switzerland | 14 |
 | 🇰🇷 South Korea | 14 |
-| 🇲🇽 Mexico | 13 |
-| 🇵🇱 Poland | 10 |
+| 🇲🇽 Mexico | 10 |
+| 🇮🇳 India | 9 |
+| 🇵🇱 Poland | 9 |
 | 🇳🇴 Norway | 8 |
-| 🇮🇳 India | 7 |
 | 🇹🇭 Thailand | 6 |
 | 🇫🇮 Finland | 5 |
 | 🇹🇼 Taiwan | 5 |
@@ -50,16 +50,16 @@
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Portugal | 4 |
 | 🇿🇦 South Africa | 4 |
-| 🇨🇴 Colombia | 3 |
 | 🇩🇰 Denmark | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
-| 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
+| 🇨🇴 Colombia | 2 |
 | 🇬🇷 Greece | 2 |
+| 🇰🇿 Kazakhstan | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇹🇷 Turkey | 2 |
@@ -73,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 90Z3 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
-| 🇭🇰 Hong Kong SAR China · EW2M | 🇭🇰 Hong Kong SAR China | 11 ms (🇫🇷 France) | 22/22 |
-| 🇫🇷 France · 2FPX | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · S2ZY | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 7CB9 | 🇫🇷 France | 13 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · TEB95 | 🇫🇷 France | 12 ms (🇫🇷 France) | 28/28 |
+| 🇱🇺 Luxembourg · M5NQ | 🇱🇺 Luxembourg | 12 ms (🇫🇷 France) | 25/25 |
+| 🇬🇧 United Kingdom · S1VR | 🇬🇧 United Kingdom | 12 ms (🇫🇷 France) | 28/28 |
+| 🇵🇱 Poland · Q7SB | 🇵🇱 Poland | 13 ms (🇫🇷 France) | 28/28 |
+| 🇺🇸 United States · 2RPE | 🇺🇸 United States | 14 ms (🇫🇷 France) | 28/28 |
 
