@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 00:27:14 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 06:29:16 UTC
 
-**Nút đạt yêu cầu** · 1553
+**Nút đạt yêu cầu** · 1568
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,50 +15,50 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 778 |
-| 🇬🇧 Vương quốc Anh | 94 |
-| 🇩🇪 Đức | 78 |
-| 🇫🇷 Pháp | 69 |
-| 🇸🇬 Singapore | 58 |
-| 🇨🇦 Canada | 57 |
-| 🇧🇪 Bỉ | 52 |
-| 🇳🇱 Hà Lan | 40 |
-| 🇮🇹 Italy | 38 |
-| 🇪🇸 Tây Ban Nha | 31 |
-| 🇸🇪 Thụy Điển | 28 |
-| 🇦🇹 Áo | 22 |
-| 🇧🇷 Brazil | 19 |
-| 🇯🇵 Nhật Bản | 15 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 14 |
+| 🇺🇸 Hoa Kỳ | 793 |
+| 🇬🇧 Vương quốc Anh | 95 |
+| 🇩🇪 Đức | 76 |
+| 🇫🇷 Pháp | 68 |
+| 🇨🇦 Canada | 61 |
+| 🇸🇬 Singapore | 52 |
+| 🇧🇪 Bỉ | 48 |
+| 🇳🇱 Hà Lan | 42 |
+| 🇮🇹 Italy | 37 |
+| 🇸🇪 Thụy Điển | 30 |
+| 🇪🇸 Tây Ban Nha | 26 |
+| 🇦🇹 Áo | 23 |
+| 🇧🇷 Brazil | 20 |
+| 🇯🇵 Nhật Bản | 16 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 15 |
+| 🇨🇭 Thụy Sĩ | 14 |
 | 🇰🇷 Hàn Quốc | 14 |
-| 🇨🇭 Thụy Sĩ | 13 |
-| 🇲🇽 Mexico | 10 |
-| 🇳🇴 Na Uy | 9 |
-| 🇵🇱 Ba Lan | 9 |
+| 🇲🇽 Mexico | 13 |
+| 🇵🇱 Ba Lan | 10 |
+| 🇳🇴 Na Uy | 8 |
 | 🇮🇳 Ấn Độ | 7 |
-| 🇫🇮 Phần Lan | 6 |
-| 🇹🇭 Thái Lan | 5 |
+| 🇹🇭 Thái Lan | 6 |
+| 🇫🇮 Phần Lan | 5 |
+| 🇹🇼 Đài Loan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
+| 🇮🇱 Israel | 4 |
 | 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Bồ Đào Nha | 4 |
-| 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
-| 🇦🇺 Australia | 3 |
+| 🇨🇴 Colombia | 3 |
 | 🇩🇰 Đan Mạch | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
-| 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
-| 🇨🇴 Colombia | 2 |
+| 🇦🇺 Australia | 2 |
 | 🇬🇷 Hy Lạp | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · D7BH | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · TEB95 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇩🇪 Đức · 2ASE | 🇩🇪 Đức | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · YT7R | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇬🇧 Vương quốc Anh · X6Q0 | 🇬🇧 Vương quốc Anh | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 90Z3 | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇭🇰 Hồng Kông, Trung Quốc · EW2M | 🇭🇰 Hồng Kông, Trung Quốc | 11 ms (🇫🇷 Pháp) | 22/22 |
+| 🇫🇷 Pháp · 2FPX | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · S2ZY | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 7CB9 | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
 

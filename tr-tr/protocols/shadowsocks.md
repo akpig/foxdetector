@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-31 00:27:14 UTC
+**Son testin tamamlanma zamanı** · 2026-12-31 06:29:16 UTC
 
-**Testi geçen düğümler** · 2045
+**Testi geçen düğümler** · 2034
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -16,11 +16,11 @@
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
 | 🇺🇸 Amerika Birleşik Devletleri | 1053 |
-| 🇫🇷 Fransa | 160 |
+| 🇫🇷 Fransa | 159 |
 | 🇬🇧 Birleşik Krallık | 146 |
 | 🇳🇱 Hollanda | 125 |
-| 🇯🇵 Japonya | 92 |
-| 🇩🇪 Almanya | 85 |
+| 🇯🇵 Japonya | 93 |
+| 🇩🇪 Almanya | 73 |
 | 🇮🇹 İtalya | 53 |
 | 🇨🇦 Kanada | 37 |
 | 🇸🇬 Singapur | 26 |
@@ -32,8 +32,8 @@
 | 🇸🇪 İsveç | 15 |
 | 🇦🇹 Avusturya | 14 |
 | 🇧🇬 Bulgaristan | 12 |
+| 🇭🇰 Çin Hong Kong ÖİB | 12 |
 | 🇱🇹 Litvanya | 10 |
-| 🇭🇰 Çin Hong Kong ÖİB | 9 |
 | 🇰🇷 Güney Kore | 9 |
 | 🇱🇻 Letonya | 9 |
 | 🇲🇽 Meksika | 6 |
@@ -43,7 +43,6 @@
 | 🇮🇳 Hindistan | 4 |
 | 🇱🇺 Lüksemburg | 4 |
 | 🇸🇰 Slovakya | 4 |
-| 🇹🇷 Türkiye | 4 |
 | 🇺🇦 Ukrayna | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇦🇷 Arjantin | 3 |
@@ -65,6 +64,7 @@
 | 🇳🇿 Yeni Zelanda | 2 |
 | 🇵🇭 Filipinler | 2 |
 | 🇵🇷 Porto Riko | 2 |
+| 🇹🇷 Türkiye | 2 |
 | 🇹🇼 Tayvan | 2 |
 | 🇦🇱 Arnavutluk | 1 |
 | 🇹🇭 Tayland | 1 |
@@ -73,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
+| 🇫🇷 Fransa · 1Z84 | 🇫🇷 Fransa | 3 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 3 ms (🇫🇷 Fransa) | 28/28 |
 | 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 1Z84 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0SV2 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · X7QX | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
 
