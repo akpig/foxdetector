@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-31 12:29:16 UTC
+**Son testin tamamlanma zamanı** · 2026-12-31 18:30:31 UTC
 
-**Testi geçen düğümler** · 2001
+**Testi geçen düğümler** · 1999
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -16,11 +16,11 @@
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
 | 🇺🇸 Amerika Birleşik Devletleri | 1053 |
-| 🇫🇷 Fransa | 159 |
-| 🇬🇧 Birleşik Krallık | 138 |
-| 🇳🇱 Hollanda | 125 |
-| 🇯🇵 Japonya | 89 |
-| 🇩🇪 Almanya | 61 |
+| 🇫🇷 Fransa | 157 |
+| 🇬🇧 Birleşik Krallık | 137 |
+| 🇳🇱 Hollanda | 126 |
+| 🇯🇵 Japonya | 88 |
+| 🇩🇪 Almanya | 66 |
 | 🇮🇹 İtalya | 53 |
 | 🇨🇦 Kanada | 37 |
 | 🇸🇬 Singapur | 26 |
@@ -31,9 +31,9 @@
 | 🇸🇪 İsveç | 15 |
 | 🇦🇹 Avusturya | 14 |
 | 🇵🇱 Polonya | 14 |
-| 🇧🇬 Bulgaristan | 11 |
-| 🇱🇹 Litvanya | 10 |
+| 🇧🇬 Bulgaristan | 9 |
 | 🇰🇷 Güney Kore | 9 |
+| 🇱🇹 Litvanya | 9 |
 | 🇱🇻 Letonya | 9 |
 | 🇭🇰 Çin Hong Kong ÖİB | 7 |
 | 🇲🇽 Meksika | 6 |
@@ -66,16 +66,15 @@
 | 🇹🇷 Türkiye | 2 |
 | 🇹🇼 Tayvan | 2 |
 | 🇦🇱 Arnavutluk | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇹🇭 Tayland | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 3 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 875M | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · WXSC | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · AAHF | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZBA3 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0SV2 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 1AK9 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · 0CE8 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
 

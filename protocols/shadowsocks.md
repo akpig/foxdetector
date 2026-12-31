@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-31 12:29:16 UTC
+**Latest completed test** · 2026-12-31 18:30:31 UTC
 
-**Passed nodes** · 2001
+**Passed nodes** · 1999
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -16,11 +16,11 @@
 | Exit location | Passed nodes |
 | --- | --- |
 | 🇺🇸 United States | 1053 |
-| 🇫🇷 France | 159 |
-| 🇬🇧 United Kingdom | 138 |
-| 🇳🇱 Netherlands | 125 |
-| 🇯🇵 Japan | 89 |
-| 🇩🇪 Germany | 61 |
+| 🇫🇷 France | 157 |
+| 🇬🇧 United Kingdom | 137 |
+| 🇳🇱 Netherlands | 126 |
+| 🇯🇵 Japan | 88 |
+| 🇩🇪 Germany | 66 |
 | 🇮🇹 Italy | 53 |
 | 🇨🇦 Canada | 37 |
 | 🇸🇬 Singapore | 26 |
@@ -31,9 +31,9 @@
 | 🇸🇪 Sweden | 15 |
 | 🇦🇹 Austria | 14 |
 | 🇵🇱 Poland | 14 |
-| 🇧🇬 Bulgaria | 11 |
-| 🇱🇹 Lithuania | 10 |
+| 🇧🇬 Bulgaria | 9 |
 | 🇰🇷 South Korea | 9 |
+| 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
 | 🇭🇰 Hong Kong SAR China | 7 |
 | 🇲🇽 Mexico | 6 |
@@ -66,16 +66,15 @@
 | 🇹🇷 Turkey | 2 |
 | 🇹🇼 Taiwan | 2 |
 | 🇦🇱 Albania | 1 |
-| 🇭🇳 Honduras | 1 |
 | 🇹🇭 Thailand | 1 |
 
 ## Sample of passing nodes
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · ZBA3 | 🇫🇷 France | 3 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 875M | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AAHF | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · ZBA3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0SV2 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1AK9 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0CE8 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 12:29:16 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 18:30:31 UTC
 
-**Nút đạt yêu cầu** · 1555
+**Nút đạt yêu cầu** · 1549
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,56 +15,56 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 790 |
-| 🇬🇧 Vương quốc Anh | 96 |
+| 🇺🇸 Hoa Kỳ | 782 |
+| 🇬🇧 Vương quốc Anh | 92 |
 | 🇩🇪 Đức | 77 |
-| 🇫🇷 Pháp | 65 |
+| 🇫🇷 Pháp | 66 |
 | 🇨🇦 Canada | 59 |
-| 🇸🇬 Singapore | 50 |
-| 🇧🇪 Bỉ | 47 |
+| 🇸🇬 Singapore | 51 |
+| 🇧🇪 Bỉ | 49 |
 | 🇳🇱 Hà Lan | 40 |
 | 🇮🇹 Italy | 38 |
-| 🇸🇪 Thụy Điển | 30 |
-| 🇪🇸 Tây Ban Nha | 27 |
+| 🇸🇪 Thụy Điển | 29 |
+| 🇪🇸 Tây Ban Nha | 28 |
 | 🇦🇹 Áo | 22 |
 | 🇧🇷 Brazil | 20 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 16 |
-| 🇯🇵 Nhật Bản | 16 |
-| 🇨🇭 Thụy Sĩ | 14 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 17 |
+| 🇯🇵 Nhật Bản | 17 |
 | 🇰🇷 Hàn Quốc | 14 |
+| 🇨🇭 Thụy Sĩ | 12 |
 | 🇲🇽 Mexico | 10 |
-| 🇮🇳 Ấn Độ | 9 |
-| 🇵🇱 Ba Lan | 9 |
+| 🇵🇱 Ba Lan | 10 |
+| 🇮🇳 Ấn Độ | 8 |
 | 🇳🇴 Na Uy | 8 |
-| 🇹🇭 Thái Lan | 6 |
 | 🇫🇮 Phần Lan | 5 |
-| 🇹🇼 Đài Loan | 5 |
+| 🇱🇺 Luxembourg | 5 |
+| 🇹🇭 Thái Lan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
-| 🇮🇱 Israel | 4 |
 | 🇮🇸 Iceland | 4 |
-| 🇱🇺 Luxembourg | 4 |
 | 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Bồ Đào Nha | 4 |
+| 🇸🇰 Slovakia | 4 |
+| 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
 | 🇩🇰 Đan Mạch | 3 |
+| 🇬🇷 Hy Lạp | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
+| 🇮🇱 Israel | 3 |
+| 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
-| 🇸🇰 Slovakia | 3 |
+| 🇦🇷 Argentina | 2 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
-| 🇬🇷 Hy Lạp | 2 |
-| 🇰🇿 Kazakhstan | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
 | 🇺🇦 Ukraina | 2 |
-| 🇦🇷 Argentina | 1 |
 | 🇨🇳 Trung Quốc | 1 |
 | 🇨🇿 Séc | 1 |
 | 🇲🇲 Myanmar (Miến Điện) | 1 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · TEB95 | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇱🇺 Luxembourg · M5NQ | 🇱🇺 Luxembourg | 12 ms (🇫🇷 Pháp) | 25/25 |
-| 🇬🇧 Vương quốc Anh · S1VR | 🇬🇧 Vương quốc Anh | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇵🇱 Ba Lan · Q7SB | 🇵🇱 Ba Lan | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · 2RPE | 🇺🇸 Hoa Kỳ | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · 4XB7 | 🇫🇷 Pháp | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇱🇺 Luxembourg · S735 | 🇱🇺 Luxembourg | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇵🇱 Ba Lan · Q7SB | 🇵🇱 Ba Lan | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · E0TT | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · 7A85 | 🇩🇪 Đức | 14 ms (🇫🇷 Pháp) | 28/28 |
 
