@@ -13,9 +13,9 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-30 19:26:25 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2026-12-31 00:27:14 UTC
 
-**Nút đạt yêu cầu** · 5854  
+**Nút đạt yêu cầu** · 6000  
 **Vị trí thoát** · 70  
 **Giao thức** · 7  
 **Nút được đề xuất** · 500
@@ -27,8 +27,8 @@ FoxDetector kiểm tra các nút proxy được chia sẻ công khai bằng Xray
 | 1 | 🇮🇸 Iceland · A7YE | 🇮🇸 Iceland | Shadowsocks | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
 | 2 | 🇩🇪 Đức · JQEH | 🇩🇪 Đức | VLESS | 21 ms (🇫🇷 Pháp) | 20 | 28/28 |
 | 3 | 🇺🇸 Hoa Kỳ · Z1P8 | 🇺🇸 Hoa Kỳ | Shadowsocks | 83 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 4 | 🇫🇷 Pháp · JXXK | 🇫🇷 Pháp | Shadowsocks | 4 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 5 | 🇩🇪 Đức · MGZ3 | 🇩🇪 Đức | Shadowsocks | 17 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 4 | 🇩🇪 Đức · MGZ3 | 🇩🇪 Đức | Shadowsocks | 17 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 6 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 90 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 

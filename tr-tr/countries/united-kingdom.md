@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2026-12-30 19:26:25 UTC
+**Son testin tamamlanma zamanı** · 2026-12-31 00:27:14 UTC
 
-**Testi geçen düğümler** · 386
+**Testi geçen düğümler** · 394
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| Shadowsocks | 145 |
-| VLESS | 142 |
-| VMess | 93 |
+| VLESS | 148 |
+| Shadowsocks | 146 |
+| VMess | 94 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
 
@@ -25,9 +25,9 @@
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇬🇧 Birleşik Krallık · FC20 | Shadowsocks | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VSD4 | VLESS | 14 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · DQ6K | Shadowsocks | 16 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · VZEX | VMess | 17 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · ENV6 | Shadowsocks | 20 ms (🇫🇷 Fransa) | 20/20 |
+| 🇬🇧 Birleşik Krallık · WW4P | Shadowsocks | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · X6Q0 | VMess | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · DY3S | VLESS | 14 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · QKJS | Shadowsocks | 17 ms (🇫🇷 Fransa) | 28/28 |
+| 🇬🇧 Birleşik Krallık · EGR5 | Shadowsocks | 19 ms (🇫🇷 Fransa) | 28/28 |
 

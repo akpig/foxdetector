@@ -13,9 +13,9 @@
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2026-12-30 19:26:25 UTC
+**最近完成檢測** · 2026-12-31 00:27:14 UTC
 
-**通過節點** · 5854  
+**通過節點** · 6000  
 **出口位置** · 70  
 **通訊協定** · 7  
 **推薦節點** · 500
@@ -27,8 +27,8 @@
 | 1 | 🇮🇸 冰島 · A7YE | 🇮🇸 冰島 | Shadowsocks | 12 ms (🇫🇷 法國) | 20 | 28/28 |
 | 2 | 🇩🇪 德國 · JQEH | 🇩🇪 德國 | VLESS | 21 ms (🇫🇷 法國) | 20 | 28/28 |
 | 3 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 83 ms (🇫🇷 法國) | 20 | 28/28 |
-| 4 | 🇫🇷 法國 · JXXK | 🇫🇷 法國 | Shadowsocks | 4 ms (🇫🇷 法國) | 20 | 28/28 |
-| 5 | 🇩🇪 德國 · MGZ3 | 🇩🇪 德國 | Shadowsocks | 17 ms (🇫🇷 法國) | 20 | 28/28 |
+| 4 | 🇩🇪 德國 · MGZ3 | 🇩🇪 德國 | Shadowsocks | 17 ms (🇫🇷 法國) | 20 | 28/28 |
+| 6 | 🇨🇦 加拿大 · G41R | 🇨🇦 加拿大 | Shadowsocks | 90 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 

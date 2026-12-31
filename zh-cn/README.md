@@ -13,9 +13,9 @@
 
 ## 最新检测快照
 
-**最近检测完成** · 2026-12-30 19:26:25 UTC
+**最近检测完成** · 2026-12-31 00:27:14 UTC
 
-**通过节点** · 5854  
+**通过节点** · 6000  
 **出口位置** · 70  
 **协议** · 7  
 **推荐节点** · 500
@@ -27,8 +27,8 @@
 | 1 | 🇮🇸 冰岛 · A7YE | 🇮🇸 冰岛 | Shadowsocks | 12 ms (🇫🇷 法国) | 20 | 28/28 |
 | 2 | 🇩🇪 德国 · JQEH | 🇩🇪 德国 | VLESS | 21 ms (🇫🇷 法国) | 20 | 28/28 |
 | 3 | 🇺🇸 美国 · Z1P8 | 🇺🇸 美国 | Shadowsocks | 83 ms (🇫🇷 法国) | 20 | 28/28 |
-| 4 | 🇫🇷 法国 · JXXK | 🇫🇷 法国 | Shadowsocks | 4 ms (🇫🇷 法国) | 20 | 28/28 |
-| 5 | 🇩🇪 德国 · MGZ3 | 🇩🇪 德国 | Shadowsocks | 17 ms (🇫🇷 法国) | 20 | 28/28 |
+| 4 | 🇩🇪 德国 · MGZ3 | 🇩🇪 德国 | Shadowsocks | 17 ms (🇫🇷 法国) | 20 | 28/28 |
+| 6 | 🇨🇦 加拿大 · G41R | 🇨🇦 加拿大 | Shadowsocks | 90 ms (🇫🇷 法国) | 20 | 28/28 |
 
 [查看完整榜单和导入方式](https://www.foxdetector.com/zh-cn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [浏览榜单预览](top500.md)
 

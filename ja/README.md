@@ -13,9 +13,9 @@ FoxDetector は公開されているプロキシノードを Xray と sing-box �
 
 ## 最新の検証データ
 
-**直近の検証完了時刻** · 2026-12-30 19:26:25 UTC
+**直近の検証完了時刻** · 2026-12-31 00:27:14 UTC
 
-**検証に合格したノード** · 5854  
+**検証に合格したノード** · 6000  
 **出口拠点** · 70  
 **プロトコル** · 7  
 **推奨ノード** · 500
@@ -27,8 +27,8 @@ FoxDetector は公開されているプロキシノードを Xray と sing-box �
 | 1 | 🇮🇸 アイスランド · A7YE | 🇮🇸 アイスランド | Shadowsocks | 12 ms (🇫🇷 フランス) | 20 | 28/28 |
 | 2 | 🇩🇪 ドイツ · JQEH | 🇩🇪 ドイツ | VLESS | 21 ms (🇫🇷 フランス) | 20 | 28/28 |
 | 3 | 🇺🇸 アメリカ合衆国 · Z1P8 | 🇺🇸 アメリカ合衆国 | Shadowsocks | 83 ms (🇫🇷 フランス) | 20 | 28/28 |
-| 4 | 🇫🇷 フランス · JXXK | 🇫🇷 フランス | Shadowsocks | 4 ms (🇫🇷 フランス) | 20 | 28/28 |
-| 5 | 🇩🇪 ドイツ · MGZ3 | 🇩🇪 ドイツ | Shadowsocks | 17 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 4 | 🇩🇪 ドイツ · MGZ3 | 🇩🇪 ドイツ | Shadowsocks | 17 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 6 | 🇨🇦 カナダ · G41R | 🇨🇦 カナダ | Shadowsocks | 90 ms (🇫🇷 フランス) | 20 | 28/28 |
 
 [全ランキングとインポート方法を見る](https://www.foxdetector.com/ja/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [ランキングのプレビューを見る](top500.md)
 
