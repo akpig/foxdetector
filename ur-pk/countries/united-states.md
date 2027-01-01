@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 00:32:37 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 06:32:22 UTC
 
-**جانچ میں کامیاب نوڈز** · 2587
+**جانچ میں کامیاب نوڈز** · 2712
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -16,20 +16,20 @@
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
 | Shadowsocks | 1054 |
-| VMess | 791 |
-| VLESS | 715 |
-| Hysteria2 | 11 |
-| Trojan | 8 |
-| AnyTLS | 4 |
+| VLESS | 826 |
+| VMess | 789 |
+| Hysteria2 | 22 |
+| Trojan | 12 |
+| AnyTLS | 5 |
 | TUIC | 4 |
 
 ## ٹیسٹ میں کامیاب نوڈز کے نمونے
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇺🇸 ریاستہائے متحدہ · B0AZ | VMess | 13 ms (🇫🇷 فرانس) | 28/28 |
-| 🇺🇸 ریاستہائے متحدہ · 49DT | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
-| 🇺🇸 ریاستہائے متحدہ · 9V3H | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
-| 🇺🇸 ریاستہائے متحدہ · 3VTH | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
-| 🇺🇸 ریاستہائے متحدہ · WVA2 | Shadowsocks | 14 ms (🇫🇷 فرانس) | 28/28 |
+| 🇺🇸 ریاستہائے متحدہ · W90X | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇺🇸 ریاستہائے متحدہ · 2YBJ | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇺🇸 ریاستہائے متحدہ · XX4X | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇺🇸 ریاستہائے متحدہ · KMB1 | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇺🇸 ریاستہائے متحدہ · SWZS | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
 

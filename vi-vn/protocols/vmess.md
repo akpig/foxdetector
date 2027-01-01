@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-01 00:32:37 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-01 06:32:22 UTC
 
-**Nút đạt yêu cầu** · 1568
+**Nút đạt yêu cầu** · 1573
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,51 +15,51 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 791 |
-| 🇬🇧 Vương quốc Anh | 97 |
-| 🇩🇪 Đức | 76 |
-| 🇫🇷 Pháp | 66 |
-| 🇨🇦 Canada | 55 |
-| 🇸🇬 Singapore | 49 |
-| 🇧🇪 Bỉ | 48 |
-| 🇳🇱 Hà Lan | 40 |
+| 🇺🇸 Hoa Kỳ | 789 |
+| 🇬🇧 Vương quốc Anh | 96 |
+| 🇩🇪 Đức | 77 |
+| 🇫🇷 Pháp | 68 |
+| 🇨🇦 Canada | 58 |
+| 🇸🇬 Singapore | 55 |
+| 🇧🇪 Bỉ | 49 |
+| 🇳🇱 Hà Lan | 43 |
 | 🇮🇹 Italy | 37 |
 | 🇸🇪 Thụy Điển | 30 |
-| 🇪🇸 Tây Ban Nha | 29 |
-| 🇦🇹 Áo | 22 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 20 |
+| 🇪🇸 Tây Ban Nha | 28 |
+| 🇦🇹 Áo | 24 |
 | 🇧🇷 Brazil | 19 |
-| 🇯🇵 Nhật Bản | 19 |
-| 🇰🇷 Hàn Quốc | 14 |
-| 🇨🇭 Thụy Sĩ | 12 |
-| 🇫🇮 Phần Lan | 10 |
+| 🇯🇵 Nhật Bản | 18 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 17 |
+| 🇰🇷 Hàn Quốc | 15 |
+| 🇨🇭 Thụy Sĩ | 13 |
 | 🇲🇽 Mexico | 10 |
 | 🇳🇴 Na Uy | 9 |
 | 🇵🇱 Ba Lan | 9 |
-| 🇮🇳 Ấn Độ | 8 |
-| 🇹🇼 Đài Loan | 6 |
-| 🇮🇱 Israel | 5 |
+| 🇮🇳 Ấn Độ | 7 |
+| 🇹🇭 Thái Lan | 6 |
+| 🇧🇬 Bulgaria | 5 |
+| 🇫🇮 Phần Lan | 5 |
 | 🇮🇸 Iceland | 5 |
-| 🇹🇭 Thái Lan | 5 |
-| 🇧🇬 Bulgaria | 4 |
-| 🇩🇰 Đan Mạch | 4 |
+| 🇲🇩 Moldova | 5 |
 | 🇪🇪 Estonia | 4 |
 | 🇮🇪 Ireland | 4 |
 | 🇱🇺 Luxembourg | 4 |
-| 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
 | 🇵🇹 Bồ Đào Nha | 4 |
+| 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
-| 🇨🇴 Colombia | 3 |
+| 🇦🇺 Australia | 3 |
+| 🇩🇰 Đan Mạch | 3 |
+| 🇬🇷 Hy Lạp | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇭🇺 Hungary | 3 |
+| 🇮🇱 Israel | 3 |
 | 🇰🇿 Kazakhstan | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
-| 🇦🇺 Australia | 2 |
-| 🇬🇷 Hy Lạp | 2 |
+| 🇨🇴 Colombia | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇹🇷 Thổ Nhĩ Kỳ | 2 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · GPMF | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · B0AZ | 🇺🇸 Hoa Kỳ | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · 2FPX | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇭🇰 Hồng Kông, Trung Quốc · QVXF | 🇭🇰 Hồng Kông, Trung Quốc | 14 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · E6YA | 🇺🇸 Hoa Kỳ | 15 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · D7BH | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · TEB95 | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · NCMS | 🇫🇷 Pháp | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · Q4R05 | 🇺🇸 Hoa Kỳ | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇪🇪 Estonia · 9PK7 | 🇪🇪 Estonia | 14 ms (🇫🇷 Pháp) | 28/28 |
 

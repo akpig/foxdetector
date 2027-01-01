@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2027-01-01 00:32:37 UTC
+**زمان پایان آخرین آزمایش** · 2027-01-01 06:32:22 UTC
 
-**گره‌های موفق در آزمایش** · 439
+**گره‌های موفق در آزمایش** · 489
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,20 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| VLESS | 210 |
-| Shadowsocks | 157 |
-| VMess | 66 |
-| Hysteria2 | 5 |
+| VLESS | 245 |
+| Shadowsocks | 158 |
+| VMess | 68 |
+| Trojan | 9 |
+| Hysteria2 | 8 |
 | AnyTLS | 1 |
 
 ## نمونه‌ای از گره‌های موفق در آزمون
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇫🇷 فرانسه · JXXK | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇫🇷 فرانسه · JXXK | Shadowsocks | 3 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇫🇷 فرانسه · 0CE8 | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
 | 🇫🇷 فرانسه · 875M | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇫🇷 فرانسه · X7QX | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇫🇷 فرانسه · Q3BH | VLESS | 4 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇫🇷 فرانسه · 2F5P | VLESS | 4 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇫🇷 فرانسه · 8REG | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇫🇷 فرانسه · AAHF | Shadowsocks | 4 ms (🇫🇷 فرانسه) | 28/28 |
 

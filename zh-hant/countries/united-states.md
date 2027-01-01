@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近完成檢測** · 2027-01-01 00:32:37 UTC
+**最近完成檢測** · 2027-01-01 06:32:22 UTC
 
-**通過節點** · 2587
+**通過節點** · 2712
 
 [查看所有通過節點與匯入方式](https://www.foxdetector.com/zh-hant/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -16,20 +16,20 @@
 | 通訊協定 | 通過節點 |
 | --- | --- |
 | Shadowsocks | 1054 |
-| VMess | 791 |
-| VLESS | 715 |
-| Hysteria2 | 11 |
-| Trojan | 8 |
-| AnyTLS | 4 |
+| VLESS | 826 |
+| VMess | 789 |
+| Hysteria2 | 22 |
+| Trojan | 12 |
+| AnyTLS | 5 |
 | TUIC | 4 |
 
 ## 通過檢測的節點範例
 
 | 節點 | 通訊協定 | 觀測點延遲 | 近期通過紀錄 |
 | --- | --- | --- | --- |
-| 🇺🇸 美國 · B0AZ | VMess | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · 49DT | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · 9V3H | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · 3VTH | Shadowsocks | 14 ms (🇫🇷 法國) | 28/28 |
-| 🇺🇸 美國 · WVA2 | Shadowsocks | 14 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · W90X | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · 2YBJ | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · XX4X | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · KMB1 | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
+| 🇺🇸 美國 · SWZS | Shadowsocks | 13 ms (🇫🇷 法國) | 28/28 |
 
