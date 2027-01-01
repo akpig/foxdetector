@@ -5,9 +5,9 @@
 
 [موقعیت‌های خروج](README.md) · [FoxDetector](../README.md) · [۵۰۰ گره برتر](../top500.md)
 
-**زمان پایان آخرین آزمایش** · 2026-12-31 18:30:31 UTC
+**زمان پایان آخرین آزمایش** · 2027-01-01 00:32:37 UTC
 
-**گره‌های موفق در آزمایش** · 385
+**گره‌های موفق در آزمایش** · 451
 
 [مشاهدهٔ همهٔ گره‌های موفق و روش‌های وارد کردن](https://www.foxdetector.com/fa-ir/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | پروتکل | گره‌های موفق در آزمایش |
 | --- | --- |
-| VLESS | 150 |
-| Shadowsocks | 137 |
-| VMess | 92 |
+| VLESS | 212 |
+| Shadowsocks | 136 |
+| VMess | 97 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
 
@@ -25,9 +25,9 @@
 
 | گره | پروتکل | تأخیر و محل آزمایش | نتایج اخیر |
 | --- | --- | --- | --- |
-| 🇬🇧 بریتانیا · WW4P | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇬🇧 بریتانیا · X8BZ | Shadowsocks | 12 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇬🇧 بریتانیا · J5EE | Shadowsocks | 13 ms (🇫🇷 فرانسه) | 20/20 |
-| 🇬🇧 بریتانیا · M4Q4 | VLESS | 14 ms (🇫🇷 فرانسه) | 28/28 |
-| 🇬🇧 بریتانیا · DY3S | VLESS | 15 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇬🇧 بریتانیا · 1PJN | VLESS | 11 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇬🇧 بریتانیا · FC20 | Shadowsocks | 15 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇬🇧 بریتانیا · PWYS | VMess | 16 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇬🇧 بریتانیا · HB7Q | Shadowsocks | 18 ms (🇫🇷 فرانسه) | 28/28 |
+| 🇬🇧 بریتانیا · VSD4 | VLESS | 19 ms (🇫🇷 فرانسه) | 28/28 |
 

@@ -5,9 +5,9 @@
 
 [Protocols](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2026-12-31 18:30:31 UTC
+**Latest completed test** · 2027-01-01 00:32:37 UTC
 
-**Passed nodes** · 1999
+**Passed nodes** · 2011
 
 [See all passing nodes and import options](https://www.foxdetector.com/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks_sample&utm_medium=referral&utm_source=github)
 
@@ -15,44 +15,47 @@
 
 | Exit location | Passed nodes |
 | --- | --- |
-| 🇺🇸 United States | 1053 |
+| 🇺🇸 United States | 1054 |
 | 🇫🇷 France | 157 |
-| 🇬🇧 United Kingdom | 137 |
+| 🇬🇧 United Kingdom | 136 |
 | 🇳🇱 Netherlands | 126 |
-| 🇯🇵 Japan | 88 |
-| 🇩🇪 Germany | 66 |
-| 🇮🇹 Italy | 53 |
-| 🇨🇦 Canada | 37 |
-| 🇸🇬 Singapore | 26 |
+| 🇯🇵 Japan | 90 |
+| 🇩🇪 Germany | 58 |
+| 🇮🇹 Italy | 54 |
+| 🇨🇦 Canada | 40 |
+| 🇸🇬 Singapore | 28 |
 | 🇧🇪 Belgium | 25 |
 | 🇪🇸 Spain | 22 |
 | 🇨🇭 Switzerland | 19 |
 | 🇧🇷 Brazil | 16 |
+| 🇵🇱 Poland | 15 |
 | 🇸🇪 Sweden | 15 |
 | 🇦🇹 Austria | 14 |
-| 🇵🇱 Poland | 14 |
-| 🇧🇬 Bulgaria | 9 |
-| 🇰🇷 South Korea | 9 |
+| 🇧🇬 Bulgaria | 10 |
 | 🇱🇹 Lithuania | 9 |
 | 🇱🇻 Latvia | 9 |
+| 🇰🇷 South Korea | 8 |
 | 🇭🇰 Hong Kong SAR China | 7 |
+| 🇫🇮 Finland | 6 |
 | 🇲🇽 Mexico | 6 |
+| 🇬🇪 Georgia | 5 |
 | 🇻🇳 Vietnam | 5 |
 | 🇮🇱 Israel | 4 |
 | 🇮🇳 India | 4 |
 | 🇱🇺 Luxembourg | 4 |
+| 🇷🇴 Romania | 4 |
 | 🇸🇰 Slovakia | 4 |
 | 🇺🇦 Ukraine | 4 |
 | 🇿🇦 South Africa | 4 |
 | 🇦🇷 Argentina | 3 |
 | 🇪🇪 Estonia | 3 |
-| 🇫🇮 Finland | 3 |
 | 🇭🇷 Croatia | 3 |
 | 🇮🇸 Iceland | 3 |
 | 🇲🇾 Malaysia | 3 |
 | 🇵🇪 Peru | 3 |
 | 🇵🇹 Portugal | 3 |
-| 🇷🇴 Romania | 3 |
+| 🇹🇷 Turkey | 3 |
+| 🇹🇼 Taiwan | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
 | 🇨🇿 Czechia | 2 |
@@ -63,8 +66,6 @@
 | 🇳🇿 New Zealand | 2 |
 | 🇵🇭 Philippines | 2 |
 | 🇵🇷 Puerto Rico | 2 |
-| 🇹🇷 Turkey | 2 |
-| 🇹🇼 Taiwan | 2 |
 | 🇦🇱 Albania | 1 |
 | 🇹🇭 Thailand | 1 |
 
@@ -72,9 +73,9 @@
 
 | Node | Exit location | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · AAHF | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · ZBA3 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0SV2 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 1AK9 | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0CE8 | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · JXXK | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 875M | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · X7QX | 🇫🇷 France | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 8REG | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AAHF | 🇫🇷 France | 5 ms (🇫🇷 France) | 28/28 |
 
