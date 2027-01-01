@@ -5,9 +5,9 @@
 
 [Vị trí IP đầu ra](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-01 06:32:22 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-01 12:35:00 UTC
 
-**Nút đạt yêu cầu** · 2712
+**Nút đạt yêu cầu** · 2683
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | Giao thức | Nút đạt yêu cầu |
 | --- | --- |
-| Shadowsocks | 1054 |
-| VLESS | 826 |
-| VMess | 789 |
-| Hysteria2 | 22 |
-| Trojan | 12 |
+| Shadowsocks | 1066 |
+| VMess | 801 |
+| VLESS | 779 |
+| Hysteria2 | 20 |
+| Trojan | 8 |
 | AnyTLS | 5 |
 | TUIC | 4 |
 
@@ -28,8 +28,8 @@
 | Nút | Giao thức | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
 | 🇺🇸 Hoa Kỳ · W90X | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · 8G42 | Shadowsocks | 13 ms (🇫🇷 Pháp) | 20/20 |
 | 🇺🇸 Hoa Kỳ · 2YBJ | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · XX4X | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · KMB1 | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
 | 🇺🇸 Hoa Kỳ · SWZS | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
+| 🇺🇸 Hoa Kỳ · T4AC | Shadowsocks | 13 ms (🇫🇷 Pháp) | 28/28 |
 

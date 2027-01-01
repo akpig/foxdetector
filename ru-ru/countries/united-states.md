@@ -5,9 +5,9 @@
 
 [Места выхода](README.md) · [FoxDetector](../README.md) · [Топ-500](../top500.md)
 
-**Завершение последней проверки** · 2027-01-01 06:32:22 UTC
+**Завершение последней проверки** · 2027-01-01 12:35:00 UTC
 
-**Узлы, прошедшие проверку** · 2712
+**Узлы, прошедшие проверку** · 2683
 
 [Посмотреть все прошедшие проверку узлы и способы импорта](https://www.foxdetector.com/ru-ru/location/united-states/?utm_campaign=repository&utm_content=location_united-states_sample&utm_medium=referral&utm_source=github)
 
@@ -15,11 +15,11 @@
 
 | Протокол | Узлы, прошедшие проверку |
 | --- | --- |
-| Shadowsocks | 1054 |
-| VLESS | 826 |
-| VMess | 789 |
-| Hysteria2 | 22 |
-| Trojan | 12 |
+| Shadowsocks | 1066 |
+| VMess | 801 |
+| VLESS | 779 |
+| Hysteria2 | 20 |
+| Trojan | 8 |
 | AnyTLS | 5 |
 | TUIC | 4 |
 
@@ -28,8 +28,8 @@
 | Узел | Протокол | Задержка и место проверки | Недавние проверки |
 | --- | --- | --- | --- |
 | 🇺🇸 Соединенные Штаты · W90X | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
+| 🇺🇸 Соединенные Штаты · 8G42 | Shadowsocks | 13 ms (🇫🇷 Франция) | 20/20 |
 | 🇺🇸 Соединенные Штаты · 2YBJ | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
-| 🇺🇸 Соединенные Штаты · XX4X | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
-| 🇺🇸 Соединенные Штаты · KMB1 | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
 | 🇺🇸 Соединенные Штаты · SWZS | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
+| 🇺🇸 Соединенные Штаты · T4AC | Shadowsocks | 13 ms (🇫🇷 Франция) | 28/28 |
 

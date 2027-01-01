@@ -13,10 +13,10 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 ## Latest snapshot
 
-**Latest completed test** · 2027-01-01 06:32:22 UTC
+**Latest completed test** · 2027-01-01 12:35:00 UTC
 
-**Passed nodes** · 6981  
-**Exit locations** · 73  
+**Passed nodes** · 6266  
+**Exit locations** · 71  
 **Protocols** · 7  
 **Recommended nodes** · 500
 
@@ -24,11 +24,11 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 | Rank | Node | Exit location | Protocol | Observed latency | Pass streak | Recent passes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇮🇸 Iceland · DMYR | 🇮🇸 Iceland | Shadowsocks | 13 ms (🇫🇷 France) | 20 | 28/28 |
-| 2 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 15 ms (🇫🇷 France) | 20 | 28/28 |
-| 3 | 🇫🇷 France · JXXK | 🇫🇷 France | Shadowsocks | 3 ms (🇫🇷 France) | 20 | 28/28 |
-| 4 | 🇺🇸 United States · MV71 | 🇺🇸 United States | VLESS | 23 ms (🇫🇷 France) | 20 | 28/28 |
-| 5 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 90 ms (🇫🇷 France) | 20 | 28/28 |
+| 1 | 🇮🇸 Iceland · DMYR | 🇮🇸 Iceland | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 28/28 |
+| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 20/20 |
+| 3 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 17 ms (🇫🇷 France) | 20 | 28/28 |
+| 4 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 91 ms (🇫🇷 France) | 20 | 28/28 |
+| 5 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 28/28 |
 
 [See the full ranking and import options](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Browse the ranking preview](top500.md)
 
