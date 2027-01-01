@@ -1,6 +1,6 @@
 # <img src="../assets/foxdetector-logo.png" width="40" height="40" align="absmiddle" style="vertical-align: middle; transform: translateY(-0.06em);" alt=""> FoxDetector · Ücretsiz Proxy Düğümü Abonelikleri
 
-FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder ve son dönemdeki kararlılıklarına göre sıralar. Ülke, bölge veya protokole göre göz atın ve Clash/Mihomo, sing-box ya da V2Ray aboneliği alın.
+FoxDetector, herkese açık kaynaklardan proxy düğümleri toplayan ve her düğümü Xray ve sing-box ile ayrı ayrı test eden ücretsiz bir platformdur. Clash/Mihomo, V2Ray ve sing-box aboneliklerini alabilir, test sonuçlarını protokole veya çıkış konumuna göre inceleyebilirsiniz.
 
 **[İlk 500 düğümü görün ve abonelik alın](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_primary&utm_medium=referral&utm_source=github)**
 
@@ -13,24 +13,68 @@ FoxDetector, herkese açık proxy düğümlerini Xray ve sing-box ile test eder 
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2027-01-01 12:35:00 UTC
+**Son testin tamamlanma zamanı** · 2027-01-01 18:40:39 UTC
 
-**Testi geçen düğümler** · 6266  
-**Çıkış konumları** · 71  
+**Testi geçen düğümler** · 5990  
+**Çıkış konumları** · 70  
 **Protokoller** · 7  
-**Önerilen düğümler** · 500
+**Önerilen düğümler** · 500  
+**Toplam düğüm** · 89382  
+**Benzersiz düğümler** · 51056  
+**Kararlı** · 5379  
+**Protokoller** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
+**Başarı oranı** · 95.2% (80266/84286)  
+**Seçilen çekirdek** · Xray 5493 · sing-box 497 · Bilinmiyor 0
+
+[İstatistik](https://www.foxdetector.com/tr-tr/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
+
+## Hangi aboneliği seçmeliyim?
+
+| İstemci | Abonelik biçimi | Kılavuz |
+| --- | --- | --- |
+| Clash / Mihomo (Clash Verge Rev, FlClash, Clash Meta for Android, NekoBox for Android, Karing, Clash Mi) | YAML | [Kılavuz](https://www.foxdetector.com/tr-tr/clients/?utm_campaign=repository&utm_content=readme_format_clash&utm_medium=referral&utm_source=github) |
+| V2Ray (v2rayN, v2rayNG) | Base64 | [Kılavuz](https://www.foxdetector.com/tr-tr/clients/?utm_campaign=repository&utm_content=readme_format_v2ray&utm_medium=referral&utm_source=github) |
+| sing-box (Hiddify) | JSON | [Kılavuz](https://www.foxdetector.com/tr-tr/clients/?utm_campaign=repository&utm_content=readme_format_singbox&utm_medium=referral&utm_source=github) |
+
+Clash / Mihomo için tam YAML profili, sing-box için tam JSON yapılandırması, v2rayN ve diğer uyumlu istemciler için Base64 aboneliği seçin. İstemcinizin içe aktarabildiği biçimi kullanın.
 
 ## Dünya genelinde ilk 500 önizlemesi
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🇮🇸 İzlanda · DMYR | 🇮🇸 İzlanda | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 2 | 🇱🇺 Lüksemburg · 9P8G | 🇱🇺 Lüksemburg | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 20/20 |
-| 3 | 🇩🇪 Almanya · MGZ3 | 🇩🇪 Almanya | Shadowsocks | 17 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 4 | 🇨🇦 Kanada · G41R | 🇨🇦 Kanada | Shadowsocks | 91 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 5 | 🇪🇪 Estonya · V09P | 🇪🇪 Estonya | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 2 | 🇱🇺 Lüksemburg · 9P8G | 🇱🇺 Lüksemburg | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 21/21 |
+| 3 | 🇩🇪 Almanya · MGZ3 | 🇩🇪 Almanya | Shadowsocks | 16 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 4 | 🇪🇪 Estonya · V09P | 🇪🇪 Estonya | Shadowsocks | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 5 | 🇨🇦 Kanada · G41R | 🇨🇦 Kanada | Shadowsocks | 89 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
+
+## Sık sorulan sorular
+
+### Hangi aboneliği seçmeliyim?
+
+Clash / Mihomo için tam YAML profili, sing-box için tam JSON yapılandırması, v2rayN ve diğer uyumlu istemciler için Base64 aboneliği seçin. İstemcinizin içe aktarabildiği biçimi kullanın.
+
+### “Şu anda kullanılabilir tüm düğümler” ne demek?
+
+Seçilen çıkış konumuna veya protokole uyan, güncel listede bulunan ve son geçerli testi geçen düğümleri kapsar.
+
+### Bunlar en hızlı düğümler mi?
+
+Hayır. Önce art arda başarı ve gecikme değişimi, sonra güncel gecikme, başarılı ölçüm noktaları ve son başarı zamanı değerlendirilir.
+
+### Düğüm sayısı neden istemciye göre değişiyor?
+
+İstemciler farklı protokol, taşıma ve güvenlik ayarı birleşimlerini destekler. Uyumsuz düğümler aboneliğe eklenmez.
+
+### Aboneliği içe aktardıktan sonra neden düğüm görünmüyor?
+
+Bağlantının istemcinizle uyumlu biçimde olduğunu kontrol edin, ardından içe aktarılan profili veya abonelik grubunu yenileyip etkinleştirin. Liste hâlâ boşsa istemcinizin düğümlerin protokollerini ve taşıma ayarlarını desteklediğini kontrol edin. Sitedeki son test zamanı düğümlerin ne zaman sınandığını gösterir. Daha önce testi geçen bir düğüm erişilemez hâle gelebilir.
+
+### Sorumluluk reddi
+
+İşletmeciler bağlantıları kaydedebilir. Yetkiyi ve işletmeciyi doğrulayın. Güvenmediğiniz düğümlere hassas veri göndermeyin. Sızan anahtarları iptal edin.
 
 [FoxDetector’ı aç](https://www.foxdetector.com/tr-tr/?utm_campaign=repository&utm_content=readme_home&utm_medium=referral&utm_source=github) · [Test yöntemi](https://www.foxdetector.com/tr-tr/methodology/?utm_campaign=repository&utm_content=readme_methodology&utm_medium=referral&utm_source=github)
 

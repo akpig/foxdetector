@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2027-01-01 12:35:00 UTC
+**Son testin tamamlanma zamanı** · 2027-01-01 18:40:39 UTC
 
-**Testi geçen düğümler** · 2414
+**Testi geçen düğümler** · 2187
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless_sample&utm_medium=referral&utm_source=github)
 
@@ -15,70 +15,70 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 779 |
-| 🇬🇧 Birleşik Krallık | 209 |
-| 🇫🇷 Fransa | 207 |
-| 🇳🇱 Hollanda | 175 |
-| 🇩🇪 Almanya | 169 |
-| 🇯🇵 Japonya | 113 |
-| 🇵🇱 Polonya | 96 |
-| 🇨🇿 Çekya | 70 |
+| 🇺🇸 Amerika Birleşik Devletleri | 737 |
+| 🇫🇷 Fransa | 208 |
+| 🇩🇪 Almanya | 162 |
+| 🇬🇧 Birleşik Krallık | 153 |
+| 🇳🇱 Hollanda | 118 |
+| 🇵🇱 Polonya | 91 |
+| 🇨🇿 Çekya | 73 |
 | 🇸🇬 Singapur | 68 |
-| 🇮🇹 İtalya | 42 |
-| 🇨🇦 Kanada | 41 |
-| 🇸🇪 İsveç | 41 |
-| 🇧🇪 Belçika | 36 |
-| 🇫🇮 Finlandiya | 36 |
-| 🇪🇸 İspanya | 28 |
-| 🇭🇰 Çin Hong Kong ÖİB | 25 |
-| 🇨🇭 İsviçre | 23 |
-| 🇰🇷 Güney Kore | 17 |
-| 🇦🇹 Avusturya | 16 |
+| 🇯🇵 Japonya | 62 |
+| 🇮🇹 İtalya | 43 |
+| 🇨🇦 Kanada | 38 |
+| 🇫🇮 Finlandiya | 38 |
+| 🇸🇪 İsveç | 37 |
+| 🇧🇪 Belçika | 35 |
+| 🇪🇸 İspanya | 27 |
+| 🇨🇭 İsviçre | 22 |
+| 🇭🇰 Çin Hong Kong ÖİB | 22 |
+| 🇮🇱 İsrail | 19 |
+| 🇰🇷 Güney Kore | 16 |
+| 🇦🇹 Avusturya | 15 |
 | 🇹🇭 Tayland | 15 |
-| 🇮🇱 İsrail | 14 |
-| 🇳🇬 Nijerya | 13 |
-| 🇹🇷 Türkiye | 12 |
-| 🇧🇬 Bulgaristan | 11 |
 | 🇧🇷 Brezilya | 11 |
-| 🇱🇻 Letonya | 9 |
+| 🇳🇬 Nijerya | 11 |
+| 🇹🇷 Türkiye | 11 |
+| 🇧🇬 Bulgaristan | 10 |
+| 🇱🇻 Letonya | 10 |
 | 🇮🇪 İrlanda | 8 |
 | 🇻🇳 Vietnam | 8 |
-| 🇪🇪 Estonya | 7 |
 | 🇳🇴 Norveç | 7 |
 | 🇷🇴 Romanya | 7 |
 | 🇹🇼 Tayvan | 7 |
-| 🇰🇿 Kazakistan | 6 |
+| 🇪🇪 Estonya | 6 |
 | 🇱🇺 Lüksemburg | 6 |
 | 🇲🇽 Meksika | 6 |
 | 🇦🇪 Birleşik Arap Emirlikleri | 5 |
 | 🇮🇳 Hindistan | 5 |
+| 🇰🇿 Kazakistan | 5 |
 | 🇬🇷 Yunanistan | 4 |
 | 🇸🇦 Suudi Arabistan | 4 |
 | 🇺🇦 Ukrayna | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇩🇰 Danimarka | 3 |
 | 🇲🇩 Moldova | 3 |
+| 🇳🇿 Yeni Zelanda | 3 |
 | 🇵🇭 Filipinler | 3 |
 | 🇵🇷 Porto Riko | 3 |
 | 🇵🇹 Portekiz | 3 |
 | 🇦🇷 Arjantin | 2 |
 | 🇦🇺 Avustralya | 2 |
-| 🇦🇿 Azerbaycan | 2 |
 | 🇨🇱 Şili | 2 |
 | 🇨🇴 Kolombiya | 2 |
 | 🇭🇷 Hırvatistan | 2 |
 | 🇭🇺 Macaristan | 2 |
 | 🇮🇩 Endonezya | 2 |
-| 🇮🇷 İran | 2 |
 | 🇮🇸 İzlanda | 2 |
 | 🇱🇾 Libya | 2 |
-| 🇳🇿 Yeni Zelanda | 2 |
 | 🇵🇪 Peru | 2 |
 | 🇸🇰 Slovakya | 2 |
 | 🇧🇭 Bahreyn | 1 |
 | 🇨🇳 Çin | 1 |
 | 🇨🇾 Kıbrıs | 1 |
+| 🇮🇷 İran | 1 |
 | 🇱🇹 Litvanya | 1 |
+| 🇲🇰 Makedonya | 1 |
 | 🇲🇾 Malezya | 1 |
 | 🇴🇲 Umman | 1 |
 | 🇷🇺 Rusya | 1 |
@@ -87,9 +87,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · 685E | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · CP6Z | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 21/21 |
-| 🇫🇷 Fransa · KDJ7 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · M4Q4 | 🇬🇧 Birleşik Krallık | 11 ms (🇫🇷 Fransa) | 28/28 |
-| 🇬🇧 Birleşik Krallık · DY3S | 🇬🇧 Birleşik Krallık | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · CP6Z | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 22/22 |
+| 🇫🇷 Fransa · DQG3 | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · KDJ7 | 🇫🇷 Fransa | 8 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · QB1T | 🇫🇷 Fransa | 13 ms (🇫🇷 Fransa) | 28/28 |
+| 🇳🇱 Hollanda · EW7T | 🇳🇱 Hollanda | 13 ms (🇫🇷 Fransa) | 28/28 |
 

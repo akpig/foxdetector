@@ -5,9 +5,9 @@
 
 [Exit locations](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Latest completed test** · 2027-01-01 12:35:00 UTC
+**Latest completed test** · 2027-01-01 18:40:39 UTC
 
-**Passed nodes** · 445
+**Passed nodes** · 439
 
 [See all passing nodes and import options](https://www.foxdetector.com/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,19 +15,20 @@
 
 | Protocol | Passed nodes |
 | --- | --- |
-| VLESS | 207 |
-| Shadowsocks | 157 |
-| VMess | 71 |
-| Hysteria2 | 9 |
+| VLESS | 208 |
+| Shadowsocks | 153 |
+| VMess | 68 |
+| Hysteria2 | 8 |
 | AnyTLS | 1 |
+| Trojan | 1 |
 
 ## Sample of passing nodes
 
 | Node | Protocol | Observed latency | Recent passes |
 | --- | --- | --- | --- |
-| 🇫🇷 France · 0CE8 | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · AAHF | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · WXSC | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 0SV2 | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
-| 🇫🇷 France · 685E | VLESS | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 1Z84 | Shadowsocks | 4 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · CP6Z | VLESS | 4 ms (🇫🇷 France) | 22/22 |
+| 🇫🇷 France · 8REG | Shadowsocks | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · AAHF | Shadowsocks | 5 ms (🇫🇷 France) | 28/28 |
+| 🇫🇷 France · 0SV2 | Shadowsocks | 5 ms (🇫🇷 France) | 28/28 |
 

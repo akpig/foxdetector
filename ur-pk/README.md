@@ -1,6 +1,6 @@
 # <img src="../assets/foxdetector-logo.png" width="40" height="40" align="absmiddle" style="vertical-align: middle; transform: translateY(-0.06em);" alt=""> FoxDetector · مفت پراکسی نوڈ سبسکرپشنز
 
-FoxDetector عوامی طور پر شیئر کیے گئے پراکسی نوڈز کو Xray اور sing-box سے جانچتا ہے اور حالیہ استحکام کے لحاظ سے ترتیب دیتا ہے۔ ملک، خطے یا پروٹوکول کے لحاظ سے دیکھیں اور Clash/Mihomo، sing-box یا V2Ray کی سبسکرپشن حاصل کریں۔
+FoxDetector ایک مفت پلیٹ فارم ہے جو عوامی ذرائع سے پراکسی نوڈز جمع کرتا ہے اور ہر نوڈ کو Xray اور sing-box سے الگ الگ جانچتا ہے۔ آپ Clash/Mihomo، V2Ray اور sing-box کی سبسکرپشن حاصل کر سکتے ہیں اور پروٹوکول یا ایگزٹ آئی پی کے علاقے کے لحاظ سے نتائج دیکھ سکتے ہیں۔
 
 **[بہترین 500 نوڈز دیکھیں اور سبسکرپشن حاصل کریں](https://www.foxdetector.com/ur-pk/top500/?utm_campaign=repository&utm_content=readme_top500_primary&utm_medium=referral&utm_source=github)**
 
@@ -13,24 +13,68 @@ FoxDetector عوامی طور پر شیئر کیے گئے پراکسی نوڈز 
 
 ## تازہ ترین ڈیٹا
 
-**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 12:35:00 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 18:40:39 UTC
 
-**جانچ میں کامیاب نوڈز** · 6266  
-**مقاماتِ خروج** · 71  
+**جانچ میں کامیاب نوڈز** · 5990  
+**مقاماتِ خروج** · 70  
 **پروٹوکولز** · 7  
-**تجویز کردہ نوڈز** · 500
+**تجویز کردہ نوڈز** · 500  
+**کل نوڈز** · 89382  
+**منفرد نوڈز** · 51056  
+**مستحکم** · 5379  
+**پروٹوکولز** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
+**کامیابی کی شرح** · 95.2% (80266/84286)  
+**منتخب کور** · Xray 5493 · sing-box 497 · نامعلوم 0
+
+[اعداد و شمار](https://www.foxdetector.com/ur-pk/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
+
+## کون سی سبسکرپشن منتخب کروں؟
+
+| کلائنٹ | سبسکرپشن فارمیٹ | رہنما |
+| --- | --- | --- |
+| Clash / Mihomo (Clash Verge Rev, FlClash, Clash Meta for Android, NekoBox for Android, Karing, Clash Mi) | YAML | [رہنما](https://www.foxdetector.com/ur-pk/clients/?utm_campaign=repository&utm_content=readme_format_clash&utm_medium=referral&utm_source=github) |
+| V2Ray (v2rayN, v2rayNG) | Base64 | [رہنما](https://www.foxdetector.com/ur-pk/clients/?utm_campaign=repository&utm_content=readme_format_v2ray&utm_medium=referral&utm_source=github) |
+| sing-box (Hiddify) | JSON | [رہنما](https://www.foxdetector.com/ur-pk/clients/?utm_campaign=repository&utm_content=readme_format_singbox&utm_medium=referral&utm_source=github) |
+
+Clash / Mihomo کے لیے مکمل YAML پروفائل، sing-box کے لیے مکمل JSON کنفیگریشن، اور v2rayN یا دوسرے ہم آہنگ کلائنٹس کے لیے Base64 سبسکرپشن منتخب کریں۔ وہ فارمیٹ چنیں جسے آپ کا کلائنٹ درآمد کر سکے۔
 
 ## دنیا کے سرفہرست ۵۰۰ نوڈز کی جھلک
 
 | درجہ | نوڈ | مقامِ خروج | پروٹوکول | تاخیر اور مقامِ جانچ | مسلسل کامیاب جانچیں | حالیہ نتائج |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🇮🇸 آئس لینڈ · DMYR | 🇮🇸 آئس لینڈ | Shadowsocks | 12 ms (🇫🇷 فرانس) | 20 | 28/28 |
-| 2 | 🇱🇺 لکسمبرگ · 9P8G | 🇱🇺 لکسمبرگ | Shadowsocks | 12 ms (🇫🇷 فرانس) | 20 | 20/20 |
-| 3 | 🇩🇪 جرمنی · MGZ3 | 🇩🇪 جرمنی | Shadowsocks | 17 ms (🇫🇷 فرانس) | 20 | 28/28 |
-| 4 | 🇨🇦 کینیڈا · G41R | 🇨🇦 کینیڈا | Shadowsocks | 91 ms (🇫🇷 فرانس) | 20 | 28/28 |
-| 5 | 🇪🇪 اسٹونیا · V09P | 🇪🇪 اسٹونیا | Shadowsocks | 12 ms (🇫🇷 فرانس) | 20 | 28/28 |
+| 2 | 🇱🇺 لکسمبرگ · 9P8G | 🇱🇺 لکسمبرگ | Shadowsocks | 12 ms (🇫🇷 فرانس) | 20 | 21/21 |
+| 3 | 🇩🇪 جرمنی · MGZ3 | 🇩🇪 جرمنی | Shadowsocks | 16 ms (🇫🇷 فرانس) | 20 | 28/28 |
+| 4 | 🇪🇪 اسٹونیا · V09P | 🇪🇪 اسٹونیا | Shadowsocks | 13 ms (🇫🇷 فرانس) | 20 | 28/28 |
+| 5 | 🇨🇦 کینیڈا · G41R | 🇨🇦 کینیڈا | Shadowsocks | 89 ms (🇫🇷 فرانس) | 20 | 28/28 |
 
 [مکمل درجہ بندی اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [درجہ بندی کی جھلک دیکھیں](top500.md)
+
+## عمومی سوالات
+
+### کون سی سبسکرپشن منتخب کروں؟
+
+Clash / Mihomo کے لیے مکمل YAML پروفائل، sing-box کے لیے مکمل JSON کنفیگریشن، اور v2rayN یا دوسرے ہم آہنگ کلائنٹس کے لیے Base64 سبسکرپشن منتخب کریں۔ وہ فارمیٹ چنیں جسے آپ کا کلائنٹ درآمد کر سکے۔
+
+### تمام دستیاب نوڈز سے کیا مراد ہے؟
+
+یہ منتخب خروج کے مقام یا پروٹوکول کے وہ نوڈز ہیں جو موجودہ فہرست میں ہیں اور تازہ ترین معتبر جانچ پاس کر چکے ہیں۔
+
+### کیا یہ سب سے تیز نوڈز ہیں؟
+
+نہیں۔ پہلے مسلسل کامیابی اور تاخیر میں فرق، پھر موجودہ تاخیر، کامیاب پیمائشی مقامات اور آخری کامیابی دیکھی جاتی ہے۔
+
+### ایپس میں نوڈز کی تعداد مختلف کیوں ہے؟
+
+ایپس مختلف پروٹوکول، ترسیلی طریقوں اور حفاظتی ترتیبات کی حمایت کرتی ہیں۔ ناموافق نوڈز شامل نہیں ہوتے۔
+
+### سبسکرپشن درآمد کرنے کے بعد کوئی نوڈ نظر نہ آئے تو کیا کریں؟
+
+دیکھیں کہ لنک کا فارمیٹ آپ کے کلائنٹ کے لیے درست ہے، پھر درآمد شدہ پروفائل یا سبسکرپشن گروپ کو تازہ اور فعال کریں۔ فہرست پھر بھی خالی ہو تو دیکھیں کہ کلائنٹ نوڈ کے پروٹوکول اور ٹرانسپورٹ سیٹنگز کی حمایت کرتا ہے یا نہیں۔ سائٹ پر درج آخری جانچ کا وقت بتاتا ہے کہ نوڈز کب جانچے گئے۔ پہلے کامیاب ہونے والا نوڈ بھی بعد میں دستیاب نہیں رہ سکتا۔
+
+### اعلان لاتعلقی
+
+آپریٹر رابطے درج کر سکتے ہیں۔ اجازت اور آپریٹر کی تصدیق کریں۔ غیر معتبر نوڈ سے حساس ڈیٹا نہ بھیجیں اور ظاہر شدہ کلید منسوخ کریں۔
 
 [FoxDetector کھولیں](https://www.foxdetector.com/ur-pk/?utm_campaign=repository&utm_content=readme_home&utm_medium=referral&utm_source=github) · [جانچ کا طریقہ](https://www.foxdetector.com/ur-pk/methodology/?utm_campaign=repository&utm_content=readme_methodology&utm_medium=referral&utm_source=github)
 

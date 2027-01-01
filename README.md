@@ -1,6 +1,6 @@
 # <img src="assets/foxdetector-logo.png" width="40" height="40" align="absmiddle" style="vertical-align: middle; transform: translateY(-0.06em);" alt=""> FoxDetector · Free Proxy Node Subscriptions
 
-FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks them by recent reliability. Browse by country, region, or protocol and get Clash/Mihomo, sing-box, and V2Ray subscriptions.
+FoxDetector is a free platform that collects proxy nodes from public sources and tests each node separately with Xray and sing-box. Get subscriptions for Clash/Mihomo, V2Ray and sing-box, or browse test results by protocol or exit location.
 
 **[View the Top 500 and get a subscription](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_primary&utm_medium=referral&utm_source=github)**
 
@@ -13,24 +13,68 @@ FoxDetector tests publicly shared proxy nodes with Xray and sing-box and ranks t
 
 ## Latest snapshot
 
-**Latest completed test** · 2027-01-01 12:35:00 UTC
+**Latest completed test** · 2027-01-01 18:40:39 UTC
 
-**Passed nodes** · 6266  
-**Exit locations** · 71  
+**Passed nodes** · 5990  
+**Exit locations** · 70  
 **Protocols** · 7  
-**Recommended nodes** · 500
+**Recommended nodes** · 500  
+**Total nodes** · 89382  
+**Unique nodes** · 51056  
+**Stable** · 5379  
+**Protocols** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
+**Test pass rate** · 95.2% (80266/84286)  
+**Selected core** · Xray 5493 · sing-box 497 · Unknown 0
+
+[Statistics](https://www.foxdetector.com/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
+
+## Which subscription should I choose?
+
+| Client | Format | Guide |
+| --- | --- | --- |
+| Clash / Mihomo (Clash Verge Rev, FlClash, Clash Meta for Android, NekoBox for Android, Karing, Clash Mi) | YAML | [Guide](https://www.foxdetector.com/clients/?utm_campaign=repository&utm_content=readme_format_clash&utm_medium=referral&utm_source=github) |
+| V2Ray (v2rayN, v2rayNG) | Base64 | [Guide](https://www.foxdetector.com/clients/?utm_campaign=repository&utm_content=readme_format_v2ray&utm_medium=referral&utm_source=github) |
+| sing-box (Hiddify) | JSON | [Guide](https://www.foxdetector.com/clients/?utm_campaign=repository&utm_content=readme_format_singbox&utm_medium=referral&utm_source=github) |
+
+Use a full YAML profile for Clash / Mihomo, a full JSON configuration for sing-box, or a Base64 subscription for v2rayN and other compatible clients. Choose the format your client can import.
 
 ## Global Top 500 preview
 
 | Rank | Node | Exit location | Protocol | Observed latency | Pass streak | Recent passes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🇮🇸 Iceland · DMYR | 🇮🇸 Iceland | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 28/28 |
-| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 20/20 |
-| 3 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 17 ms (🇫🇷 France) | 20 | 28/28 |
-| 4 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 91 ms (🇫🇷 France) | 20 | 28/28 |
-| 5 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 28/28 |
+| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 21/21 |
+| 3 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 16 ms (🇫🇷 France) | 20 | 28/28 |
+| 4 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 13 ms (🇫🇷 France) | 20 | 28/28 |
+| 5 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 89 ms (🇫🇷 France) | 20 | 28/28 |
 
 [See the full ranking and import options](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Browse the ranking preview](top500.md)
+
+## FAQ
+
+### Which subscription should I choose?
+
+Use a full YAML profile for Clash / Mihomo, a full JSON configuration for sing-box, or a Base64 subscription for v2rayN and other compatible clients. Choose the format your client can import.
+
+### What does “all currently available” mean?
+
+It means nodes in that exit location or protocol category that are still in the current inventory and passed their latest valid test.
+
+### Are these the fastest nodes?
+
+No. Ranking prioritizes consecutive passes and latency variation, then considers current latency, passing vantage points, and the most recent pass.
+
+### Why do node counts differ by client?
+
+Clients support different combinations of protocols, transports, and security settings. Incompatible nodes are excluded from each subscription.
+
+### Why are there no nodes after I import a subscription?
+
+Check that the link matches your client’s format, then refresh and enable the imported profile or subscription group. If it is still empty, check whether your client supports the nodes’ protocols and transport settings. The website’s latest detection time helps you check when nodes were tested. A previously passing node can become unavailable.
+
+### Disclaimer
+
+Operators may log connections. Verify ownership and permission before connecting. Avoid sending sensitive data through untrusted nodes. Revoke exposed credentials promptly.
 
 [Open FoxDetector](https://www.foxdetector.com/?utm_campaign=repository&utm_content=readme_home&utm_medium=referral&utm_source=github) · [How testing works](https://www.foxdetector.com/methodology/?utm_campaign=repository&utm_content=readme_methodology&utm_medium=referral&utm_source=github)
 

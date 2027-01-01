@@ -5,9 +5,9 @@
 
 [خروج کے مقامات](README.md) · [FoxDetector](../README.md) · [سرفہرست ۵۰۰ نوڈز](../top500.md)
 
-**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 12:35:00 UTC
+**آخری جانچ مکمل ہونے کا وقت** · 2027-01-01 18:40:39 UTC
 
-**جانچ میں کامیاب نوڈز** · 447
+**جانچ میں کامیاب نوڈز** · 394
 
 [تمام کامیاب نوڈز اور درآمد کے طریقے دیکھیں](https://www.foxdetector.com/ur-pk/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -15,9 +15,9 @@
 
 | پروٹوکول | جانچ میں کامیاب نوڈز |
 | --- | --- |
-| VLESS | 209 |
-| Shadowsocks | 136 |
-| VMess | 95 |
+| VLESS | 153 |
+| Shadowsocks | 137 |
+| VMess | 97 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
 | Trojan | 1 |
@@ -26,9 +26,9 @@
 
 | نوڈ | پروٹوکول | تاخیر اور مقامِ جانچ | حالیہ نتائج |
 | --- | --- | --- | --- |
-| 🇬🇧 سلطنت متحدہ · M4Q4 | VLESS | 11 ms (🇫🇷 فرانس) | 28/28 |
-| 🇬🇧 سلطنت متحدہ · WW4P | Shadowsocks | 12 ms (🇫🇷 فرانس) | 28/28 |
-| 🇬🇧 سلطنت متحدہ · DY3S | VLESS | 13 ms (🇫🇷 فرانس) | 28/28 |
-| 🇬🇧 سلطنت متحدہ · VV8A | Shadowsocks | 15 ms (🇫🇷 فرانس) | 23/23 |
-| 🇬🇧 سلطنت متحدہ · DQ6K | Shadowsocks | 16 ms (🇫🇷 فرانس) | 28/28 |
+| 🇬🇧 سلطنت متحدہ · WW4P | Shadowsocks | 11 ms (🇫🇷 فرانس) | 28/28 |
+| 🇬🇧 سلطنت متحدہ · S1VR | VMess | 12 ms (🇫🇷 فرانس) | 28/28 |
+| 🇬🇧 سلطنت متحدہ · QKJS | Shadowsocks | 13 ms (🇫🇷 فرانس) | 28/28 |
+| 🇬🇧 سلطنت متحدہ · DY3S | VLESS | 15 ms (🇫🇷 فرانس) | 28/28 |
+| 🇬🇧 سلطنت متحدہ · HJGG | VMess | 15 ms (🇫🇷 فرانس) | 20/20 |
 
