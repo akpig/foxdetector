@@ -5,9 +5,9 @@
 
 [Giao thức](README.md) · [FoxDetector](../README.md) · [Top 500](../top500.md)
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-02 00:29:01 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-02 06:24:41 UTC
 
-**Nút đạt yêu cầu** · 1587
+**Nút đạt yêu cầu** · 1565
 
 [Xem tất cả các nút đạt và cách nhập](https://www.foxdetector.com/vi-vn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,50 +15,50 @@
 
 | Vị trí thoát | Nút đạt yêu cầu |
 | --- | --- |
-| 🇺🇸 Hoa Kỳ | 803 |
-| 🇬🇧 Vương quốc Anh | 97 |
-| 🇩🇪 Đức | 78 |
+| 🇺🇸 Hoa Kỳ | 787 |
+| 🇬🇧 Vương quốc Anh | 99 |
+| 🇩🇪 Đức | 77 |
 | 🇫🇷 Pháp | 68 |
-| 🇨🇦 Canada | 63 |
-| 🇸🇬 Singapore | 55 |
+| 🇨🇦 Canada | 59 |
+| 🇸🇬 Singapore | 53 |
 | 🇧🇪 Bỉ | 48 |
-| 🇳🇱 Hà Lan | 41 |
-| 🇮🇹 Italy | 36 |
-| 🇸🇪 Thụy Điển | 29 |
-| 🇪🇸 Tây Ban Nha | 26 |
+| 🇳🇱 Hà Lan | 40 |
+| 🇮🇹 Italy | 39 |
+| 🇪🇸 Tây Ban Nha | 28 |
+| 🇸🇪 Thụy Điển | 28 |
 | 🇦🇹 Áo | 22 |
 | 🇧🇷 Brazil | 20 |
-| 🇭🇰 Hồng Kông, Trung Quốc | 18 |
 | 🇯🇵 Nhật Bản | 18 |
-| 🇨🇭 Thụy Sĩ | 14 |
+| 🇭🇰 Hồng Kông, Trung Quốc | 17 |
 | 🇰🇷 Hàn Quốc | 14 |
-| 🇲🇽 Mexico | 11 |
+| 🇨🇭 Thụy Sĩ | 13 |
+| 🇲🇽 Mexico | 12 |
+| 🇳🇴 Na Uy | 10 |
 | 🇵🇱 Ba Lan | 9 |
 | 🇮🇳 Ấn Độ | 8 |
-| 🇳🇴 Na Uy | 8 |
 | 🇫🇮 Phần Lan | 5 |
-| 🇮🇪 Ireland | 5 |
-| 🇮🇸 Iceland | 5 |
-| 🇲🇩 Moldova | 5 |
+| 🇵🇹 Bồ Đào Nha | 5 |
 | 🇹🇭 Thái Lan | 5 |
-| 🇹🇼 Đài Loan | 5 |
 | 🇧🇬 Bulgaria | 4 |
 | 🇪🇪 Estonia | 4 |
-| 🇭🇺 Hungary | 4 |
+| 🇮🇪 Ireland | 4 |
+| 🇮🇸 Iceland | 4 |
 | 🇱🇺 Luxembourg | 4 |
+| 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malaysia | 4 |
 | 🇳🇿 New Zealand | 4 |
-| 🇵🇹 Bồ Đào Nha | 4 |
+| 🇹🇼 Đài Loan | 4 |
 | 🇿🇦 Nam Phi | 4 |
 | 🇩🇰 Đan Mạch | 3 |
-| 🇬🇷 Hy Lạp | 3 |
 | 🇭🇷 Croatia | 3 |
+| 🇭🇺 Hungary | 3 |
 | 🇮🇱 Israel | 3 |
 | 🇵🇭 Philippines | 3 |
 | 🇷🇴 Romania | 3 |
 | 🇸🇰 Slovakia | 3 |
 | 🇦🇺 Australia | 2 |
 | 🇨🇴 Colombia | 2 |
+| 🇬🇷 Hy Lạp | 2 |
 | 🇰🇿 Kazakhstan | 2 |
 | 🇳🇬 Nigeria | 2 |
 | 🇵🇪 Peru | 2 |
@@ -73,9 +73,9 @@
 
 | Nút | Vị trí thoát | Độ trễ và nơi đo | Kết quả gần đây |
 | --- | --- | --- | --- |
-| 🇫🇷 Pháp · GPMF | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · D7BH | 🇫🇷 Pháp | 9 ms (🇫🇷 Pháp) | 28/28 |
-| 🇫🇷 Pháp · BY22 | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 25/25 |
-| 🇫🇷 Pháp · K5RS | 🇫🇷 Pháp | 12 ms (🇫🇷 Pháp) | 28/28 |
-| 🇺🇸 Hoa Kỳ · 9657 | 🇺🇸 Hoa Kỳ | 13 ms (🇫🇷 Pháp) | 20/20 |
+| 🇫🇷 Pháp · EQT9 | 🇫🇷 Pháp | 4 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · D7BH | 🇫🇷 Pháp | 5 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · A0Y2 | 🇫🇷 Pháp | 6 ms (🇫🇷 Pháp) | 28/28 |
+| 🇫🇷 Pháp · RV0Z | 🇫🇷 Pháp | 11 ms (🇫🇷 Pháp) | 28/28 |
+| 🇩🇪 Đức · J5SY | 🇩🇪 Đức | 11 ms (🇫🇷 Pháp) | 28/28 |
 

@@ -13,18 +13,18 @@ FoxDetector は、公開されているプロキシノードを収集し、Xray 
 
 ## 最新の検証データ
 
-**直近の検証完了時刻** · 2027-01-02 00:29:01 UTC
+**直近の検証完了時刻** · 2027-01-02 06:24:41 UTC
 
-**検証に合格したノード** · 6142  
-**出口拠点** · 71  
+**検証に合格したノード** · 6620  
+**出口拠点** · 74  
 **プロトコル** · 7  
 **推奨ノード** · 500  
-**総ノード数** · 88142  
-**重複を除いたノード** · 50341  
-**安定ノード** · 5395  
+**総ノード数** · 85709  
+**重複を除いたノード** · 48517  
+**安定ノード** · 5384  
 **プロトコル** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
-**合格率** · 95.4% (81580/85543)  
-**採用コア** · Xray 5645 · sing-box 497 · 不明 0
+**合格率** · 96.3% (82333/85510)  
+**採用コア** · Xray 6043 · sing-box 577 · 不明 0
 
 [統計](https://www.foxdetector.com/ja/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
 
@@ -42,11 +42,11 @@ Clash / Mihomo には完全な YAML プロファイル、sing-box には完全�
 
 | 順位 | ノード | 出口拠点 | プロトコル | 遅延と測定地点 | 連続合格回数 | 直近の検証結果 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇨🇦 カナダ · G41R | 🇨🇦 カナダ | Shadowsocks | 94 ms (🇫🇷 フランス) | 20 | 28/28 |
-| 2 | 🇱🇺 ルクセンブルク · 9P8G | 🇱🇺 ルクセンブルク | Shadowsocks | 13 ms (🇫🇷 フランス) | 20 | 22/22 |
-| 3 | 🇩🇪 ドイツ · MGZ3 | 🇩🇪 ドイツ | Shadowsocks | 18 ms (🇫🇷 フランス) | 20 | 28/28 |
-| 4 | 🇪🇪 エストニア · V09P | 🇪🇪 エストニア | Shadowsocks | 11 ms (🇫🇷 フランス) | 20 | 28/28 |
-| 5 | 🇺🇸 アメリカ合衆国 · Z1P8 | 🇺🇸 アメリカ合衆国 | Shadowsocks | 84 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 1 | 🇨🇦 カナダ · G41R | 🇨🇦 カナダ | Shadowsocks | 90 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 2 | 🇱🇺 ルクセンブルク · 9P8G | 🇱🇺 ルクセンブルク | Shadowsocks | 11 ms (🇫🇷 フランス) | 20 | 23/23 |
+| 3 | 🇨🇦 カナダ · 1HZK | 🇨🇦 カナダ | Shadowsocks | 93 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 4 | 🇩🇪 ドイツ · MGZ3 | 🇩🇪 ドイツ | Shadowsocks | 17 ms (🇫🇷 フランス) | 20 | 28/28 |
+| 5 | 🇪🇪 エストニア · V09P | 🇪🇪 エストニア | Shadowsocks | 12 ms (🇫🇷 フランス) | 20 | 28/28 |
 
 [全ランキングとインポート方法を見る](https://www.foxdetector.com/ja/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [ランキングのプレビューを見る](top500.md)
 

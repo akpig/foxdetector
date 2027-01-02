@@ -13,18 +13,18 @@ FoxDetector（狐探）是免費的代理節點彙整與檢測平台，使用 Xr
 
 ## 最新檢測快照
 
-**最近完成檢測** · 2027-01-02 00:29:01 UTC
+**最近完成檢測** · 2027-01-02 06:24:41 UTC
 
-**通過節點** · 6142  
-**出口位置** · 71  
+**通過節點** · 6620  
+**出口位置** · 74  
 **通訊協定** · 7  
 **推薦節點** · 500  
-**節點總數** · 88142  
-**不重複節點** · 50341  
-**穩定節點** · 5395  
+**節點總數** · 85709  
+**不重複節點** · 48517  
+**穩定節點** · 5384  
 **通訊協定** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
-**檢測通過率** · 95.4% (81580/85543)  
-**採用核心** · Xray 5645 · sing-box 497 · 未知 0
+**檢測通過率** · 96.3% (82333/85510)  
+**採用核心** · Xray 6043 · sing-box 577 · 未知 0
 
 [資料統計](https://www.foxdetector.com/zh-hant/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
 
@@ -42,11 +42,11 @@ Clash / Mihomo 請選完整 YAML 設定檔，sing-box 請選完整 JSON 設定�
 
 | 排名 | 節點 | 出口位置 | 通訊協定 | 觀測點延遲 | 連續通過 | 近期通過紀錄 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇨🇦 加拿大 · G41R | 🇨🇦 加拿大 | Shadowsocks | 94 ms (🇫🇷 法國) | 20 | 28/28 |
-| 2 | 🇱🇺 盧森堡 · 9P8G | 🇱🇺 盧森堡 | Shadowsocks | 13 ms (🇫🇷 法國) | 20 | 22/22 |
-| 3 | 🇩🇪 德國 · MGZ3 | 🇩🇪 德國 | Shadowsocks | 18 ms (🇫🇷 法國) | 20 | 28/28 |
-| 4 | 🇪🇪 愛沙尼亞 · V09P | 🇪🇪 愛沙尼亞 | Shadowsocks | 11 ms (🇫🇷 法國) | 20 | 28/28 |
-| 5 | 🇺🇸 美國 · Z1P8 | 🇺🇸 美國 | Shadowsocks | 84 ms (🇫🇷 法國) | 20 | 28/28 |
+| 1 | 🇨🇦 加拿大 · G41R | 🇨🇦 加拿大 | Shadowsocks | 90 ms (🇫🇷 法國) | 20 | 28/28 |
+| 2 | 🇱🇺 盧森堡 · 9P8G | 🇱🇺 盧森堡 | Shadowsocks | 11 ms (🇫🇷 法國) | 20 | 23/23 |
+| 3 | 🇨🇦 加拿大 · 1HZK | 🇨🇦 加拿大 | Shadowsocks | 93 ms (🇫🇷 法國) | 20 | 28/28 |
+| 4 | 🇩🇪 德國 · MGZ3 | 🇩🇪 德國 | Shadowsocks | 17 ms (🇫🇷 法國) | 20 | 28/28 |
+| 5 | 🇪🇪 愛沙尼亞 · V09P | 🇪🇪 愛沙尼亞 | Shadowsocks | 12 ms (🇫🇷 法國) | 20 | 28/28 |
 
 [查看完整排行榜和匯入方式](https://www.foxdetector.com/zh-hant/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [瀏覽排行榜預覽](top500.md)
 

@@ -5,9 +5,9 @@
 
 [Protokoller](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2027-01-02 00:29:01 UTC
+**Son testin tamamlanma zamanı** · 2027-01-02 06:24:41 UTC
 
-**Testi geçen düğümler** · 1587
+**Testi geçen düğümler** · 1565
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess_sample&utm_medium=referral&utm_source=github)
 
@@ -15,50 +15,50 @@
 
 | Çıkış konumu | Testi geçen düğümler |
 | --- | --- |
-| 🇺🇸 Amerika Birleşik Devletleri | 803 |
-| 🇬🇧 Birleşik Krallık | 97 |
-| 🇩🇪 Almanya | 78 |
+| 🇺🇸 Amerika Birleşik Devletleri | 787 |
+| 🇬🇧 Birleşik Krallık | 99 |
+| 🇩🇪 Almanya | 77 |
 | 🇫🇷 Fransa | 68 |
-| 🇨🇦 Kanada | 63 |
-| 🇸🇬 Singapur | 55 |
+| 🇨🇦 Kanada | 59 |
+| 🇸🇬 Singapur | 53 |
 | 🇧🇪 Belçika | 48 |
-| 🇳🇱 Hollanda | 41 |
-| 🇮🇹 İtalya | 36 |
-| 🇸🇪 İsveç | 29 |
-| 🇪🇸 İspanya | 26 |
+| 🇳🇱 Hollanda | 40 |
+| 🇮🇹 İtalya | 39 |
+| 🇪🇸 İspanya | 28 |
+| 🇸🇪 İsveç | 28 |
 | 🇦🇹 Avusturya | 22 |
 | 🇧🇷 Brezilya | 20 |
-| 🇭🇰 Çin Hong Kong ÖİB | 18 |
 | 🇯🇵 Japonya | 18 |
-| 🇨🇭 İsviçre | 14 |
+| 🇭🇰 Çin Hong Kong ÖİB | 17 |
 | 🇰🇷 Güney Kore | 14 |
-| 🇲🇽 Meksika | 11 |
+| 🇨🇭 İsviçre | 13 |
+| 🇲🇽 Meksika | 12 |
+| 🇳🇴 Norveç | 10 |
 | 🇵🇱 Polonya | 9 |
 | 🇮🇳 Hindistan | 8 |
-| 🇳🇴 Norveç | 8 |
 | 🇫🇮 Finlandiya | 5 |
-| 🇮🇪 İrlanda | 5 |
-| 🇮🇸 İzlanda | 5 |
-| 🇲🇩 Moldova | 5 |
+| 🇵🇹 Portekiz | 5 |
 | 🇹🇭 Tayland | 5 |
-| 🇹🇼 Tayvan | 5 |
 | 🇧🇬 Bulgaristan | 4 |
 | 🇪🇪 Estonya | 4 |
-| 🇭🇺 Macaristan | 4 |
+| 🇮🇪 İrlanda | 4 |
+| 🇮🇸 İzlanda | 4 |
 | 🇱🇺 Lüksemburg | 4 |
+| 🇲🇩 Moldova | 4 |
 | 🇲🇾 Malezya | 4 |
 | 🇳🇿 Yeni Zelanda | 4 |
-| 🇵🇹 Portekiz | 4 |
+| 🇹🇼 Tayvan | 4 |
 | 🇿🇦 Güney Afrika | 4 |
 | 🇩🇰 Danimarka | 3 |
-| 🇬🇷 Yunanistan | 3 |
 | 🇭🇷 Hırvatistan | 3 |
+| 🇭🇺 Macaristan | 3 |
 | 🇮🇱 İsrail | 3 |
 | 🇵🇭 Filipinler | 3 |
 | 🇷🇴 Romanya | 3 |
 | 🇸🇰 Slovakya | 3 |
 | 🇦🇺 Avustralya | 2 |
 | 🇨🇴 Kolombiya | 2 |
+| 🇬🇷 Yunanistan | 2 |
 | 🇰🇿 Kazakistan | 2 |
 | 🇳🇬 Nijerya | 2 |
 | 🇵🇪 Peru | 2 |
@@ -73,9 +73,9 @@
 
 | Düğüm | Çıkış konumu | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
-| 🇫🇷 Fransa · GPMF | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · D7BH | 🇫🇷 Fransa | 9 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · BY22 | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 25/25 |
-| 🇫🇷 Fransa · K5RS | 🇫🇷 Fransa | 12 ms (🇫🇷 Fransa) | 28/28 |
-| 🇺🇸 Amerika Birleşik Devletleri · 9657 | 🇺🇸 Amerika Birleşik Devletleri | 13 ms (🇫🇷 Fransa) | 20/20 |
+| 🇫🇷 Fransa · EQT9 | 🇫🇷 Fransa | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · D7BH | 🇫🇷 Fransa | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · A0Y2 | 🇫🇷 Fransa | 6 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · RV0Z | 🇫🇷 Fransa | 11 ms (🇫🇷 Fransa) | 28/28 |
+| 🇩🇪 Almanya · J5SY | 🇩🇪 Almanya | 11 ms (🇫🇷 Fransa) | 28/28 |
 
