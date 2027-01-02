@@ -13,18 +13,18 @@ FoxDetector, herkese açık kaynaklardan proxy düğümleri toplayan ve her dü�
 
 ## En güncel veriler
 
-**Son testin tamamlanma zamanı** · 2027-01-01 18:40:39 UTC
+**Son testin tamamlanma zamanı** · 2027-01-02 00:29:01 UTC
 
-**Testi geçen düğümler** · 5990  
-**Çıkış konumları** · 70  
+**Testi geçen düğümler** · 6142  
+**Çıkış konumları** · 71  
 **Protokoller** · 7  
 **Önerilen düğümler** · 500  
-**Toplam düğüm** · 89382  
-**Benzersiz düğümler** · 51056  
-**Kararlı** · 5379  
+**Toplam düğüm** · 88142  
+**Benzersiz düğümler** · 50341  
+**Kararlı** · 5395  
 **Protokoller** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
-**Başarı oranı** · 95.2% (80266/84286)  
-**Seçilen çekirdek** · Xray 5493 · sing-box 497 · Bilinmiyor 0
+**Başarı oranı** · 95.4% (81580/85543)  
+**Seçilen çekirdek** · Xray 5645 · sing-box 497 · Bilinmiyor 0
 
 [İstatistik](https://www.foxdetector.com/tr-tr/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
 
@@ -42,11 +42,11 @@ Clash / Mihomo için tam YAML profili, sing-box için tam JSON yapılandırması
 
 | Sıra | Düğüm | Çıkış konumu | Protokol | Gecikme ve test konumu | Art arda başarılı testler | Son test sonuçları |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇮🇸 İzlanda · DMYR | 🇮🇸 İzlanda | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 2 | 🇱🇺 Lüksemburg · 9P8G | 🇱🇺 Lüksemburg | Shadowsocks | 12 ms (🇫🇷 Fransa) | 20 | 21/21 |
-| 3 | 🇩🇪 Almanya · MGZ3 | 🇩🇪 Almanya | Shadowsocks | 16 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 4 | 🇪🇪 Estonya · V09P | 🇪🇪 Estonya | Shadowsocks | 13 ms (🇫🇷 Fransa) | 20 | 28/28 |
-| 5 | 🇨🇦 Kanada · G41R | 🇨🇦 Kanada | Shadowsocks | 89 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 1 | 🇨🇦 Kanada · G41R | 🇨🇦 Kanada | Shadowsocks | 94 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 2 | 🇱🇺 Lüksemburg · 9P8G | 🇱🇺 Lüksemburg | Shadowsocks | 13 ms (🇫🇷 Fransa) | 20 | 22/22 |
+| 3 | 🇩🇪 Almanya · MGZ3 | 🇩🇪 Almanya | Shadowsocks | 18 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 4 | 🇪🇪 Estonya · V09P | 🇪🇪 Estonya | Shadowsocks | 11 ms (🇫🇷 Fransa) | 20 | 28/28 |
+| 5 | 🇺🇸 Amerika Birleşik Devletleri · Z1P8 | 🇺🇸 Amerika Birleşik Devletleri | Shadowsocks | 84 ms (🇫🇷 Fransa) | 20 | 28/28 |
 
 [Tam sıralamayı ve aktarma seçeneklerini gör](https://www.foxdetector.com/tr-tr/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Sıralama önizlemesine göz at](top500.md)
 

@@ -13,18 +13,18 @@ FoxDetector is a free platform that collects proxy nodes from public sources and
 
 ## Latest snapshot
 
-**Latest completed test** · 2027-01-01 18:40:39 UTC
+**Latest completed test** · 2027-01-02 00:29:01 UTC
 
-**Passed nodes** · 5990  
-**Exit locations** · 70  
+**Passed nodes** · 6142  
+**Exit locations** · 71  
 **Protocols** · 7  
 **Recommended nodes** · 500  
-**Total nodes** · 89382  
-**Unique nodes** · 51056  
-**Stable** · 5379  
+**Total nodes** · 88142  
+**Unique nodes** · 50341  
+**Stable** · 5395  
 **Protocols** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
-**Test pass rate** · 95.2% (80266/84286)  
-**Selected core** · Xray 5493 · sing-box 497 · Unknown 0
+**Test pass rate** · 95.4% (81580/85543)  
+**Selected core** · Xray 5645 · sing-box 497 · Unknown 0
 
 [Statistics](https://www.foxdetector.com/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
 
@@ -42,11 +42,11 @@ Use a full YAML profile for Clash / Mihomo, a full JSON configuration for sing-b
 
 | Rank | Node | Exit location | Protocol | Observed latency | Pass streak | Recent passes |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇮🇸 Iceland · DMYR | 🇮🇸 Iceland | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 28/28 |
-| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 12 ms (🇫🇷 France) | 20 | 21/21 |
-| 3 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 16 ms (🇫🇷 France) | 20 | 28/28 |
-| 4 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 13 ms (🇫🇷 France) | 20 | 28/28 |
-| 5 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 89 ms (🇫🇷 France) | 20 | 28/28 |
+| 1 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 94 ms (🇫🇷 France) | 20 | 28/28 |
+| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 13 ms (🇫🇷 France) | 20 | 22/22 |
+| 3 | 🇩🇪 Germany · MGZ3 | 🇩🇪 Germany | Shadowsocks | 18 ms (🇫🇷 France) | 20 | 28/28 |
+| 4 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 11 ms (🇫🇷 France) | 20 | 28/28 |
+| 5 | 🇺🇸 United States · Z1P8 | 🇺🇸 United States | Shadowsocks | 84 ms (🇫🇷 France) | 20 | 28/28 |
 
 [See the full ranking and import options](https://www.foxdetector.com/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Browse the ranking preview](top500.md)
 

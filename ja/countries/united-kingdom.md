@@ -5,9 +5,9 @@
 
 [出口地域数](README.md) · [FoxDetector](../README.md) · [世界トップ500](../top500.md)
 
-**直近の検証完了時刻** · 2027-01-01 18:40:39 UTC
+**直近の検証完了時刻** · 2027-01-02 00:29:01 UTC
 
-**検証に合格したノード** · 394
+**検証に合格したノード** · 398
 
 [合格した全ノードとインポート方法を見る](https://www.foxdetector.com/ja/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -15,8 +15,8 @@
 
 | プロトコル | 検証に合格したノード |
 | --- | --- |
-| VLESS | 153 |
-| Shadowsocks | 137 |
+| VLESS | 156 |
+| Shadowsocks | 138 |
 | VMess | 97 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
@@ -26,9 +26,9 @@
 
 | ノード | プロトコル | 遅延と測定地点 | 直近の検証結果 |
 | --- | --- | --- | --- |
-| 🇬🇧 イギリス · WW4P | Shadowsocks | 11 ms (🇫🇷 フランス) | 28/28 |
-| 🇬🇧 イギリス · S1VR | VMess | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇬🇧 イギリス · FC20 | Shadowsocks | 12 ms (🇫🇷 フランス) | 28/28 |
+| 🇬🇧 イギリス · X8BZ | Shadowsocks | 13 ms (🇫🇷 フランス) | 28/28 |
 | 🇬🇧 イギリス · QKJS | Shadowsocks | 13 ms (🇫🇷 フランス) | 28/28 |
+| 🇬🇧 イギリス · 1733 | Shadowsocks | 14 ms (🇫🇷 フランス) | 25/25 |
 | 🇬🇧 イギリス · DY3S | VLESS | 15 ms (🇫🇷 フランス) | 28/28 |
-| 🇬🇧 イギリス · HJGG | VMess | 15 ms (🇫🇷 フランス) | 20/20 |
 

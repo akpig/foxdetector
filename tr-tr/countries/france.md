@@ -5,9 +5,9 @@
 
 [Çıkış konumları](README.md) · [FoxDetector](../README.md) · [İlk 500](../top500.md)
 
-**Son testin tamamlanma zamanı** · 2027-01-01 18:40:39 UTC
+**Son testin tamamlanma zamanı** · 2027-01-02 00:29:01 UTC
 
-**Testi geçen düğümler** · 439
+**Testi geçen düğümler** · 444
 
 [Testi geçen tüm düğümleri ve içe aktarma seçeneklerini görüntüle](https://www.foxdetector.com/tr-tr/location/france/?utm_campaign=repository&utm_content=location_france_sample&utm_medium=referral&utm_source=github)
 
@@ -15,20 +15,20 @@
 
 | Protokol | Testi geçen düğümler |
 | --- | --- |
-| VLESS | 208 |
-| Shadowsocks | 153 |
+| VLESS | 212 |
+| Shadowsocks | 155 |
 | VMess | 68 |
-| Hysteria2 | 8 |
+| Hysteria2 | 6 |
+| Trojan | 2 |
 | AnyTLS | 1 |
-| Trojan | 1 |
 
 ## Testi geçen düğümlerden örnekler
 
 | Düğüm | Protokol | Gecikme ve test konumu | Son test sonuçları |
 | --- | --- | --- | --- |
 | 🇫🇷 Fransa · 1Z84 | Shadowsocks | 4 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · CP6Z | VLESS | 4 ms (🇫🇷 Fransa) | 22/22 |
-| 🇫🇷 Fransa · 8REG | Shadowsocks | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · AAHF | Shadowsocks | 5 ms (🇫🇷 Fransa) | 28/28 |
-| 🇫🇷 Fransa · 0SV2 | Shadowsocks | 5 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · ZBA3 | Shadowsocks | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · VY0Z | VLESS | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · QN45 | VLESS | 4 ms (🇫🇷 Fransa) | 28/28 |
+| 🇫🇷 Fransa · GPMF | VMess | 4 ms (🇫🇷 Fransa) | 28/28 |
 

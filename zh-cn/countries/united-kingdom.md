@@ -5,9 +5,9 @@
 
 [出口位置](README.md) · [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2027-01-01 18:40:39 UTC
+**最近检测完成** · 2027-01-02 00:29:01 UTC
 
-**通过节点** · 394
+**通过节点** · 398
 
 [查看全部通过节点与导入方式](https://www.foxdetector.com/zh-cn/location/united-kingdom/?utm_campaign=repository&utm_content=location_united-kingdom_sample&utm_medium=referral&utm_source=github)
 
@@ -15,8 +15,8 @@
 
 | 协议 | 通过节点 |
 | --- | --- |
-| VLESS | 153 |
-| Shadowsocks | 137 |
+| VLESS | 156 |
+| Shadowsocks | 138 |
 | VMess | 97 |
 | AnyTLS | 3 |
 | Hysteria2 | 3 |
@@ -26,9 +26,9 @@
 
 | 节点 | 协议 | 观察点延时 | 近期通过记录 |
 | --- | --- | --- | --- |
-| 🇬🇧 英国 · WW4P | Shadowsocks | 11 ms (🇫🇷 法国) | 28/28 |
-| 🇬🇧 英国 · S1VR | VMess | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇬🇧 英国 · FC20 | Shadowsocks | 12 ms (🇫🇷 法国) | 28/28 |
+| 🇬🇧 英国 · X8BZ | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
 | 🇬🇧 英国 · QKJS | Shadowsocks | 13 ms (🇫🇷 法国) | 28/28 |
+| 🇬🇧 英国 · 1733 | Shadowsocks | 14 ms (🇫🇷 法国) | 25/25 |
 | 🇬🇧 英国 · DY3S | VLESS | 15 ms (🇫🇷 法国) | 28/28 |
-| 🇬🇧 英国 · HJGG | VMess | 15 ms (🇫🇷 法国) | 20/20 |
 
