@@ -13,18 +13,18 @@ FoxDetector là nền tảng miễn phí tổng hợp các nút proxy từ ngu�
 
 ## Dữ liệu mới nhất
 
-**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-02 06:24:41 UTC
+**Thời điểm hoàn tất lần kiểm tra gần nhất** · 2027-01-02 12:28:06 UTC
 
-**Nút đạt yêu cầu** · 6620  
-**Vị trí thoát** · 74  
+**Nút đạt yêu cầu** · 6180  
+**Vị trí thoát** · 73  
 **Giao thức** · 7  
 **Nút được đề xuất** · 500  
-**Tổng số nút** · 85709  
-**Nút duy nhất** · 48517  
-**Ổn định** · 5384  
+**Tổng số nút** · 83163  
+**Nút duy nhất** · 47849  
+**Ổn định** · 5431  
 **Giao thức** · AnyTLS, Hysteria2, Shadowsocks, Trojan, TUIC, VLESS, VMess  
-**Tỷ lệ đạt** · 96.3% (82333/85510)  
-**Lõi đã chọn** · Xray 6043 · sing-box 577 · Không rõ 0
+**Tỷ lệ đạt** · 96.9% (82987/85641)  
+**Lõi đã chọn** · Xray 5680 · sing-box 500 · Không rõ 0
 
 [Thống kê](https://www.foxdetector.com/vi-vn/statistics/?utm_campaign=repository&utm_content=readme_statistics&utm_medium=referral&utm_source=github)
 
@@ -42,11 +42,11 @@ Chọn hồ sơ YAML đầy đủ cho Clash / Mihomo, cấu hình JSON đầy đ
 
 | Hạng | Nút | Vị trí thoát | Giao thức | Độ trễ và nơi đo | Số lần đạt liên tiếp | Kết quả gần đây |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇨🇦 Canada · G41R | 🇨🇦 Canada | Shadowsocks | 90 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 2 | 🇱🇺 Luxembourg · 9P8G | 🇱🇺 Luxembourg | Shadowsocks | 11 ms (🇫🇷 Pháp) | 20 | 23/23 |
-| 3 | 🇨🇦 Canada · 1HZK | 🇨🇦 Canada | Shadowsocks | 93 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 4 | 🇩🇪 Đức · MGZ3 | 🇩🇪 Đức | Shadowsocks | 17 ms (🇫🇷 Pháp) | 20 | 28/28 |
-| 5 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 12 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 3 | 🇩🇪 Đức · MGZ3 | 🇩🇪 Đức | Shadowsocks | 17 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 4 | 🇨🇦 Canada · 1HZK | 🇨🇦 Canada | Shadowsocks | 93 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 5 | 🇧🇪 Bỉ · E6VN | 🇧🇪 Bỉ | Shadowsocks | 18 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 6 | 🇪🇪 Estonia · V09P | 🇪🇪 Estonia | Shadowsocks | 15 ms (🇫🇷 Pháp) | 20 | 28/28 |
+| 7 | 🇺🇸 Hoa Kỳ · Z1P8 | 🇺🇸 Hoa Kỳ | Shadowsocks | 83 ms (🇫🇷 Pháp) | 20 | 28/28 |
 
 [Xem bảng xếp hạng đầy đủ và cách nhập vào ứng dụng](https://www.foxdetector.com/vi-vn/top500/?utm_campaign=repository&utm_content=readme_top500_after_preview&utm_medium=referral&utm_source=github) · [Xem trước bảng xếp hạng](top500.md)
 

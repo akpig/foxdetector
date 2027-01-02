@@ -5,17 +5,17 @@
 
 [FoxDetector &#124; 狐探](../README.md) · [全球 Top 500](../top500.md)
 
-**最近检测完成** · 2027-01-02 06:24:41 UTC
+**最近检测完成** · 2027-01-02 12:28:06 UTC
 
 [协议 · 打开狐探](https://www.foxdetector.com/zh-cn/protocol/?utm_campaign=repository&utm_content=protocols&utm_medium=referral&utm_source=github)
 
 | 协议 | 通过节点 | 出口位置 | 检测样本 |
 | --- | --- | --- | --- |
-| [VLESS](https://www.foxdetector.com/zh-cn/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 2748 | 69 | [检测样本](vless.md) |
-| [Shadowsocks](https://www.foxdetector.com/zh-cn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 2011 | 54 | [检测样本](shadowsocks.md) |
-| [VMess](https://www.foxdetector.com/zh-cn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 1565 | 53 | [检测样本](vmess.md) |
-| [Hysteria2](https://www.foxdetector.com/zh-cn/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 221 | 26 | — |
-| [Trojan](https://www.foxdetector.com/zh-cn/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 59 | 26 | — |
-| [AnyTLS](https://www.foxdetector.com/zh-cn/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 10 | 4 | — |
+| [VLESS](https://www.foxdetector.com/zh-cn/protocol/vless/?utm_campaign=repository&utm_content=protocol_vless&utm_medium=referral&utm_source=github) | 2331 | 68 | [检测样本](vless.md) |
+| [Shadowsocks](https://www.foxdetector.com/zh-cn/protocol/shadowsocks/?utm_campaign=repository&utm_content=protocol_shadowsocks&utm_medium=referral&utm_source=github) | 2010 | 54 | [检测样本](shadowsocks.md) |
+| [VMess](https://www.foxdetector.com/zh-cn/protocol/vmess/?utm_campaign=repository&utm_content=protocol_vmess&utm_medium=referral&utm_source=github) | 1597 | 53 | [检测样本](vmess.md) |
+| [Hysteria2](https://www.foxdetector.com/zh-cn/protocol/hysteria2/?utm_campaign=repository&utm_content=protocol_hysteria2&utm_medium=referral&utm_source=github) | 186 | 26 | — |
+| [Trojan](https://www.foxdetector.com/zh-cn/protocol/trojan/?utm_campaign=repository&utm_content=protocol_trojan&utm_medium=referral&utm_source=github) | 38 | 22 | — |
+| [AnyTLS](https://www.foxdetector.com/zh-cn/protocol/anytls/?utm_campaign=repository&utm_content=protocol_anytls&utm_medium=referral&utm_source=github) | 12 | 4 | — |
 | [TUIC](https://www.foxdetector.com/zh-cn/protocol/tuic/?utm_campaign=repository&utm_content=protocol_tuic&utm_medium=referral&utm_source=github) | 6 | 3 | — |
 
